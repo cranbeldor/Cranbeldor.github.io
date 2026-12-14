@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 해외주식 양도소득세 계산기 | 250만 원 공제·22% | 계산해봄</title>
+<meta name="description" content="2026년 해외주식 양도소득세를 무료로 계산하세요. 연간 실현 양도차익에서 250만 원을 공제한 뒤 20%와 지방소득세 2%를 적용한 총 22%의 세금과, 연말 손실 매도로 줄일 수 있는 절세액까지 바로 확인할 수 있습니다.">
+<meta name="keywords" content="해외주식 양도세 계산기, 해외주식 양도소득세, 해외주식 250만원 공제, 해외주식 22%, 미국주식 양도세, 해외주식 손익통산, 연말 손실매도 절세, 해외주식 신고">
+<meta name="author" content="계산해봄">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="naver-site-verification" content="a1fa47b4f48c183cfce4399f5d0ff42ca47b0bed" />
+<link rel="canonical" href="https://cranbeldor.github.io/haeoe/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="계산해봄 - 2026 세금·생활 계산기">
+<meta property="og:title" content="해외주식 양도소득세 계산기 (250만 원 공제)">
+<meta property="og:description" content="2026년 해외주식 양도소득세를 무료로 계산하세요. 연간 실현 양도차익에서 250만 원을 공제한 뒤 20%와 지방소득세 2%를 적용한 총 22%의 세금과, 연말 손실 매도로 줄일 수 있는 절세액까지 바로 확인할 수 있습니다.">
+<meta property="og:url" content="https://cranbeldor.github.io/haeoe/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="해외주식 양도소득세 계산기 (250만 원 공제)">
+<meta name="twitter:description" content="2026년 해외주식 양도소득세를 무료로 계산하세요. 연간 실현 양도차익에서 250만 원을 공제한 뒤 20%와 지방소득세 2%를 적용한 총 22%의 세금과, 연말 손실 매도로 줄일 수 있는 절세액까지 바로 확인할 수 있습니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M9 10h14v4H9zm0 7h4v5H9zm5 0h4v5h-4zm5 0h4v5h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "해외주식 양도소득세 계산기 (계산해봄)",
+  "url": "https://cranbeldor.github.io/haeoe/",
+  "description": "2026년 해외주식 양도소득세를 무료로 계산하세요. 연간 실현 양도차익에서 250만 원을 공제한 뒤 20%와 지방소득세 2%를 적용한 총 22%의 세금과, 연말 손실 매도로 줄일 수 있는 절세액까지 바로 확인할 수 있습니다.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "featureList": [
+    "연간 매도·매수 금액과 수수료, 같은 해 손실 통산 반영",
+    "양도차익 250만 원 기본공제 후 20% + 지방소득세 2%",
+    "실효세율과 연말 손실 매도 시 절세 가능액 안내",
+    "입력값이 주소에 담겨 결과 링크 그대로 공유"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "계산해봄",
+    "url": "https://cranbeldor.github.io/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "해외주식 양도소득세는 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "연간 양도차익에서 250만 원을 공제한 금액에 20%의 양도소득세와 2%의 지방소득세를 더해 총 22%를 냅니다. 금액 구간과 관계없이 단일세율이며, 250만 원 이하라면 세금이 없습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "평가손익에도 세금이 붙나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. 팔지 않고 보유만 한 종목의 평가이익에는 과세되지 않습니다. 실제로 매도해 확정된 양도차익만 과세 대상입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "손실을 이익과 상계할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "같은 해 안에서만 가능합니다. 이익 종목과 손실 종목을 합산해 순이익에 세금을 매기며, 손실이 남아도 다음 해로 이월되지 않습니다. 그래서 12월에 손실 종목을 매도해 이익과 상계하는 절세 방법이 쓰입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "환율은 어느 시점 기준으로 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "취득일에는 취득일의 기준환율(매매기준율), 양도일에는 양도일의 기준환율을 각각 적용합니다. 원화로 환산한 취득가액과 양도가액의 차이가 양도차익이 되므로 환율 변동도 수익에 영향을 줍니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "언제 신고해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "양도일이 속한 해의 다음 해 5월 1~31일에 홈택스에서 확정신고합니다. 예를 들어 2026년에 판 해외주식은 2027년 5월에 신고합니다. 납부세액이 1,000만 원을 넘으면 2개월 분납을 신청할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "배당소득과 합산되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "해외주식 양도차익은 양도소득으로, 배당은 배당소득으로 각각 과세됩니다. 다만 이자·배당 등 금융소득이 연 2,000만 원을 넘으면 금융소득종합과세 대상이 되어 세율이 달라질 수 있으니 함께 확인하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "국내 주식과 해외 주식을 함께 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. 국내 상장주식은 대주주가 아닌 개인이라면 매매차익이 비과세이고, 해외주식만 양도소득세 대상입니다. 이 계산기는 해외주식 실현 손익만 입력해 계산합니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "계산해봄",
+      "item": "https://cranbeldor.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "해외주식 양도소득세 계산기",
+      "item": "https://cranbeldor.github.io/haeoe/"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#f4f6f9;--surface:#fff;--surface-sub:#f8fafc;--text:#0f172a;--text-sub:#475569;--text-muted:#64748b;
+  --border:#e2e8f0;--primary:#2563eb;--primary-hover:#1d4ed8;--primary-soft:#eff6ff;
+  --success:#059669;--success-soft:#ecfdf5;--danger:#dc2626;--danger-soft:#fef2f2;--warn:#d97706;--warn-soft:#fffbeb;
+  --radius:14px;--radius-sm:9px;--shadow:0 4px 20px rgba(15,23,42,.06);
+  --font:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.55;padding-bottom:56px}
+.container{width:100%;max-width:1020px;margin:0 auto;padding:0 16px}
+a{color:var(--primary)}
+/* header */
+.site-header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 0 0;position:sticky;top:0;z-index:50;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.header-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.brand-icon{width:34px;height:34px;border-radius:9px;background:var(--primary);color:#fff;display:grid;place-items:center;flex-shrink:0}
+.brand strong{font-size:1.12rem;letter-spacing:-.02em;display:block;line-height:1.2}
+.brand span{font-size:.72rem;color:var(--text-muted);display:block}
+.badge-year{font-size:.72rem;font-weight:700;background:var(--primary-soft);color:var(--primary);padding:4px 9px;border-radius:999px;white-space:nowrap}
+/* tabs */
+.tab-nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:10px}
+.tab-nav::-webkit-scrollbar{display:none}
+.tab-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 13px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text-sub);font-size:.86rem;font-weight:600;cursor:pointer;white-space:nowrap;min-height:42px;font-family:inherit;transition:all .15s}
+.tab-btn svg{width:16px;height:16px;flex-shrink:0}
+.tab-btn:hover{border-color:var(--primary);color:var(--primary)}
+.tab-btn[aria-selected="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+/* intro */
+.page-intro{padding:18px 0 4px}
+.page-intro h2{font-size:1.24rem;margin:0 0 6px;letter-spacing:-.03em;line-height:1.35}
+.page-intro p{margin:0;font-size:.86rem;color:var(--text-sub)}
+/* layout */
+.calc-layout{display:grid;grid-template-columns:1fr;gap:16px;padding:16px 0 8px}
+@media(min-width:860px){.calc-layout{grid-template-columns:1.1fr .9fr;gap:20px}.result-sticky{position:sticky;top:132px}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.card-title{font-size:1.02rem;font-weight:700;margin:0 0 4px;letter-spacing:-.02em}
+.card-desc{font-size:.82rem;color:var(--text-muted);margin:0 0 16px}
+/* form */
+.form-section{border-top:1px dashed var(--border);padding-top:14px;margin-top:14px}
+.form-section:first-of-type{border-top:none;padding-top:0;margin-top:0}
+.section-label{font-size:.78rem;font-weight:700;color:var(--primary);margin:0 0 10px;letter-spacing:.02em}
+.field{margin-bottom:13px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.field label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:.84rem;font-weight:600;margin-bottom:5px}
+.field-hint{font-size:.72rem;font-weight:400;color:var(--text-muted);text-align:right}
+.input-wrap{position:relative;display:flex;align-items:center}
+input,select{width:100%;min-height:44px;padding:9px 40px 9px 11px;border:1px solid var(--border);border-radius:var(--radius-sm);font-size:.95rem;font-family:inherit;color:var(--text);background:var(--surface);transition:border-color .15s,box-shadow .15s}
+input[data-money],input[type=number]{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+select{padding-right:30px}
+input:focus,select:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+.unit{position:absolute;right:11px;font-size:.8rem;color:var(--text-muted);pointer-events:none}
+input[type=number]+.unit{right:11px}
+/* number spinner off */
+input[type=number]::-webkit-outer-spin-button,input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+input[type=number]{-moz-appearance:textfield}
+/* chips */
+.quick-btns{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.qbtn{padding:3px 8px;font-size:.72rem;font-weight:600;border:1px solid var(--border);border-radius:6px;background:var(--surface-sub);color:var(--text-sub);cursor:pointer;min-height:27px;font-family:inherit}
+.qbtn:hover{background:var(--primary-soft);color:var(--primary);border-color:#bfdbfe}
+.qbtn.reset{color:var(--danger)}
+.check{display:flex;align-items:flex-start;gap:8px;font-size:.82rem;font-weight:600;padding:9px 11px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface-sub);cursor:pointer}
+.check input{width:18px;height:18px;min-height:0;padding:0;margin:1px 0 0;flex-shrink:0;accent-color:var(--primary)}
+.check span small{display:block;font-weight:400;color:var(--text-muted);font-size:.72rem}
+/* result */
+.kpi-box{background:var(--primary-soft);border:1px solid #bfdbfe;border-radius:var(--radius-sm);padding:14px 15px;margin-bottom:12px}
+.kpi-box.success{background:var(--success-soft);border-color:#a7f3d0}
+.kpi-box.danger{background:var(--danger-soft);border-color:#fecaca}
+.kpi-box.warn{background:var(--warn-soft);border-color:#fde68a}
+.kpi-label{font-size:.8rem;font-weight:600;color:var(--text-sub)}
+.kpi-value{font-size:1.7rem;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin:3px 0 2px;color:var(--primary);line-height:1.2}
+.kpi-box.success .kpi-value{color:var(--success)}
+.kpi-box.danger .kpi-value{color:var(--danger)}
+.kpi-box.warn .kpi-value{color:var(--warn)}
+.kpi-sub{font-size:.78rem;color:var(--text-sub)}
+.breakdown{width:100%;border-collapse:collapse;font-size:.84rem;margin:10px 0 4px}
+.breakdown tr{border-bottom:1px solid var(--border)}
+.breakdown tr:last-child{border-bottom:none}
+.breakdown th{text-align:left;font-weight:500;color:var(--text-sub);padding:7px 4px;vertical-align:top}
+.breakdown td{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;padding:7px 4px;white-space:nowrap}
+.breakdown tr.total th,.breakdown tr.total td{font-weight:800;color:var(--text);padding-top:10px;border-top:2px solid var(--text)}
+.breakdown tr.sub th,.breakdown tr.sub td{color:var(--text-muted);font-weight:500;font-size:.78rem}
+.bar{display:flex;height:12px;border-radius:999px;overflow:hidden;margin:12px 0 6px;background:var(--border)}
+.bar i{display:block;height:100%}
+.bar-legend{display:flex;flex-wrap:wrap;gap:10px;font-size:.72rem;color:var(--text-sub);margin-bottom:6px}
+.bar-legend b{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px}
+.action-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:9px 12px;border-radius:var(--radius-sm);font-size:.86rem;font-weight:700;cursor:pointer;border:1px solid var(--border);background:var(--surface);color:var(--text);font-family:inherit;text-decoration:none;transition:all .15s}
+.btn svg{width:16px;height:16px}
+.btn:hover{background:var(--surface-sub)}
+.btn-primary{background:var(--primary);border-color:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-hover)}
+/* CTA */
+.cta{margin-top:14px;border:1px solid #bfdbfe;background:linear-gradient(180deg,#f5f9ff,#eef5ff);border-radius:var(--radius-sm);padding:14px}
+.cta p{margin:0 0 9px;font-size:.82rem;color:var(--text-sub);line-height:1.5}
+.cta p strong{color:var(--text);font-weight:700}
+.cta a.btn{display:flex;width:100%;background:#111827;border-color:#111827;color:#fff;text-align:center}
+.cta a.btn:hover{background:#1f2937}
+.cta small{display:block;font-size:.7rem;color:var(--text-muted);margin-top:7px}
+.notice{font-size:.76rem;color:var(--text-muted);background:var(--surface-sub);border-left:3px solid var(--warn);padding:9px 11px;border-radius:6px;margin-top:12px;line-height:1.5}
+/* toast */
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:#0f172a;color:#fff;padding:10px 18px;border-radius:999px;font-size:.84rem;font-weight:600;opacity:0;pointer-events:none;transition:all .25s;z-index:100;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+/* seo guide */
+.seo-guide{margin-top:26px}
+.seo-guide h3{font-size:1rem;margin:0 0 10px;letter-spacing:-.02em}
+.seo-guide details{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 15px;margin-bottom:7px}
+.seo-guide summary{font-weight:700;font-size:.9rem;cursor:pointer}
+.seo-guide p,.seo-guide li{font-size:.82rem;color:var(--text-sub);line-height:1.65}
+.seo-guide p{margin:8px 0 0}
+.seo-guide ul{margin:8px 0 0;padding-left:18px}
+/* footer */
+.site-footer{margin-top:28px;border-top:1px solid var(--border);background:var(--surface);padding:20px 0 28px;font-size:.78rem;color:var(--text-muted)}
+.site-footer p{margin:0 0 8px}
+.site-footer .links{display:flex;flex-wrap:wrap;gap:8px 14px;margin-bottom:10px}
+.site-footer a{color:var(--text-sub);font-weight:600;text-decoration:none}
+.site-footer a:hover{color:var(--primary);text-decoration:underline}
+.hidden{display:none!important}
+
+/* ---------- 개별 페이지용 ---------- */
+.page-intro{padding:16px 0 2px}
+.page-intro h1{font-size:1.32rem;margin:0 0 7px;letter-spacing:-.03em;line-height:1.35}
+.page-intro p{margin:0;font-size:.87rem;color:var(--text-sub)}
+.breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:13px 0 0;font-size:.76rem;color:var(--text-muted)}
+.breadcrumb a{color:var(--text-muted);text-decoration:none;font-weight:600}
+.breadcrumb a:hover{color:var(--primary)}
+a.tab-btn{text-decoration:none}
+a.tab-btn[aria-current="page"]{background:var(--primary);border-color:var(--primary);color:#fff}
+a.tab-btn[aria-current="page"]:hover{color:#fff}
+.page-guide{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 18px;margin-top:24px}
+.page-guide h2{font-size:1.08rem;margin:0 0 9px;letter-spacing:-.02em}
+.page-guide h3{font-size:.95rem;margin:22px 0 8px;letter-spacing:-.02em}
+.page-guide h3:first-of-type{margin-top:16px}
+.page-guide p,.page-guide li{font-size:.84rem;color:var(--text-sub);line-height:1.7}
+.page-guide p{margin:0 0 8px}
+.page-guide ol,.page-guide ul{margin:8px 0 10px;padding-left:20px}
+.page-guide li{margin-bottom:5px}
+.page-guide strong{color:var(--text)}
+.page-guide .table-wrap{overflow-x:auto;margin:10px 0 4px}
+.page-guide table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:320px}
+.page-guide caption{caption-side:top;text-align:left;font-size:.76rem;color:var(--text-muted);padding-bottom:5px}
+.page-guide th,.page-guide td{border-bottom:1px solid var(--border);padding:8px 6px;text-align:left;vertical-align:top;line-height:1.55}
+.page-guide thead th{background:var(--surface-sub);font-size:.78rem;color:var(--text-sub);white-space:nowrap}
+.page-guide tbody th{font-weight:600;color:var(--text);width:34%}
+.page-guide td{color:var(--text-sub)}
+.page-guide details{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 15px;margin-bottom:7px}
+.page-guide summary{font-weight:700;font-size:.88rem;cursor:pointer}
+.page-guide details p{margin:8px 0 0}
+.page-guide .formula{background:var(--surface-sub);border:1px solid var(--border);border-radius:var(--radius-sm);padding:10px 12px;font-size:.8rem;color:var(--text-sub);line-height:1.7;margin:8px 0}
+.related{margin-top:22px}
+.related h2{font-size:1rem;margin:0 0 4px;letter-spacing:-.02em}
+.related p{font-size:.8rem;color:var(--text-muted);margin:0 0 10px}
+.link-grid{display:grid;grid-template-columns:1fr;gap:9px}
+@media(min-width:640px){.link-grid{grid-template-columns:1fr 1fr}}
+.link-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:13px 15px;text-decoration:none;color:inherit;box-shadow:0 2px 10px rgba(15,23,42,.04)}
+.link-card strong{display:block;font-size:.9rem;margin-bottom:3px;color:var(--text);letter-spacing:-.01em}
+.link-card span{font-size:.76rem;color:var(--text-muted);line-height:1.5;display:block}
+.link-card:hover{border-color:var(--primary);background:var(--primary-soft)}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 12px;margin:14px 0 12px;font-size:.78rem}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a class="brand" href="https://cranbeldor.github.io/">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h2M12 11h2M16 11h.01M8 15h2M12 15h2M16 15h.01M8 19h8"/></svg>
+        </span>
+        <span><strong>계산해봄</strong><span>2026 세금·생활 계산기</span></span>
+      </a>
+      <span class="badge-year">2026년 기준</span>
+    </div>
+    <nav class="tab-nav" aria-label="계산기 이동">
+      <a class="tab-btn" href="https://cranbeldor.github.io/yeonmal/">연말정산</a>
+      <a class="tab-btn" href="https://cranbeldor.github.io/yangdo/">양도소득세</a>
+      <a class="tab-btn" href="https://cranbeldor.github.io/jongbu/">종부세</a>
+      <a class="tab-btn" href="https://cranbeldor.github.io/haeoe/" aria-current="page">해외주식</a>
+      <a class="tab-btn" href="https://cranbeldor.github.io/baedal/">배달마진</a>
+      <a class="tab-btn" href="https://cranbeldor.github.io/">전체 계산기</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <nav class="breadcrumb" aria-label="현재 위치"><a href="https://cranbeldor.github.io/">계산해봄</a><span>›</span><span>해외주식 양도소득세 계산기</span></nav>
+  <div class="page-intro">
+    <h1>해외주식 양도소득세 계산기</h1>
+    <p>한 해 동안의 실현 손익을 합산해 250만 원 공제 후 20%와 지방소득세 2%를 계산합니다. 평가손익이 아니라 매도해 확정한 손익만 반영합니다.</p>
+  </div>
+
+<section id="panel-os" role="region" aria-label="계산기" class="tab-panel">
+    <div class="calc-layout">
+      <div class="card">
+        <h3 class="card-title">매매 내역 입력</h3>
+        <p class="card-desc">한 해 동안의 실현 손익을 합산해 계산합니다. 평가손익은 포함되지 않습니다.</p>
+        <div class="form-section">
+          <p class="section-label">실현 금액</p>
+          <div class="field">
+            <label for="os_sell">매도 금액 합계<span class="field-hint">결제일 기준</span></label>
+            <div class="input-wrap"><input id="os_sell" data-money inputmode="numeric" placeholder="0"><span class="unit">원</span></div>
+            <div class="quick-btns" data-for="os_sell">
+              <button class="qbtn" data-add="1000000">+100만</button>
+              <button class="qbtn" data-add="10000000">+1,000만</button>
+              <button class="qbtn reset" data-set="0">초기화</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="os_buy">매수 금액 합계<span class="field-hint">취득가액</span></label>
+            <div class="input-wrap"><input id="os_buy" data-money inputmode="numeric" placeholder="0"><span class="unit">원</span></div>
+            <div class="quick-btns" data-for="os_buy">
+              <button class="qbtn" data-add="1000000">+100만</button>
+              <button class="qbtn" data-add="10000000">+1,000만</button>
+              <button class="qbtn reset" data-set="0">초기화</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="os_fee">수수료·필요경비<span class="field-hint">매매 수수료, 현지 세금</span></label>
+            <div class="input-wrap"><input id="os_fee" data-money inputmode="numeric" placeholder="0"><span class="unit">원</span></div>
+          </div>
+          <div class="field">
+            <label for="os_loss">손실 통산액<span class="field-hint">같은 해 손실 종목 합계</span></label>
+            <div class="input-wrap"><input id="os_loss" data-money inputmode="numeric" placeholder="0"><span class="unit">원</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="result-sticky">
+        <div class="card">
+          <h3 class="card-title">계산 결과</h3>
+          <p class="card-desc">기본공제 250만 원, 세율 20% + 지방소득세 2%입니다.</p>
+          <div id="res-os"></div>
+          <div class="action-row">
+            <button class="btn" data-copy="os">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              결과 복사
+            </button>
+            <button class="btn btn-primary" data-share="os">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+              URL 공유
+            </button>
+          </div>
+          <div class="cta">
+            <p><strong>종목별로 정리해 신고하고 싶다면?</strong><br>취득·양도 환율까지 반영해 종목별 양도차익과 절세 포인트를 정리하는 해외주식 양도세 엑셀</p>
+            <a class="btn" href="https://litt.ly/cranbeldor/sale/x85y63Y" target="_blank" rel="noopener">5,000원 자동계산 엑셀 받기 →</a>
+            <small>결제 즉시 다운로드 · 7일 이내 전액 환불</small>
+          </div>
+          <div class="notice">신고는 다음 해 5월 1~31일 확정신고입니다. 손실은 다음 해로 넘어가지 않으니, 12월 안에 손실 종목 매도로 절세 여부를 판단해 보세요.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-guide" aria-labelledby="guide-title">
+    <h2 id="guide-title">해외주식 양도소득세, 250만 원 공제와 22%</h2>
+    <p>해외주식(미국·일본·홍콩 등)을 팔아 생긴 이익은 <strong>양도소득세</strong>로 과세됩니다. 한 해 동안 모든 해외주식의 양도차익과 손실을 합산(손익통산)한 뒤 250만 원을 공제하고, 남은 금액에 20%의 양도소득세와 2%의 지방소득세를 더해 총 22%를 냅니다. 금액 구간과 관계없이 단일세율이라는 점이 국내 주택 양도세와 다릅니다.</p>
+    <div class="formula">과세표준 = (매도금액 − 매수금액 − 수수료·필요경비 − 같은 해 손실) − 250만 원<br>총 납부세액 = 과세표준 × 22%</div>
+
+    <h3>3단계로 계산하기</h3>
+    <ol>
+      <li>한 해 동안의 <strong>매도 금액 합계</strong>와 <strong>매수 금액 합계</strong>를 넣습니다. 결제일 기준이며, 원화로 환산한 금액을 입력하세요.</li>
+      <li><strong>수수료·필요경비</strong>와 <strong>손실 통산액</strong>을 넣습니다. 손실 통산액은 같은 해에 손실로 끝낸 종목의 손실 합계입니다.</li>
+      <li>결과에서 양도차익·기본공제·과세표준·총 납부세액과 실효세율을 확인합니다. 과세표준이 있으면 연말 손실 매도로 줄일 수 있는 세금도 함께 안내합니다.</li>
+    </ol>
+
+    <h3>핵심 기준과 일정</h3>
+    <div class="table-wrap">
+      <table>
+        <caption>해외주식 양도소득세 요약</caption>
+        <thead><tr><th scope="col">항목</th><th scope="col">기준</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">과세 대상</th><td>해외 상장주식·ETF 매도로 발생한 양도차익 (평가손익 제외)</td></tr>
+          <tr><th scope="row">기본공제</th><td>연 250만 원 (국내·해외 주식 합산이 아니라 해외주식 양도차익 기준)</td></tr>
+          <tr><th scope="row">세율</th><td>20% + 지방소득세 2% = 총 22% 단일세율</td></tr>
+          <tr><th scope="row">손익통산</th><td>같은 해 안에서만 가능. 손실은 다음 해로 이월되지 않음</td></tr>
+          <tr><th scope="row">환율</th><td>취득일과 양도일의 기준환율을 각각 적용 (매매기준율)</td></tr>
+          <tr><th scope="row">신고·납부</th><td>다음 해 5월 1~31일, 홈택스에서 확정신고</td></tr>
+          <tr><th scope="row">분납</th><td>납부세액 1,000만 원 초과 시 2개월 분납 가능</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>결과를 읽는 법</h3>
+    <p><strong>총 납부세액</strong>이 0원이면 양도차익이 250만 원 이하이거나 손실이 더 큰 경우입니다. 손실은 다음 해로 넘어가지 않으므로, 12월 안에 평가손실이 큰 종목을 매도해 이익과 상계하면 그만큼 세금을 줄일 수 있습니다. 다만 손실 매도 후 다시 사들이는 경우 환율·수수료와 향후 과세를 함께 따져 보세요.</p>
+    <p>해외주식 양도차익이 연 250만 원을 넘으면 소득세 신고 대상입니다. 직장인이라도 근로소득과 별도로 신고해야 하며, 신고하지 않으면 가산세가 붙을 수 있습니다. 증권사에서 발급하는 ‘해외주식 양도소득 내역’을 기준으로 입력하면 편리합니다.</p>
+    <div class="notice">간이 계산입니다. 종목별 취득가액 산정 방식(평균단가·선입선출), 배당소득, 해외 ETF·채권형 상품의 과세 방식, 금융소득종합과세(연 2,000만 원 초과) 해당 여부에 따라 결과가 달라질 수 있습니다. 신고 전 증권사 안내와 세무 전문가 확인을 권합니다.</div>
+
+    <h3>자주 묻는 질문 (FAQ)</h3>
+      <details>
+        <summary>해외주식 양도소득세는 얼마인가요?</summary>
+        <p>연간 양도차익에서 250만 원을 공제한 금액에 20%의 양도소득세와 2%의 지방소득세를 더해 총 22%를 냅니다. 금액 구간과 관계없이 단일세율이며, 250만 원 이하라면 세금이 없습니다.</p>
+      </details>
+      <details>
+        <summary>평가손익에도 세금이 붙나요?</summary>
+        <p>아닙니다. 팔지 않고 보유만 한 종목의 평가이익에는 과세되지 않습니다. 실제로 매도해 확정된 양도차익만 과세 대상입니다.</p>
+      </details>
+      <details>
+        <summary>손실을 이익과 상계할 수 있나요?</summary>
+        <p>같은 해 안에서만 가능합니다. 이익 종목과 손실 종목을 합산해 순이익에 세금을 매기며, 손실이 남아도 다음 해로 이월되지 않습니다. 그래서 12월에 손실 종목을 매도해 이익과 상계하는 절세 방법이 쓰입니다.</p>
+      </details>
+      <details>
+        <summary>환율은 어느 시점 기준으로 계산하나요?</summary>
+        <p>취득일에는 취득일의 기준환율(매매기준율), 양도일에는 양도일의 기준환율을 각각 적용합니다. 원화로 환산한 취득가액과 양도가액의 차이가 양도차익이 되므로 환율 변동도 수익에 영향을 줍니다.</p>
+      </details>
+      <details>
+        <summary>언제 신고해야 하나요?</summary>
+        <p>양도일이 속한 해의 다음 해 5월 1~31일에 홈택스에서 확정신고합니다. 예를 들어 2026년에 판 해외주식은 2027년 5월에 신고합니다. 납부세액이 1,000만 원을 넘으면 2개월 분납을 신청할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>배당소득과 합산되나요?</summary>
+        <p>해외주식 양도차익은 양도소득으로, 배당은 배당소득으로 각각 과세됩니다. 다만 이자·배당 등 금융소득이 연 2,000만 원을 넘으면 금융소득종합과세 대상이 되어 세율이 달라질 수 있으니 함께 확인하세요.</p>
+      </details>
+      <details>
+        <summary>국내 주식과 해외 주식을 함께 계산하나요?</summary>
+        <p>아닙니다. 국내 상장주식은 대주주가 아닌 개인이라면 매매차익이 비과세이고, 해외주식만 양도소득세 대상입니다. 이 계산기는 해외주식 실현 손익만 입력해 계산합니다.</p>
+      </details>
+  </section>
+
+
+  <nav class="related" aria-labelledby="rel-title">
+    <h2 id="rel-title">다른 계산기</h2>
+    <p>같은 기준으로 만든 계산해봄의 다른 계산기입니다.</p>
+    <div class="link-grid">
+      <a class="link-card" href="https://cranbeldor.github.io/yeonmal/"><strong>연말정산 환급액 계산기</strong><span>총급여·부양가족·카드·월세·연금계좌로 환급액과 결정세액 계산</span></a>
+      <a class="link-card" href="https://cranbeldor.github.io/yangdo/"><strong>주택 양도소득세 계산기</strong><span>1세대1주택 12억 비과세, 장기보유특별공제, 다주택 중과</span></a>
+      <a class="link-card" href="https://cranbeldor.github.io/jongbu/"><strong>종합부동산세·분납 계산기</strong><span>공시가격·주택 수별 산출세액, 재산세 공제, 6개월 분납</span></a>
+      <a class="link-card" href="https://cranbeldor.github.io/baedal/"><strong>배달앱 실마진 계산기</strong><span>배민·쿠팡이츠 수수료와 부가세 반영 실순이익·최소판매가</span></a>
+    </div>
+  </nav>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <nav class="foot-nav" aria-label="계산기 바로가기">
+      <a href="https://cranbeldor.github.io/">전체 계산기 허브</a> · <a href="https://cranbeldor.github.io/yeonmal/">연말정산</a> · <a href="https://cranbeldor.github.io/yangdo/">양도소득세</a> · <a href="https://cranbeldor.github.io/jongbu/">종부세</a> · <a href="https://cranbeldor.github.io/haeoe/">해외주식</a> · <a href="https://cranbeldor.github.io/baedal/">배달마진</a>
+    </nav>
+    <div class="links">
+      <a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 22종 전체 보기</a>
+      <a href="https://cranbeldor.github.io/sitemap.xml">사이트맵</a>
+    </div>
+    <p>계산해봄은 2026년 세법·플랫폼 요금 기준으로 만든 무료 간이 계산기입니다. 결과는 참고용이며 법적·세무 자문이 아닙니다. 실제 신고·납부 금액은 국세청 홈택스, 위택스, 각 플랫폼 정산서를 확인하세요.</p>
+    <p>세율·한도는 법령 개정에 따라 달라질 수 있으며, 변경 시 이 페이지에 반영합니다. 최종 업데이트 2026-12-14.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+"use strict";
+/* ---------- utils ---------- */
+var won = function(n){
+  if(!isFinite(n)) n = 0;
+  return Math.round(n).toLocaleString('ko-KR') + '원';
+};
+var wonShort = function(n){
+  n = Math.round(n);
+  var a = Math.abs(n);
+  if(a >= 100000000) return (n/100000000).toFixed(a%100000000===0?0:2).replace(/\.?0+$/,'') + '억 원';
+  if(a >= 10000) return (n/10000).toFixed(a%10000===0?0:1).replace(/\.0$/,'') + '만 원';
+  return n.toLocaleString('ko-KR') + '원';
+};
+var num = function(id){
+  var el = document.getElementById(id);
+  if(!el) return 0;
+  var v = String(el.value).replace(/[^0-9.\-]/g,'');
+  var f = parseFloat(v);
+  return isFinite(f) ? f : 0;
+};
+var int = function(id){ return Math.max(0, Math.floor(num(id))); };
+var pct = function(n){ return (Math.round(n*10)/10).toFixed(1) + '%'; };
+
+/* 누진세 계산: table = [[상한, 세율%], ...], 상한은 원 단위 */
+function progressive(base, table, addP){
+  if(base <= 0) return 0;
+  addP = addP || 0;
+  var tax = 0, lower = 0;
+  for(var i=0;i<table.length;i++){
+    var cap = table[i][0], rate = table[i][1] + addP;
+    var upper = (cap === Infinity) ? base : Math.min(base, cap);
+    if(upper > lower){ tax += (upper - lower) * rate / 100; lower = upper; }
+    if(base <= lower) break;
+  }
+  return tax;
+}
+var MAN = 10000;
+var BASE_TABLE = [[1400*MAN,6],[5000*MAN,15],[8800*MAN,24],[15000*MAN,35],[30000*MAN,38],[50000*MAN,40],[100000*MAN,42],[Infinity,45]];
+
+
+var state = {};
+function empty(title, msg){
+  return '<div class="kpi-box"><div class="kpi-label">'+title+'</div><div class="kpi-value" style="font-size:1.2rem;color:var(--text-muted)">—</div><div class="kpi-sub">'+msg+'</div></div>';
+}
+/* ---------- 해외주식 ---------- */
+function calcOs(){
+  var sell = num('os_sell'), buy = num('os_buy'), fee = num('os_fee'), loss = num('os_loss');
+  if(sell <= 0 && buy <= 0) return empty('해외주식 양도세', '매도·매수 금액을 입력해 주세요.');
+
+  var gain = sell - buy - fee - loss;
+  var baseDed = Math.min(250*MAN, Math.max(0, gain));
+  var taxBase = Math.max(0, gain - 250*MAN);
+  var tax = taxBase*0.20;
+  var local = taxBase*0.02;
+  var total = tax + local;
+
+  var html = '';
+  if(gain <= 0){
+    html += '<div class="kpi-box success"><div class="kpi-label">납부할 세금</div><div class="kpi-value">0원</div>';
+    html += '<div class="kpi-sub">양도차익이 없거나 손실입니다. 손실은 다음 해로 이월되지 않습니다.</div></div>';
+  } else {
+    html += '<div class="kpi-box"><div class="kpi-label">총 납부세액</div>';
+    html += '<div class="kpi-value">'+won(total).replace('원','')+'원</div>';
+    html += '<div class="kpi-sub">양도세 '+won(tax)+' + 지방소득세 '+won(local)+' · 실효세율 '+(gain>0?pct(total/gain*100):'0%')+'</div></div>';
+  }
+
+  var rows = [
+    ['양도차익', won(gain)],
+    ['기본공제 (250만 원 한도)', '-'+won(baseDed)],
+    ['과세표준', won(taxBase), 'sub'],
+    ['양도소득세 (20%)', won(tax)],
+    ['지방소득세 (2%)', won(local)],
+    ['총 납부세액', won(total), 'total']
+  ];
+  html += '<table class="breakdown">';
+  rows.forEach(function(r){ html += '<tr class="'+(r[2]||'')+'"><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>'; });
+  html += '</table>';
+
+  if(taxBase > 0){
+    var harvest = Math.min(taxBase, Math.max(0, gain));
+    var saving = harvest*0.22;
+    html += '<div class="notice" style="border-left-color:var(--primary);background:var(--primary-soft)">12월 안에 손실 종목을 '+wonShort(harvest)+'만큼 더 매도해 손익을 상계하면 세금을 약 '+wonShort(saving)+' 줄일 수 있습니다. (연말 손실 매도 전략)</div>';
+  }
+  state.os = {label:'총 납부세액', value:total, gain:gain, taxBase:taxBase};
+  return html;
+}
+
+
+/* ---------- render ---------- */
+function calculate(){
+  var box = document.getElementById('res-os');
+  if(!box) return;
+  try { box.innerHTML = calcOs(); }
+  catch(err) { box.innerHTML = '<div class="notice">계산 중 오류가 발생했습니다. 입력값을 확인해 주세요.</div>'; }
+  syncUrl();
+}
+
+/* ---------- URL sync ---------- */
+function syncUrl(){
+  var panel = document.getElementById('panel-os');
+  if(!panel) return;
+  var url = new URL(window.location.href);
+  panel.querySelectorAll('input,select').forEach(function(el){
+    if(!el.id) return;
+    var val = el.value;
+    if(el.value === '' || (el.type === 'number' && val === el.defaultValue)) url.searchParams.delete(el.id);
+    else if(el.type === 'checkbox'){ if(el.checked) url.searchParams.set(el.id,'1'); else url.searchParams.delete(el.id); }
+    else url.searchParams.set(el.id, val.replace(/,/g,''));
+  });
+  url.searchParams.delete('tab');
+  history.replaceState(null, '', url);
+}
+function restoreFromUrl(){
+  var params = new URL(window.location.href).searchParams;
+  var panel = document.getElementById('panel-os');
+  if(!panel) return;
+  panel.querySelectorAll('input,select').forEach(function(el){
+    if(!el.id || !params.has(el.id)) return;
+    var v = params.get(el.id);
+    if(el.type === 'checkbox') el.checked = (v === '1' || v === 'true');
+    else if(el.dataset.money !== undefined){
+      var n = String(v).replace(/[^0-9]/g,'');
+      el.value = n ? Number(n).toLocaleString('ko-KR') : '';
+    } else el.value = v;
+  });
+}
+
+/* ---------- share / copy ---------- */
+var META = {
+  os: {title:"해외주식 양도소득세 계산기 (250만 원 공제)", desc:"연간 실현 손익을 합산해 250만 원 공제 후 20%와 지방소득세 2%를 계산합니다."}
+};
+function buildShareUrl(){ syncUrl(); return window.location.href; }
+function shareText(tab){
+  var s = state[tab];
+  var head = META[tab].title;
+  if(!s) return head + ' | ' + buildShareUrl();
+  var lines = [head];
+  if(tab === 'ye'){
+    lines.push('예상 환급 효과: ' + (s.value>=0?'+':'') + won(s.value));
+    lines.push('결정세액(국세): ' + won(s.decided));
+    lines.push('실효세율: ' + pct(s.effRate));
+  } else if(tab === 'gt'){
+    lines.push(s.exempt ? '1세대1주택 비과세 대상' : '총 납부세액: ' + won(s.value));
+    if(!s.exempt) lines.push('장기보유특별공제율: ' + s.ltRate + '%');
+  } else if(tab === 'cb'){
+    lines.push('총 납부세액: ' + won(s.value));
+    if(s.distributable > 0) lines.push('분납 가능액: ' + won(s.distributable));
+  } else if(tab === 'os'){
+    lines.push('양도차익: ' + won(s.gain));
+    lines.push('총 납부세액: ' + won(s.value));
+  } else if(tab === 'de'){
+    lines.push('실순이익: ' + won(s.value));
+    lines.push('마진율: ' + pct(s.margin));
+    if(isFinite(s.pmin)) lines.push('목표 마진 최소판매가: ' + won(Math.ceil(s.pmin)));
+  }
+  lines.push('계산해봄 2026 무료 계산기');
+  lines.push(buildShareUrl());
+  return lines.join('\n');
+}
+var toastTimer;
+function toast(msg){
+  var t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+}
+function copyText(text){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    return navigator.clipboard.writeText(text).then(function(){ toast('결과를 복사했습니다. 카톡·커뮤니티에 붙여 넣으세요.'); })
+      .catch(function(){ fallbackCopy(text); });
+  }
+  fallbackCopy(text);
+}
+function fallbackCopy(text){
+  var ta = document.createElement('textarea');
+  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); toast('결과를 복사했습니다.'); }
+  catch(e) { toast('복사에 실패했습니다. 길게 눌러 직접 복사해 주세요.'); }
+  document.body.removeChild(ta);
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click', function(e){
+  var q = e.target.closest('.qbtn');
+  if(q){
+    var wrap = q.closest('.quick-btns');
+    var id = wrap ? wrap.dataset.for : null;
+    if(!id) return;
+    var el = document.getElementById(id);
+    if(!el) return;
+    if(q.dataset.set !== undefined){
+      el.value = q.dataset.set === '0' ? '' : q.dataset.set;
+    } else {
+      var add = Number(q.dataset.add || 0);
+      var cur = Number(String(el.value).replace(/[^0-9]/g,'')) || 0;
+      el.value = (cur + add).toLocaleString('ko-KR');
+    }
+    calculate();
+    return;
+  }
+  var copyBtn = e.target.closest('[data-copy]');
+  if(copyBtn){ copyText(shareText(copyBtn.dataset.copy)); return; }
+  var shareBtn = e.target.closest('[data-share]');
+  if(shareBtn){
+    var url = buildShareUrl();
+    if(navigator.share){
+      navigator.share({title:META['os'].title, text:META['os'].title, url:url})
+        .catch(function(){ copyText(url); });
+    } else { copyText(url); }
+    return;
+  }
+});
+
+document.addEventListener('input', function(e){
+  var el = e.target;
+  if(el.dataset && el.dataset.money !== undefined){
+    var raw = String(el.value).replace(/[^0-9]/g,'');
+    el.value = raw ? Number(raw).toLocaleString('ko-KR') : '';
+  }
+  if(el.closest && el.closest('#panel-os')) calculate();
+});
+document.addEventListener('change', function(e){
+  if(e.target.closest && e.target.closest('#panel-os')){
+    if(e.target.id === 'de_preset'){
+      var v = e.target.value;
+      var map = {'6.8b':6.8,'6.8p':6.8,'6.8c':6.8,'6.8d':6.8,'6.8cp':6.8,'2.0c':2.0,'2.0d':2.0};
+      var rmVal = map[v] !== undefined ? map[v] : Number(v);
+      var rmEl = document.getElementById('de_rm');
+      if(v !== '0' && rmEl) rmEl.value = rmVal;
+      var isPickup = (v === '6.8p' || v === '6.8cp' || v === '7.7');
+      var dvEl = document.getElementById('de_deliv');
+      if(isPickup && dvEl) dvEl.value = '';
+    }
+    calculate();
+  }
+});
+
+/* ---------- init ---------- */
+restoreFromUrl();
+calculate();
+})();
+</script>
+</body>
+</html>

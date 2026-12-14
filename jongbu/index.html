@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 종합부동산세 계산기 | 공정시장가액 60%·분납까지 | 계산해봄</title>
+<meta name="description" content="2026년 종합부동산세를 무료로 계산하세요. 1세대1주택 12억 원·그 외 9억 원 기본공제, 공정시장가액비율 60%, 주택 수별 세율, 고령자·장기보유 세액공제, 세부담상한 150%, 농어촌특별세 20%와 분납 가능액을 한 번에 확인합니다.">
+<meta name="keywords" content="2026 종부세 계산기, 종합부동산세 계산, 종부세 분납, 공시가격 12억, 종부세 공정시장가액비율, 고령자 장기보유 세액공제, 농어촌특별세, 3주택 종부세율">
+<meta name="author" content="계산해봄">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="naver-site-verification" content="a1fa47b4f48c183cfce4399f5d0ff42ca47b0bed" />
+<link rel="canonical" href="https://cranbeldor.github.io/jongbu/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="계산해봄 - 2026 세금·생활 계산기">
+<meta property="og:title" content="2026 종합부동산세·분납 계산기">
+<meta property="og:description" content="2026년 종합부동산세를 무료로 계산하세요. 1세대1주택 12억 원·그 외 9억 원 기본공제, 공정시장가액비율 60%, 주택 수별 세율, 고령자·장기보유 세액공제, 세부담상한 150%, 농어촌특별세 20%와 분납 가능액을 한 번에 확인합니다.">
+<meta property="og:url" content="https://cranbeldor.github.io/jongbu/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2026 종합부동산세·분납 계산기">
+<meta name="twitter:description" content="2026년 종합부동산세를 무료로 계산하세요. 1세대1주택 12억 원·그 외 9억 원 기본공제, 공정시장가액비율 60%, 주택 수별 세율, 고령자·장기보유 세액공제, 세부담상한 150%, 농어촌특별세 20%와 분납 가능액을 한 번에 확인합니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M9 10h14v4H9zm0 7h4v5H9zm5 0h4v5h-4zm5 0h4v5h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026 종합부동산세·분납 계산기 (계산해봄)",
+  "url": "https://cranbeldor.github.io/jongbu/",
+  "description": "2026년 종합부동산세를 무료로 계산하세요. 1세대1주택 12억 원·그 외 9억 원 기본공제, 공정시장가액비율 60%, 주택 수별 세율, 고령자·장기보유 세액공제, 세부담상한 150%, 농어촌특별세 20%와 분납 가능액을 한 번에 확인합니다.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "featureList": [
+    "1세대1주택 단독명의 12억 원, 그 외 개인 9억 원 기본공제",
+    "공정시장가액비율 60% 적용 과세표준과 주택 수별 누진세율",
+    "재산세 공제 추정과 1세대1주택 고령자·장기보유 세액공제(최대 80%)",
+    "세부담상한 150% 적용 여부와 농어촌특별세 20%",
+    "종부세 250만 원 초과 시 6개월 분납 가능액 계산"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "계산해봄",
+    "url": "https://cranbeldor.github.io/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2026년 종합부동산세 기본공제는 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1세대 1주택 단독명의는 12억 원, 그 밖의 개인은 9억 원입니다. 부부 공동명의 1주택은 각자 9억 원씩 공제받을 수 있어 합산 18억 원까지 공제됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "공정시장가액비율은 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2026년 종부세 공정시장가액비율은 주택 수와 관계없이 60%입니다. 과세표준은 (공시가격 합계 − 기본공제) × 60%로 계산합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "종부세에 지방소득세가 붙나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. 종부세에는 지방소득세 대신 농어촌특별세가 종부세액의 20%로 붙습니다. 재산세는 별도로 7월과 9월에 부과됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "1세대1주택 고령자·장기보유 세액공제는 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "만 60세 이상이면 20%, 65세 이상 30%, 70세 이상 40%의 고령자 공제가, 보유 5년 이상 20%, 10년 이상 40%, 15년 이상 50%의 장기보유 공제가 적용됩니다. 두 공제를 합쳐 최대 80%까지 세액이 줄어듭니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "종부세 분납은 어떤 조건인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "종부세액이 250만 원을 넘으면 신청할 수 있습니다. 250만 원 초과 500만 원 이하이면 250만 원을 초과한 금액을, 500만 원을 넘으면 세액의 50%를 6개월 뒤(다음 해 6월 15일까지) 납부합니다. 분납을 원하면 납부 기한 내에 신청해야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "세부담상한 150%는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "직전 연도에 낸 종부세액의 150%를 넘지 않도록 산출세액을 제한하는 제도입니다. 공시가격이 급등해도 세금이 갑자기 몇 배로 늘지 않게 하는 장치이며, 전년도 종부세액을 입력하면 적용 여부를 확인할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "3주택 이상 세율은 얼마나 높나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3주택 이상은 2주택 이하보다 높은 누진세율이 적용됩니다. 과세표준 3억 원 이하 0.5%는 같지만, 25억 원 초과 2.0%(2주택 이하 1.3%), 50억 원 초과 3.0%(1.5%), 94억 원 초과 4.0%(2.0%), 그 이상 5.0%(2.7%)로 구간이 올라갈수록 차이가 커집니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "계산해봄",
+      "item": "https://cranbeldor.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "2026 종합부동산세·분납 계산기",
+      "item": "https://cranbeldor.github.io/jongbu/"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#f4f6f9;--surface:#fff;--surface-sub:#f8fafc;--text:#0f172a;--text-sub:#475569;--text-muted:#64748b;
+  --border:#e2e8f0;--primary:#2563eb;--primary-hover:#1d4ed8;--primary-soft:#eff6ff;
+  --success:#059669;--success-soft:#ecfdf5;--danger:#dc2626;--danger-soft:#fef2f2;--warn:#d97706;--warn-soft:#fffbeb;
+  --radius:14px;--radius-sm:9px;--shadow:0 4px 20px rgba(15,23,42,.06);
+  --font:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.55;padding-bottom:56px}
+.container{width:100%;max-width:1020px;margin:0 auto;padding:0 16px}
+a{color:var(--primary)}
+/* header */
+.site-header{background:var(--surface);border-bottom:1px solid var(--border);padding:14px 0 0;position:sticky;top:0;z-index:50;box-shadow:0 1px 4px rgba(15,23,42,.04)}
+.header-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.brand-icon{width:34px;height:34px;border-radius:9px;background:var(--primary);color:#fff;display:grid;place-items:center;flex-shrink:0}
+.brand strong{font-size:1.12rem;letter-spacing:-.02em;display:block;line-height:1.2}
+.brand span{font-size:.72rem;color:var(--text-muted);display:block}
+.badge-year{font-size:.72rem;font-weight:700;background:var(--primary-soft);color:var(--primary);padding:4px 9px;border-radius:999px;white-space:nowrap}
+/* tabs */
+.tab-nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:10px}
+.tab-nav::-webkit-scrollbar{display:none}
+.tab-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 13px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text-sub);font-size:.86rem;font-weight:600;cursor:pointer;white-space:nowrap;min-height:42px;font-family:inherit;transition:all .15s}
+.tab-btn svg{width:16px;height:16px;flex-shrink:0}
+.tab-btn:hover{border-color:var(--primary);color:var(--primary)}
+.tab-btn[aria-selected="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+/* intro */
+.page-intro{padding:18px 0 4px}
+.page-intro h2{font-size:1.24rem;margin:0 0 6px;letter-spacing:-.03em;line-height:1.35}
+.page-intro p{margin:0;font-size:.86rem;color:var(--text-sub)}
+/* layout */
+.calc-layout{display:grid;grid-template-columns:1fr;gap:16px;padding:16px 0 8px}
+@media(min-width:860px){.calc-layout{grid-template-columns:1.1fr .9fr;gap:20px}.result-sticky{position:sticky;top:132px}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.card-title{font-size:1.02rem;font-weight:700;margin:0 0 4px;letter-spacing:-.02em}
+.card-desc{font-size:.82rem;color:var(--text-muted);margin:0 0 16px}
+/* form */
+.form-section{border-top:1px dashed var(--border);padding-top:14px;margin-top:14px}
+.form-section:first-of-type{border-top:none;padding-top:0;margin-top:0}
+.section-label{font-size:.78rem;font-weight:700;color:var(--primary);margin:0 0 10px;letter-spacing:.02em}
+.field{margin-bottom:13px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.field label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:.84rem;font-weight:600;margin-bottom:5px}
+.field-hint{font-size:.72rem;font-weight:400;color:var(--text-muted);text-align:right}
+.input-wrap{position:relative;display:flex;align-items:center}
+input,select{width:100%;min-height:44px;padding:9px 40px 9px 11px;border:1px solid var(--border);border-radius:var(--radius-sm);font-size:.95rem;font-family:inherit;color:var(--text);background:var(--surface);transition:border-color .15s,box-shadow .15s}
+input[data-money],input[type=number]{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+select{padding-right:30px}
+input:focus,select:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+.unit{position:absolute;right:11px;font-size:.8rem;color:var(--text-muted);pointer-events:none}
+input[type=number]+.unit{right:11px}
+/* number spinner off */
+input[type=number]::-webkit-outer-spin-button,input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+input[type=number]{-moz-appearance:textfield}
+/* chips */
+.quick-btns{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.qbtn{padding:3px 8px;font-size:.72rem;font-weight:600;border:1px solid var(--border);border-radius:6px;background:var(--surface-sub);color:var(--text-sub);cursor:pointer;min-height:27px;font-family:inherit}
+.qbtn:hover{background:var(--primary-soft);color:var(--primary);border-color:#bfdbfe}
+.qbtn.reset{color:var(--danger)}
+.check{display:flex;align-items:flex-start;gap:8px;font-size:.82rem;font-weight:600;padding:9px 11px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface-sub);cursor:pointer}
+.check input{width:18px;height:18px;min-height:0;padding:0;margin:1px 0 0;flex-shrink:0;accent-color:var(--primary)}
+.check span small{display:block;font-weight:400;color:var(--text-muted);font-size:.72rem}
+/* result */
+.kpi-box{background:var(--primary-soft);border:1px solid #bfdbfe;border-radius:var(--radius-sm);padding:14px 15px;margin-bottom:12px}
+.kpi-box.success{background:var(--success-soft);border-color:#a7f3d0}
+.kpi-box.danger{background:var(--danger-soft);border-color:#fecaca}
+.kpi-box.warn{background:var(--warn-soft);border-color:#fde68a}
+.kpi-label{font-size:.8rem;font-weight:600;color:var(--text-sub)}
+.kpi-value{font-size:1.7rem;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin:3px 0 2px;color:var(--primary);line-height:1.2}
+.kpi-box.success .kpi-value{color:var(--success)}
+.kpi-box.danger .kpi-value{color:var(--danger)}
+.kpi-box.warn .kpi-value{color:var(--warn)}
+.kpi-sub{font-size:.78rem;color:var(--text-sub)}
+.breakdown{width:100%;border-collapse:collapse;font-size:.84rem;margin:10px 0 4px}
+.breakdown tr{border-bottom:1px solid var(--border)}
+.breakdown tr:last-child{border-bottom:none}
+.breakdown th{text-align:left;font-weight:500;color:var(--text-sub);padding:7px 4px;vertical-align:top}
+.breakdown td{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;padding:7px 4px;white-space:nowrap}
+.breakdown tr.total th,.breakdown tr.total td{font-weight:800;color:var(--text);padding-top:10px;border-top:2px solid var(--text)}
+.breakdown tr.sub th,.breakdown tr.sub td{color:var(--text-muted);font-weight:500;font-size:.78rem}
+.bar{display:flex;height:12px;border-radius:999px;overflow:hidden;margin:12px 0 6px;background:var(--border)}
+.bar i{display:block;height:100%}
+.bar-legend{display:flex;flex-wrap:wrap;gap:10px;font-size:.72rem;color:var(--text-sub);margin-bottom:6px}
+.bar-legend b{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px}
+.action-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:9px 12px;border-radius:var(--radius-sm);font-size:.86rem;font-weight:700;cursor:pointer;border:1px solid var(--border);background:var(--surface);color:var(--text);font-family:inherit;text-decoration:none;transition:all .15s}
+.btn svg{width:16px;height:16px}
+.btn:hover{background:var(--surface-sub)}
+.btn-primary{background:var(--primary);border-color:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-hover)}
+/* CTA */
+.cta{margin-top:14px;border:1px solid #bfdbfe;background:linear-gradient(180deg,#f5f9ff,#eef5ff);border-radius:var(--radius-sm);padding:14px}
+.cta p{margin:0 0 9px;font-size:.82rem;color:var(--text-sub);line-height:1.5}
+.cta p strong{color:var(--text);font-weight:700}
+.cta a.btn{display:flex;width:100%;background:#111827;border-color:#111827;color:#fff;text-align:center}
+.cta a.btn:hover{background:#1f2937}
+.cta small{display:block;font-size:.7rem;color:var(--text-muted);margin-top:7px}
+.notice{font-size:.76rem;color:var(--text-muted);background:var(--surface-sub);border-left:3px solid var(--warn);padding:9px 11px;border-radius:6px;margin-top:12px;line-height:1.5}
+/* toast */
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:#0f172a;color:#fff;padding:10px 18px;border-radius:999px;font-size:.84rem;font-weight:600;opacity:0;pointer-events:none;transition:all .25s;z-index:100;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+/* seo guide */
+.seo-guide{margin-top:26px}
+.seo-guide h3{font-size:1rem;margin:0 0 10px;letter-spacing:-.02em}
+.seo-guide details{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 15px;margin-bottom:7px}
+.seo-guide summary{font-weight:700;font-size:.9rem;cursor:pointer}
+.seo-guide p,.seo-guide li{font-size:.82rem;color:var(--text-sub);line-height:1.65}
+.seo-guide p{margin:8px 0 0}
+.seo-guide ul{margin:8px 0 0;padding-left:18px}
+/* footer */
+.site-footer{margin-top:28px;border-top:1px solid var(--border);background:var(--surface);padding:20px 0 28px;font-size:.78rem;color:var(--text-muted)}
+.site-footer p{margin:0 0 8px}
+.site-footer .links{display:flex;flex-wrap:wrap;gap:8px 14px;margin-bottom:10px}
+.site-footer a{color:var(--text-sub);font-weight:600;text-decoration:none}
+.site-footer a:hover{color:var(--primary);text-decoration:underline}
+.hidden{display:none!important}
+
+/* ---------- 개별 페이지용 ---------- */
+.page-intro{padding:16px 0 2px}
+.page-intro h1{font-size:1.32rem;margin:0 0 7px;letter-spacing:-.03em;line-height:1.35}
+.page-intro p{margin:0;font-size:.87rem;color:var(--text-sub)}
+.breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:13px 0 0;font-size:.76rem;color:var(--text-muted)}
+.breadcrumb a{color:var(--text-muted);text-decoration:none;font-weight:600}
+.breadcrumb a:hover{color:var(--primary)}
+a.tab-btn{text-decoration:none}
+a.tab-btn[aria-current="page"]{background:var(--primary);border-color:var(--primary);color:#fff}
+a.tab-btn[aria-current="page"]:hover{color:#fff}
+.page-guide{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 18px;margin-top:24px}
+.page-guide h2{font-size:1.08rem;margin:0 0 9px;letter-spacing:-.02em}
+.page-guide h3{font-size:.95rem;margin:22px 0 8px;letter-spacing:-.02em}
+.page-guide h3:first-of-type{margin-top:16px}
+.page-guide p,.page-guide li{font-size:.84rem;color:var(--text-sub);line-height:1.7}
+.page-guide p{margin:0 0 8px}
+.page-guide ol,.page-guide ul{margin:8px 0 10px;padding-left:20px}
+.page-guide li{margin-bottom:5px}
+.page-guide strong{color:var(--text)}
+.page-guide .table-wrap{overflow-x:auto;margin:10px 0 4px}
+.page-guide table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:320px}
+.page-guide caption{caption-side:top;text-align:left;font-size:.76rem;color:var(--text-muted);padding-bottom:5px}
+.page-guide th,.page-guide td{border-bottom:1px solid var(--border);padding:8px 6px;text-align:left;vertical-align:top;line-height:1.55}
+.page-guide thead th{background:var(--surface-sub);font-size:.78rem;color:var(--text-sub);white-space:nowrap}
+.page-guide tbody th{font-weight:600;color:var(--text);width:34%}
+.page-guide td{color:var(--text-sub)}
+.page-guide details{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 15px;margin-bottom:7px}
+.page-guide summary{font-weight:700;font-size:.88rem;cursor:pointer}
+.page-guide details p{margin:8px 0 0}
+.page-guide .formula{background:var(--surface-sub);border:1px solid var(--border);border-radius:var(--radius-sm);padding:10px 12px;font-size:.8rem;color:var(--text-sub);line-height:1.7;margin:8px 0}
+.related{margin-top:22px}
+.related h2{font-size:1rem;margin:0 0 4px;letter-spacing:-.02em}
+.related p{font-size:.8rem;color:var(--text-muted);margin:0 0 10px}
+.link-grid{display:grid;grid-template-columns:1fr;gap:9px}
+@media(min-width:640px){.link-grid{grid-template-columns:1fr 1fr}}
+.link-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:13px 15px;text-decoration:none;color:inherit;box-shadow:0 2px 10px rgba(15,23,42,.04)}
+.link-card strong{display:block;font-size:.9rem;margin-bottom:3px;color:var(--text);letter-spacing:-.01em}
+.link-card span{font-size:.76rem;color:var(--text-muted);line-height:1.5;display:block}
+.link-card:hover{border-color:var(--primary);background:var(--primary-soft)}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 12px;margin:14px 0 12px;font-size:.78rem}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a class="brand" href="https://cranbeldor.github.io/">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h2M12 11h2M16 11h.01M8 15h2M12 15h2M16 15h.01M8 19h8"/></svg>
+        </span>
+        <span><strong>계산해봄</strong><span>2026 세금·생활 계산기</span></span>
+      </a>
+      <span class="badge-year">2026년 기준</span>
+    </div>
+    <nav class="tab-nav" aria-label="계산기 이동">
+      <a class="tab-btn" href="https://cranbeldor.github.io/yeonmal/">연말정산</a>
+      <a class="tab-btn" href="https://cranbeldor.github.io/yangdo/">양도소득세</a>
+      <a class="tab-btn" href="https://cranbeldor.github.io/jongbu/" aria-current="page">종부세</a>
+      <a class="tab-btn" href="https://cranbeldor.github.io/haeoe/">해외주식</a>
+      <a class="tab-btn" href="https://cranbeldor.github.io/baedal/">배달마진</a>
+      <a class="tab-btn" href="https://cranbeldor.github.io/">전체 계산기</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <nav class="breadcrumb" aria-label="현재 위치"><a href="https://cranbeldor.github.io/">계산해봄</a><span>›</span><span>종합부동산세 계산기</span></nav>
+  <div class="page-intro">
+    <h1>2026 종합부동산세·분납 계산기</h1>
+    <p>공시가격 합계와 주택 수를 넣으면 공정시장가액비율 60%, 재산세 공제, 세부담상한, 농어촌특별세와 6개월 분납 가능액까지 계산합니다.</p>
+  </div>
+
+<section id="panel-cb" role="region" aria-label="계산기" class="tab-panel">
+    <div class="calc-layout">
+      <div class="card">
+        <h3 class="card-title">보유 주택 입력</h3>
+        <p class="card-desc">2026년 6월 1일 과세기준일 기준입니다. 공동명의는 각자 9억 원씩 공제됩니다.</p>
+        <div class="form-section">
+          <p class="section-label">주택</p>
+          <div class="field">
+            <label for="cb_price">공시가격 합계<span class="field-hint">보유 주택 전체</span></label>
+            <div class="input-wrap"><input id="cb_price" data-money inputmode="numeric" placeholder="0"><span class="unit">원</span></div>
+            <div class="quick-btns" data-for="cb_price">
+              <button class="qbtn" data-add="500000000">+5억</button>
+              <button class="qbtn" data-add="1000000000">+10억</button>
+              <button class="qbtn reset" data-set="0">초기화</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cb_count">주택 수</label>
+            <div class="input-wrap">
+              <select id="cb_count">
+                <option value="1">1주택</option>
+                <option value="2">2주택</option>
+                <option value="3">3주택 이상</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label class="check" for="cb_one">
+              <input type="checkbox" id="cb_one" checked>
+              <span>1세대 1주택 · 단독명의<small>기본공제 12억 원, 고령자·장기보유 세액공제 적용</small></span>
+            </label>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="cb_age">나이<span class="field-hint">만 나이</span></label>
+              <div class="input-wrap"><input id="cb_age" type="number" min="0" max="100" step="1" value="55"><span class="unit">세</span></div>
+            </div>
+            <div class="field">
+              <label for="cb_hold">보유기간</label>
+              <div class="input-wrap"><input id="cb_hold" type="number" min="0" max="60" step="1" value="5"><span class="unit">년</span></div>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cb_prev">전년도 종부세액<span class="field-hint">선택 · 세부담상한 150%</span></label>
+            <div class="input-wrap"><input id="cb_prev" data-money inputmode="numeric" placeholder="0"><span class="unit">원</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="result-sticky">
+        <div class="card">
+          <h3 class="card-title">계산 결과</h3>
+          <p class="card-desc">농어촌특별세 20%와 분납 가능액까지 함께 계산합니다.</p>
+          <div id="res-cb"></div>
+          <div class="action-row">
+            <button class="btn" data-copy="cb">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              결과 복사
+            </button>
+            <button class="btn btn-primary" data-share="cb">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+              URL 공유
+            </button>
+          </div>
+          <div class="cta">
+            <p><strong>고지서 금액이 맞는지 확인하고 싶다면?</strong><br>공시가격·주택 수별로 산출세액과 재산세 공제를 검산하고 분납 계획까지 세우는 종부세 엑셀</p>
+            <a class="btn" href="https://litt.ly/cranbeldor/sale/pQCfEnH" target="_blank" rel="noopener">5,000원 자동계산 엑셀 받기 →</a>
+            <small>결제 즉시 다운로드 · 7일 이내 전액 환불</small>
+          </div>
+          <div class="notice">재산세 공제액은 공시가격과 표준세율로 추정한 값이라 실제 고지서와 차이가 있을 수 있습니다. 정확한 금액은 12월 고지서를 확인하세요.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-guide" aria-labelledby="guide-title">
+    <h2 id="guide-title">2026년 종합부동산세 계산 구조</h2>
+    <p>종합부동산세는 매년 6월 1일(과세기준일) 현재 보유한 주택의 공시가격을 합산해 계산합니다. 공시가격 합계에서 기본공제를 뺀 금액에 공정시장가액비율 60%를 곱해 과세표준을 만들고, 주택 수별 누진세율을 적용한 뒤 재산세 공제와 1세대1주택 세액공제를 빼고, 마지막으로 농어촌특별세 20%를 더합니다.</p>
+    <div class="formula">과세표준 = (공시가격 합계 − 기본공제) × 60%<br>총 납부세액 = (산출세액 − 재산세 공제 − 1세대1주택 세액공제) × 1.2 (농특세 20%)</div>
+
+    <h3>3단계로 계산하기</h3>
+    <ol>
+      <li><strong>공시가격 합계</strong>를 넣습니다. 부부 공동명의라면 각자 9억 원씩 공제받으므로, 이 계산기에서는 본인 지분 공시가격만 넣고 ‘1세대1주택 단독명의’ 체크를 해제하세요.</li>
+      <li><strong>주택 수</strong>와 1세대1주택 단독명의 여부를 고르고, 나이와 보유기간을 입력합니다. 60세 이상·5년 이상이면 세액공제가 시작됩니다.</li>
+      <li>전년도 종부세액을 알면 넣어 <strong>세부담상한 150%</strong> 적용 여부를 확인합니다. 결과 표에서 분납 가능액까지 확인할 수 있습니다.</li>
+    </ol>
+
+    <h3>2026년 종부세 핵심 기준</h3>
+    <div class="table-wrap">
+      <table>
+        <caption>계산기에 반영된 공제·세율·분납 기준</caption>
+        <thead><tr><th scope="col">항목</th><th scope="col">2026년 기준</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">기본공제</th><td>1세대 1주택 단독명의 12억 원, 그 외 개인 9억 원 (공동명의는 각자 9억 원)</td></tr>
+          <tr><th scope="row">공정시장가액비율</th><td>주택 수와 관계없이 60%</td></tr>
+          <tr><th scope="row">세율 (2주택 이하)</th><td>3억 원 이하 0.5%, 6억 0.7%, 12억 1.0%, 25억 1.3%, 50억 1.5%, 94억 2.0%, 초과 2.7%</td></tr>
+          <tr><th scope="row">세율 (3주택 이상)</th><td>3억 원 이하 0.5%, 6억 0.7%, 12억 1.0%, 25억 2.0%, 50억 3.0%, 94억 4.0%, 초과 5.0%</td></tr>
+          <tr><th scope="row">1세대1주택 세액공제</th><td>고령자 60세 20%·65세 30%·70세 40%, 장기보유 5년 20%·10년 40%·15년 50%, 합계 최대 80%</td></tr>
+          <tr><th scope="row">세부담상한</th><td>직전 연도 종부세액의 150%</td></tr>
+          <tr><th scope="row">농어촌특별세</th><td>종부세액의 20% (지방소득세 아님)</td></tr>
+          <tr><th scope="row">분납</th><td>종부세액 250만 원 초과 시 250만 원 초과분, 500만 원 초과 시 50%를 6개월 뒤 납부</td></tr>
+          <tr><th scope="row">납부 일정</th><td>12월 1~15일 납부 (분납분은 다음 해 6월 15일까지)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>결과를 읽는 법</h3>
+    <p>결과의 <strong>총 납부세액</strong>은 종부세와 농어촌특별세를 합한 금액입니다. 12월에 내는 재산세와는 별개로 부과되며, 표의 ‘재산세 공제(추정)’는 종부세에서 재산세와 중복되는 부분을 빼 주는 금액입니다. 공시가격과 표준세율로 추정한 값이라 실제 고지서와 약간 차이가 날 수 있습니다.</p>
+    <p><strong>분납</strong>은 종부세액이 250만 원을 넘을 때 신청할 수 있습니다. 250만 원 초과 500만 원 이하이면 초과분만, 500만 원 초과면 세액의 50%를 6개월 뒤에 내면 되므로, 목돈 부담을 줄이고 싶을 때 활용하세요.</p>
+    <div class="notice">공시가격은 매년 4월 말 확정되고, 세부담상한은 직전 연도에 실제로 낸 종부세액을 기준으로 판단합니다. 재산세 공제·공동명의 특례·합산배제(임대주택 등)는 개별 사실관계에 따라 달라지므로, 정확한 금액은 12월 고지서와 위택스에서 확인하세요.</div>
+
+    <h3>자주 묻는 질문 (FAQ)</h3>
+      <details>
+        <summary>2026년 종합부동산세 기본공제는 얼마인가요?</summary>
+        <p>1세대 1주택 단독명의는 12억 원, 그 밖의 개인은 9억 원입니다. 부부 공동명의 1주택은 각자 9억 원씩 공제받을 수 있어 합산 18억 원까지 공제됩니다.</p>
+      </details>
+      <details>
+        <summary>공정시장가액비율은 얼마인가요?</summary>
+        <p>2026년 종부세 공정시장가액비율은 주택 수와 관계없이 60%입니다. 과세표준은 (공시가격 합계 − 기본공제) × 60%로 계산합니다.</p>
+      </details>
+      <details>
+        <summary>종부세에 지방소득세가 붙나요?</summary>
+        <p>아닙니다. 종부세에는 지방소득세 대신 농어촌특별세가 종부세액의 20%로 붙습니다. 재산세는 별도로 7월과 9월에 부과됩니다.</p>
+      </details>
+      <details>
+        <summary>1세대1주택 고령자·장기보유 세액공제는 어떻게 되나요?</summary>
+        <p>만 60세 이상이면 20%, 65세 이상 30%, 70세 이상 40%의 고령자 공제가, 보유 5년 이상 20%, 10년 이상 40%, 15년 이상 50%의 장기보유 공제가 적용됩니다. 두 공제를 합쳐 최대 80%까지 세액이 줄어듭니다.</p>
+      </details>
+      <details>
+        <summary>종부세 분납은 어떤 조건인가요?</summary>
+        <p>종부세액이 250만 원을 넘으면 신청할 수 있습니다. 250만 원 초과 500만 원 이하이면 250만 원을 초과한 금액을, 500만 원을 넘으면 세액의 50%를 6개월 뒤(다음 해 6월 15일까지) 납부합니다. 분납을 원하면 납부 기한 내에 신청해야 합니다.</p>
+      </details>
+      <details>
+        <summary>세부담상한 150%는 무엇인가요?</summary>
+        <p>직전 연도에 낸 종부세액의 150%를 넘지 않도록 산출세액을 제한하는 제도입니다. 공시가격이 급등해도 세금이 갑자기 몇 배로 늘지 않게 하는 장치이며, 전년도 종부세액을 입력하면 적용 여부를 확인할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>3주택 이상 세율은 얼마나 높나요?</summary>
+        <p>3주택 이상은 2주택 이하보다 높은 누진세율이 적용됩니다. 과세표준 3억 원 이하 0.5%는 같지만, 25억 원 초과 2.0%(2주택 이하 1.3%), 50억 원 초과 3.0%(1.5%), 94억 원 초과 4.0%(2.0%), 그 이상 5.0%(2.7%)로 구간이 올라갈수록 차이가 커집니다.</p>
+      </details>
+  </section>
+
+
+  <nav class="related" aria-labelledby="rel-title">
+    <h2 id="rel-title">다른 계산기</h2>
+    <p>같은 기준으로 만든 계산해봄의 다른 계산기입니다.</p>
+    <div class="link-grid">
+      <a class="link-card" href="https://cranbeldor.github.io/yeonmal/"><strong>연말정산 환급액 계산기</strong><span>총급여·부양가족·카드·월세·연금계좌로 환급액과 결정세액 계산</span></a>
+      <a class="link-card" href="https://cranbeldor.github.io/yangdo/"><strong>주택 양도소득세 계산기</strong><span>1세대1주택 12억 비과세, 장기보유특별공제, 다주택 중과</span></a>
+      <a class="link-card" href="https://cranbeldor.github.io/haeoe/"><strong>해외주식 양도세 계산기</strong><span>250만 원 공제 후 20%+2%, 연말 손실 상계 절세</span></a>
+      <a class="link-card" href="https://cranbeldor.github.io/baedal/"><strong>배달앱 실마진 계산기</strong><span>배민·쿠팡이츠 수수료와 부가세 반영 실순이익·최소판매가</span></a>
+    </div>
+  </nav>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <nav class="foot-nav" aria-label="계산기 바로가기">
+      <a href="https://cranbeldor.github.io/">전체 계산기 허브</a> · <a href="https://cranbeldor.github.io/yeonmal/">연말정산</a> · <a href="https://cranbeldor.github.io/yangdo/">양도소득세</a> · <a href="https://cranbeldor.github.io/jongbu/">종부세</a> · <a href="https://cranbeldor.github.io/haeoe/">해외주식</a> · <a href="https://cranbeldor.github.io/baedal/">배달마진</a>
+    </nav>
+    <div class="links">
+      <a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 22종 전체 보기</a>
+      <a href="https://cranbeldor.github.io/sitemap.xml">사이트맵</a>
+    </div>
+    <p>계산해봄은 2026년 세법·플랫폼 요금 기준으로 만든 무료 간이 계산기입니다. 결과는 참고용이며 법적·세무 자문이 아닙니다. 실제 신고·납부 금액은 국세청 홈택스, 위택스, 각 플랫폼 정산서를 확인하세요.</p>
+    <p>세율·한도는 법령 개정에 따라 달라질 수 있으며, 변경 시 이 페이지에 반영합니다. 최종 업데이트 2026-12-14.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+"use strict";
+/* ---------- utils ---------- */
+var won = function(n){
+  if(!isFinite(n)) n = 0;
+  return Math.round(n).toLocaleString('ko-KR') + '원';
+};
+var wonShort = function(n){
+  n = Math.round(n);
+  var a = Math.abs(n);
+  if(a >= 100000000) return (n/100000000).toFixed(a%100000000===0?0:2).replace(/\.?0+$/,'') + '억 원';
+  if(a >= 10000) return (n/10000).toFixed(a%10000===0?0:1).replace(/\.0$/,'') + '만 원';
+  return n.toLocaleString('ko-KR') + '원';
+};
+var num = function(id){
+  var el = document.getElementById(id);
+  if(!el) return 0;
+  var v = String(el.value).replace(/[^0-9.\-]/g,'');
+  var f = parseFloat(v);
+  return isFinite(f) ? f : 0;
+};
+var int = function(id){ return Math.max(0, Math.floor(num(id))); };
+var pct = function(n){ return (Math.round(n*10)/10).toFixed(1) + '%'; };
+
+/* 누진세 계산: table = [[상한, 세율%], ...], 상한은 원 단위 */
+function progressive(base, table, addP){
+  if(base <= 0) return 0;
+  addP = addP || 0;
+  var tax = 0, lower = 0;
+  for(var i=0;i<table.length;i++){
+    var cap = table[i][0], rate = table[i][1] + addP;
+    var upper = (cap === Infinity) ? base : Math.min(base, cap);
+    if(upper > lower){ tax += (upper - lower) * rate / 100; lower = upper; }
+    if(base <= lower) break;
+  }
+  return tax;
+}
+var MAN = 10000;
+var BASE_TABLE = [[1400*MAN,6],[5000*MAN,15],[8800*MAN,24],[15000*MAN,35],[30000*MAN,38],[50000*MAN,40],[100000*MAN,42],[Infinity,45]];
+
+
+var state = {};
+function empty(title, msg){
+  return '<div class="kpi-box"><div class="kpi-label">'+title+'</div><div class="kpi-value" style="font-size:1.2rem;color:var(--text-muted)">—</div><div class="kpi-sub">'+msg+'</div></div>';
+}
+/* ---------- 종부세 ---------- */
+var JONG_TABLE_2 = [[30000*MAN,0.5],[60000*MAN,0.7],[120000*MAN,1.0],[250000*MAN,1.3],[500000*MAN,1.5],[940000*MAN,2.0],[Infinity,2.7]];
+var JONG_TABLE_3 = [[30000*MAN,0.5],[60000*MAN,0.7],[120000*MAN,1.0],[250000*MAN,2.0],[500000*MAN,3.0],[940000*MAN,4.0],[Infinity,5.0]];
+var JAE_TABLE = [[5000*MAN,0.1],[15000*MAN,0.15],[30000*MAN,0.25],[Infinity,0.4]];
+
+function calcCb(){
+  var price = num('cb_price');
+  var count = document.getElementById('cb_count').value;
+  var one = document.getElementById('cb_one').checked;
+  if(price <= 0) return empty('종합부동산세', '공시가격 합계를 입력해 주세요.');
+
+  var basicDed = one ? 1200000000 : 900000000;
+  var jaeBase = Math.max(0, price - basicDed) * 0.6;
+  var table = (count === '3') ? JONG_TABLE_3 : JONG_TABLE_2;
+  var san = progressive(jaeBase, table);
+
+  /* 재산세 공제 추정 */
+  var fmv = one ? 0.43 : (count === '2' ? 0.45 : 0.60);
+  var rpBase = price * fmv;
+  var rpTax = progressive(rpBase, JAE_TABLE);
+  var prop = rpBase > 0 ? Math.min(1, jaeBase/rpBase) : 0;
+  var jaeDed = Math.min(san, rpTax*prop);
+  var afterJae = Math.max(0, san - jaeDed);
+
+  /* 1세대1주택 세액공제 */
+  var age = int('cb_age'), hold = int('cb_hold');
+  var ageRate = age >= 70 ? 40 : age >= 65 ? 30 : age >= 60 ? 20 : 0;
+  var holdRate = hold >= 15 ? 50 : hold >= 10 ? 40 : hold >= 5 ? 20 : 0;
+  var rateSum = one ? Math.min(80, ageRate + holdRate) : 0;
+  var credit = afterJae * rateSum/100;
+  var afterCredit = afterJae - credit;
+
+  /* 세부담상한 150% */
+  var prev = num('cb_prev');
+  var capped = false;
+  if(prev > 0 && afterCredit > prev*1.5){
+    afterCredit = prev*1.5;
+    capped = true;
+  }
+
+  var jong = Math.round(afterCredit);
+  var nong = Math.round(jong*0.20);
+  var total = jong + nong;
+
+  var distributable = 0, distribNote = '';
+  if(jong > 250*MAN){
+    if(jong <= 500*MAN){ distributable = jong - 250*MAN; distribNote = '250만 원 초과분을 6개월 뒤 납부'; }
+    else { distributable = Math.floor(jong*0.5); distribNote = '세액의 50%를 6개월 뒤 납부'; }
+  }
+
+  var html = '';
+  html += '<div class="kpi-box '+(total>0?'':'success')+'">';
+  html += '<div class="kpi-label">총 납부세액 (농특세 포함)</div>';
+  html += '<div class="kpi-value">'+won(total).replace('원','')+'원</div>';
+  html += '<div class="kpi-sub">종부세 '+won(jong)+' + 농어촌특별세 '+won(nong)+'</div></div>';
+
+  var rows = [
+    ['기본공제', '-'+won(basicDed), 'sub'],
+    ['공정시장가액비율', '60%', 'sub'],
+    ['과세표준', won(jaeBase)],
+    ['산출세액', won(san)],
+    ['재산세 공제(추정)', '-'+won(jaeDed)],
+    ['1세대1주택 세액공제', rateSum > 0 ? '-'+won(credit)+' ('+rateSum+'%)' : '해당 없음'],
+    ['세부담상한 적용', capped ? '적용됨 (전년 150%)' : '해당 없음', 'sub'],
+    ['종합부동산세', won(jong), 'sub'],
+    ['농어촌특별세(20%)', won(nong)],
+    ['총 납부세액', won(total), 'total']
+  ];
+  if(distributable > 0) rows.push(['분납 가능액', won(distributable) + ' ('+distribNote+')']);
+  html += '<table class="breakdown">';
+  rows.forEach(function(r){ html += '<tr class="'+(r[2]||'')+'"><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>'; });
+  html += '</table>';
+  if(rateSum > 0){
+    html += '<div class="notice" style="border-left-color:var(--primary);background:var(--primary-soft)">고령자 공제 '+ageRate+'% + 장기보유 공제 '+holdRate+'% = '+rateSum+'% (한도 80%).</div>';
+  }
+  state.cb = {label:'총 납부세액', value:total, jong:jong, nong:nong, distributable:distributable};
+  return html;
+}
+
+
+/* ---------- render ---------- */
+function calculate(){
+  var box = document.getElementById('res-cb');
+  if(!box) return;
+  try { box.innerHTML = calcCb(); }
+  catch(err) { box.innerHTML = '<div class="notice">계산 중 오류가 발생했습니다. 입력값을 확인해 주세요.</div>'; }
+  syncUrl();
+}
+
+/* ---------- URL sync ---------- */
+function syncUrl(){
+  var panel = document.getElementById('panel-cb');
+  if(!panel) return;
+  var url = new URL(window.location.href);
+  panel.querySelectorAll('input,select').forEach(function(el){
+    if(!el.id) return;
+    var val = el.value;
+    if(el.value === '' || (el.type === 'number' && val === el.defaultValue)) url.searchParams.delete(el.id);
+    else if(el.type === 'checkbox'){ if(el.checked) url.searchParams.set(el.id,'1'); else url.searchParams.delete(el.id); }
+    else url.searchParams.set(el.id, val.replace(/,/g,''));
+  });
+  url.searchParams.delete('tab');
+  history.replaceState(null, '', url);
+}
+function restoreFromUrl(){
+  var params = new URL(window.location.href).searchParams;
+  var panel = document.getElementById('panel-cb');
+  if(!panel) return;
+  panel.querySelectorAll('input,select').forEach(function(el){
+    if(!el.id || !params.has(el.id)) return;
+    var v = params.get(el.id);
+    if(el.type === 'checkbox') el.checked = (v === '1' || v === 'true');
+    else if(el.dataset.money !== undefined){
+      var n = String(v).replace(/[^0-9]/g,'');
+      el.value = n ? Number(n).toLocaleString('ko-KR') : '';
+    } else el.value = v;
+  });
+}
+
+/* ---------- share / copy ---------- */
+var META = {
+  cb: {title:"2026 종합부동산세·분납 계산기", desc:"공시가격과 주택 수를 넣으면 공정시장가액비율 60%, 재산세 공제, 세부담상한, 분납액까지 계산합니다."}
+};
+function buildShareUrl(){ syncUrl(); return window.location.href; }
+function shareText(tab){
+  var s = state[tab];
+  var head = META[tab].title;
+  if(!s) return head + ' | ' + buildShareUrl();
+  var lines = [head];
+  if(tab === 'ye'){
+    lines.push('예상 환급 효과: ' + (s.value>=0?'+':'') + won(s.value));
+    lines.push('결정세액(국세): ' + won(s.decided));
+    lines.push('실효세율: ' + pct(s.effRate));
+  } else if(tab === 'gt'){
+    lines.push(s.exempt ? '1세대1주택 비과세 대상' : '총 납부세액: ' + won(s.value));
+    if(!s.exempt) lines.push('장기보유특별공제율: ' + s.ltRate + '%');
+  } else if(tab === 'cb'){
+    lines.push('총 납부세액: ' + won(s.value));
+    if(s.distributable > 0) lines.push('분납 가능액: ' + won(s.distributable));
+  } else if(tab === 'os'){
+    lines.push('양도차익: ' + won(s.gain));
+    lines.push('총 납부세액: ' + won(s.value));
+  } else if(tab === 'de'){
+    lines.push('실순이익: ' + won(s.value));
+    lines.push('마진율: ' + pct(s.margin));
+    if(isFinite(s.pmin)) lines.push('목표 마진 최소판매가: ' + won(Math.ceil(s.pmin)));
+  }
+  lines.push('계산해봄 2026 무료 계산기');
+  lines.push(buildShareUrl());
+  return lines.join('\n');
+}
+var toastTimer;
+function toast(msg){
+  var t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+}
+function copyText(text){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    return navigator.clipboard.writeText(text).then(function(){ toast('결과를 복사했습니다. 카톡·커뮤니티에 붙여 넣으세요.'); })
+      .catch(function(){ fallbackCopy(text); });
+  }
+  fallbackCopy(text);
+}
+function fallbackCopy(text){
+  var ta = document.createElement('textarea');
+  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); toast('결과를 복사했습니다.'); }
+  catch(e) { toast('복사에 실패했습니다. 길게 눌러 직접 복사해 주세요.'); }
+  document.body.removeChild(ta);
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click', function(e){
+  var q = e.target.closest('.qbtn');
+  if(q){
+    var wrap = q.closest('.quick-btns');
+    var id = wrap ? wrap.dataset.for : null;
+    if(!id) return;
+    var el = document.getElementById(id);
+    if(!el) return;
+    if(q.dataset.set !== undefined){
+      el.value = q.dataset.set === '0' ? '' : q.dataset.set;
+    } else {
+      var add = Number(q.dataset.add || 0);
+      var cur = Number(String(el.value).replace(/[^0-9]/g,'')) || 0;
+      el.value = (cur + add).toLocaleString('ko-KR');
+    }
+    calculate();
+    return;
+  }
+  var copyBtn = e.target.closest('[data-copy]');
+  if(copyBtn){ copyText(shareText(copyBtn.dataset.copy)); return; }
+  var shareBtn = e.target.closest('[data-share]');
+  if(shareBtn){
+    var url = buildShareUrl();
+    if(navigator.share){
+      navigator.share({title:META['cb'].title, text:META['cb'].title, url:url})
+        .catch(function(){ copyText(url); });
+    } else { copyText(url); }
+    return;
+  }
+});
+
+document.addEventListener('input', function(e){
+  var el = e.target;
+  if(el.dataset && el.dataset.money !== undefined){
+    var raw = String(el.value).replace(/[^0-9]/g,'');
+    el.value = raw ? Number(raw).toLocaleString('ko-KR') : '';
+  }
+  if(el.closest && el.closest('#panel-cb')) calculate();
+});
+document.addEventListener('change', function(e){
+  if(e.target.closest && e.target.closest('#panel-cb')){
+    if(e.target.id === 'de_preset'){
+      var v = e.target.value;
+      var map = {'6.8b':6.8,'6.8p':6.8,'6.8c':6.8,'6.8d':6.8,'6.8cp':6.8,'2.0c':2.0,'2.0d':2.0};
+      var rmVal = map[v] !== undefined ? map[v] : Number(v);
+      var rmEl = document.getElementById('de_rm');
+      if(v !== '0' && rmEl) rmEl.value = rmVal;
+      var isPickup = (v === '6.8p' || v === '6.8cp' || v === '7.7');
+      var dvEl = document.getElementById('de_deliv');
+      if(isPickup && dvEl) dvEl.value = '';
+    }
+    calculate();
+  }
+});
+
+/* ---------- init ---------- */
+restoreFromUrl();
+calculate();
+})();
+</script>
+</body>
+</html>
