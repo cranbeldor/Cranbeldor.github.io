@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>중소기업 취업자 소득세 감면 5년 소급환급 계산기 (무료) | 계산해봄</title>
+<meta name="description" content="중소기업 취업자 소득세 감면을 놓친 직장인을 위한 무료 모의계산기. 원천징수영수증 총급여만 넣으면 연도별 감면세액, 근로소득세액공제 조정 후 실제 환급액, 지금 경정청구할 수 있는 소급 환급액을 계산합니다. 개인정보 수집 없이 브라우저에서만 계산.">
+<meta name="theme-color" content="#123a63">
+<meta name="keywords" content="중소기업 취업자 소득세 감면 계산기, 중소기업 소득세 감면, 감면 소급환급, 경정청구 환급금 계산, 중소기업 취업자 감면 신청서, 청년 소득세 감면 90%, 근로소득세액공제 조정, 병역 차감 나이">
+<meta name="author" content="계산해봄">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="naver-site-verification" content="a1fa47b4f48c183cfce4399f5d0ff42ca47b0bed" />
+<link rel="canonical" href="https://cranbeldor.github.io/sme-tax-reduction/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="계산해봄 - 2026 세금·생활 계산기">
+<meta property="og:title" content="중소기업 취업자 소득세 감면 5년 소급환급 계산기 (무료)">
+<meta property="og:description" content="총급여만 넣으면 연도별 감면세액·실제 환급액·지금 경정청구할 소급분을 계산합니다. 개인정보 수집 없이 브라우저에서만.">
+<meta property="og:url" content="https://cranbeldor.github.io/sme-tax-reduction/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="중소기업 취업자 소득세 감면 5년 소급환급 계산기 (무료)">
+<meta name="twitter:description" content="총급여만 넣으면 연도별 감면세액·실제 환급액·지금 경정청구할 소급분을 계산합니다. 개인정보 수집 없이 브라우저에서만.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M9 10h14v4H9zm0 7h4v5H9zm5 0h4v5h-4zm5 0h4v5h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "중소기업 취업자 소득세 감면 5년 소급환급 계산기 (계산해봄)",
+  "url": "https://cranbeldor.github.io/sme-tax-reduction/",
+  "description": "중소기업 취업자 소득세 감면을 놓친 직장인을 위한 무료 모의계산기. 원천징수영수증 총급여만 넣으면 연도별 감면세액, 근로소득세액공제 조정 후 실제 환급액, 지금 경정청구할 수 있는 소급 환급액을 계산합니다. 개인정보 수집 없이 브라우저에서만 계산.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "featureList": [
+    "청년(만 15~34세, 병역 복무 최대 6년 차감)·60세 이상·장애인·경력단절근로자 감면 유형 자동 판정",
+    "감면대상 24개 업종 및 임원·최대주주 친족·일용근로자·4대보험 미가입 제외 요건 점검",
+    "연도별 감면세액(청년 90%·5년, 그 외 70%·3년, 연 150만/200만 원 한도) 계산",
+    "근로소득세액공제 조정을 반영한 실제 환급액(국세+지방소득세 10%) 계산",
+    "미반영 과거 연도분 소급 환급액(경정청구 대상) 자동 합산"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "계산해봄",
+    "url": "https://cranbeldor.github.io/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "계산해봄",
+      "item": "https://cranbeldor.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "중소기업 취업자 소득세 감면 5년 소급환급 계산기",
+      "item": "https://cranbeldor.github.io/sme-tax-reduction/"
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#132340; --sub:#5d6b85; --line:#e2e8f2; --bg:#f3f6fb; --card:#ffffff;
+    --brand:#123a63; --brand2:#1c5c96; --accent:#0f8f7f; --warn:#b4451a; --soft:#eef3fa;
+    --ok:#0b7a5c; --okbg:#e8f6f1;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0; padding:0}
+  body{
+    background:var(--bg); color:var(--ink); line-height:1.55;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:15px; -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 14px 56px}
+  header{padding:26px 0 6px}
+  .kicker{display:inline-block; margin:0 0 10px; padding:4px 10px; border-radius:999px;
+    background:#e3edf9; color:var(--brand2); font-size:12px; font-weight:700; letter-spacing:.02em}
+  h1{font-size:24px; line-height:1.3; margin:0 0 10px; letter-spacing:-.02em}
+  h1 small{display:block; font-size:14px; font-weight:600; color:var(--sub); margin-top:6px; letter-spacing:0}
+  .lead{margin:0 0 14px; color:#3d4a63; font-size:14px}
+  .notice{
+    background:#fff8ef; border:1px solid #f0dcc4; color:#7a4a1d;
+    border-radius:12px; padding:11px 13px; font-size:12.5px; line-height:1.5; margin:0 0 18px;
+  }
+  .private{display:flex; gap:8px; align-items:flex-start; font-size:12.5px; color:var(--sub); margin:0 0 20px}
+  .private b{color:var(--ok)}
+  .dot{flex:0 0 auto; width:7px; height:7px; border-radius:50%; background:var(--ok); margin-top:7px}
+  section.card{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:16px 15px; margin:0 0 14px; box-shadow:0 1px 2px rgba(16,32,64,.04);
+  }
+  .step{display:flex; align-items:center; gap:9px; margin:0 0 4px}
+  .step .n{flex:0 0 auto; width:22px; height:22px; border-radius:50%; background:var(--brand);
+    color:#fff; font-size:12px; font-weight:700; display:flex; align-items:center; justify-content:center}
+  .step h2{font-size:15.5px; margin:0; letter-spacing:-.01em}
+  .step-sub{margin:2px 0 14px 31px; font-size:12.5px; color:var(--sub)}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:11px}
+  .grid.one{grid-template-columns:1fr}
+  .grid.three{grid-template-columns:1fr 1fr 1fr}
+  label.f{display:block}
+  label.f > span{display:block; font-size:12.5px; font-weight:600; color:#38465f; margin:0 0 5px}
+  input[type=text],input[type=date],input[type=number],select{
+    width:100%; padding:11px 11px; border:1px solid #cfd9e8; border-radius:10px; background:#fff;
+    font-size:15px; color:var(--ink); font-family:inherit; appearance:none;
+  }
+  select{background-image:url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%235d6b85' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat; background-position:right 11px center; padding-right:30px}
+  input:focus,select:focus{outline:none; border-color:var(--brand2); box-shadow:0 0 0 3px rgba(28,92,150,.13)}
+  input::placeholder{color:#a7b2c6}
+  .inline{display:flex; gap:8px; align-items:center}
+  .inline .unit{flex:0 0 auto; font-size:13px; color:var(--sub)}
+  .checks{display:grid; gap:9px}
+  .chk{display:flex; gap:9px; align-items:flex-start; font-size:13.5px; color:#2f3d57;
+    background:#fbfcfe; border:1px solid var(--line); border-radius:10px; padding:10px 11px}
+  .chk input{flex:0 0 auto; width:18px; height:18px; margin:1px 0 0; accent-color:var(--brand2)}
+  .chk span small{display:block; color:var(--sub); font-size:12px; margin-top:2px}
+  .hint{margin:9px 0 0; font-size:12px; color:var(--sub)}
+  .agebox{margin:12px 0 0; padding:10px 12px; border-radius:10px; background:var(--soft);
+    font-size:12.5px; color:#2c3d5c; border:1px solid #dbe6f5}
+  .agebox b{color:var(--brand)}
+  /* 연도 카드 */
+  .ycard{border:1px solid var(--line); border-radius:12px; padding:11px 12px; margin:0 0 9px; background:#fdfefe}
+  .yhead{display:flex; align-items:center; justify-content:space-between; margin:0 0 9px}
+  .yhead strong{font-size:14px}
+  .yhead .tag{font-size:11px; color:var(--sub); background:var(--soft); border-radius:999px; padding:2px 8px}
+  .yfields{display:grid; grid-template-columns:1fr 1fr; gap:9px}
+  .yfields .wide{grid-column:1 / -1}
+  .yfields span{display:block; font-size:11.5px; color:var(--sub); margin:0 0 4px; font-weight:600}
+  .yfields input,.yfields select{padding:9px 10px; font-size:14px; border-radius:9px}
+  details.adv{border:1px solid var(--line); border-radius:12px; padding:0; margin:12px 0 0; background:#fbfcfe; overflow:hidden}
+  details.adv > summary{cursor:pointer; padding:12px 13px; font-size:13px; font-weight:700; color:#2f3d57; list-style:none}
+  details.adv > summary::-webkit-details-marker{display:none}
+  details.adv > summary::before{content:"＋ "; color:var(--brand2); font-weight:700}
+  details.adv[open] > summary::before{content:"－ "}
+  .advbody{padding:0 12px 13px}
+  .advtable{width:100%; border-collapse:collapse; font-size:12.5px}
+  .advtable th{font-weight:600; color:var(--sub); text-align:left; padding:4px 4px; font-size:11.5px}
+  .advtable td{padding:3px 3px}
+  .advtable input{padding:7px 8px; font-size:13px; border-radius:8px}
+  .advtable td:first-child{font-weight:700; white-space:nowrap; padding-left:0; width:44px}
+  .btnrow{display:flex; gap:9px; margin:16px 0 4px}
+  button{font-family:inherit; cursor:pointer; border:0}
+  .btn-primary{flex:1 1 auto; background:linear-gradient(180deg,#1c5c96,#123a63); color:#fff;
+    padding:15px 18px; border-radius:12px; font-size:16px; font-weight:800; letter-spacing:-.01em;
+    box-shadow:0 6px 16px rgba(18,58,99,.22)}
+  .btn-primary:active{transform:translateY(1px)}
+  .btn-ghost{flex:0 0 auto; background:#eef2f8; color:#3a4a66; padding:15px 14px; border-radius:12px; font-size:13px; font-weight:700}
+  /* 결과 */
+  #result{margin:22px 0 0}
+  .verdict{border-radius:16px; padding:16px; margin:0 0 12px; border:1px solid #cfe6dd; background:var(--okbg)}
+  .verdict.bad{border-color:#f0dcc4; background:#fff8ef}
+  .badge{display:inline-block; font-size:11.5px; font-weight:800; letter-spacing:.02em; color:#fff;
+    background:var(--ok); border-radius:999px; padding:3px 10px; margin:0 0 8px}
+  .verdict.bad .badge{background:var(--warn)}
+  .vtitle{margin:0 0 8px; font-size:19px; font-weight:800; letter-spacing:-.02em}
+  .facts{margin:0; padding:0; list-style:none; font-size:13px; color:#31405c}
+  .facts li{position:relative; padding-left:13px; margin:3px 0}
+  .facts li::before{content:""; position:absolute; left:0; top:8px; width:5px; height:5px; border-radius:50%; background:#9fb0c9}
+  .stats{display:grid; gap:9px; margin:0 0 12px}
+  .stat{background:#fff; border:1px solid var(--line); border-radius:13px; padding:12px 14px; display:flex; align-items:baseline; justify-content:space-between; gap:10px}
+  .stat span{font-size:12.5px; color:var(--sub); font-weight:600}
+  .stat strong{font-size:19px; letter-spacing:-.02em; white-space:nowrap}
+  .stat.hl{background:linear-gradient(180deg,#f2fbf7,#eaf7f2); border-color:#c6e8da}
+  .stat.hl strong{color:var(--ok)}
+  .stat.total strong{color:var(--brand)}
+  .sechead{display:flex; align-items:baseline; justify-content:space-between; margin:18px 0 8px}
+  .sechead h3{font-size:14.5px; margin:0}
+  .sechead em{font-style:normal; font-size:11.5px; color:var(--sub)}
+  .rrow{border:1px solid var(--line); border-radius:12px; background:#fff; padding:11px 12px; margin:0 0 8px}
+  .rrow .top{display:flex; align-items:center; gap:8px; margin:0 0 5px}
+  .rrow .yr{font-weight:800; font-size:14px}
+  .st{font-size:11px; font-weight:700; border-radius:999px; padding:2px 8px; background:#eef2f8; color:#4b5a75}
+  .st.refund{background:#e8f6f1; color:#0b7a5c}
+  .st.done{background:#eef2f8; color:#5d6b85}
+  .st.capped{background:#fff4e6; color:#a8621a}
+  .rrow .nums{display:flex; gap:14px; flex-wrap:wrap; font-size:12.5px; color:#3a4a66}
+  .rrow .nums b{font-weight:800; color:var(--ink)}
+  .rrow .nums .rf b{color:var(--ok)}
+  .rrow .fine{margin:5px 0 0; font-size:11.5px; color:var(--sub)}
+  /* CTA */
+  .cta{margin:26px 0 0; padding:18px 16px 16px; border-radius:16px;
+    background:linear-gradient(160deg,#123a63,#1d4f80 60%,#1f6b7a); color:#fff; box-shadow:0 10px 26px rgba(18,58,99,.20)}
+  .cta .eb{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.04em; color:#bfe6dd;
+    background:rgba(255,255,255,.12); border-radius:999px; padding:3px 9px; margin:0 0 9px}
+  .cta h3{margin:0 0 7px; font-size:16.5px; line-height:1.4; letter-spacing:-.01em}
+  .cta p{margin:0 0 14px; font-size:12.5px; color:#dbe7f3}
+  .cta a{display:block; text-align:center; text-decoration:none; border-radius:11px; padding:14px 12px;
+    font-size:14.5px; font-weight:800; margin:0 0 8px; letter-spacing:-.01em}
+  .cta a.paid{background:#fff; color:#123a63}
+  .cta a.free{background:rgba(255,255,255,.12); color:#fff; border:1px solid rgba(255,255,255,.35); font-weight:700; font-size:13.5px}
+  .cta small{display:block; text-align:center; font-size:11px; color:#b9cddd; margin:2px 0 0}
+  footer{margin:22px 0 0; padding:0 2px}
+  footer .notice{margin:0 0 10px}
+  footer p.copy{margin:0; font-size:11.5px; color:#8b98ad}
+  .crumbs{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:16px 0 0; font-size:12px; color:var(--sub)}
+  .crumbs a{color:var(--brand2); text-decoration:none; font-weight:700}
+  .crumbs a:hover{text-decoration:underline}
+  .footnav{margin:16px 0 12px; padding:12px 0 0; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:6px 12px; font-size:12px}
+  .footnav a{color:var(--brand2); text-decoration:none; font-weight:600}
+  .footnav a:hover{text-decoration:underline}
+  .err{background:#fdecec; border:1px solid #f5c9c9; color:#8c2323; border-radius:12px; padding:12px 13px; font-size:13px; margin:12px 0 0}
+  @media (max-width:460px){
+    .grid,.grid.three{grid-template-columns:1fr}
+    h1{font-size:21.5px}
+    .stat strong{font-size:17.5px}
+    .yfields{grid-template-columns:1fr 1fr}
+  }
+  @media print{.btnrow,.cta{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="crumbs" aria-label="현재 위치">
+    <a href="https://cranbeldor.github.io/">계산해봄</a><span>›</span><span>중소기업 취업자 소득세 감면 계산기</span>
+  </nav>
+
+  <header>
+    <p class="kicker">무료 모의계산 · 2026.12.17 법령 기준</p>
+    <h1>중소기업 취업자 소득세 감면<br>5년 소급환급 계산기
+      <small>신청을 놓친 과거 연도까지, 실제 통장에 들어올 금액으로 계산합니다.</small>
+    </h1>
+    <p class="lead">원천징수영수증의 <b>총급여</b>만 넣으면 연도별 감면세액 → 근로소득세액공제 조정 → 국세·지방소득세까지 반영한 <b>실제 환급액</b>과 <b>지금 경정청구할 수 있는 소급분</b>을 한 번에 보여드립니다.</p>
+    <div class="notice">※ 본 계산기는 참고용 모의계산이며 법적·세무적 효력이 없습니다. 최종 경정청구·신고는 홈택스를 확인하세요.</div>
+    <p class="private"><i class="dot"></i><span><b>개인정보 수집 0건</b> — 입력한 값은 서버로 전송되지 않고 이 브라우저 안에서만 계산됩니다. 회원가입·설치 없이 바로 쓸 수 있습니다.</span></p>
+  </header>
+
+  <!-- 1. 기본 정보 -->
+  <section class="card">
+    <div class="step"><i class="n">1</i><h2>내 정보</h2></div>
+    <p class="step-sub">생년월일과 최초 취업일(근로계약 체결일)이 감면 유형과 기간을 결정합니다.</p>
+    <div class="grid">
+      <label class="f"><span>생년월일</span><input type="date" id="birth" min="1940-01-01" max="2026-12-31"></label>
+      <label class="f"><span>최초 취업일 (근로계약 체결일)</span><input type="date" id="hire" min="2000-01-01" max="2030-12-31"></label>
+    </div>
+    <div class="grid" style="margin-top:11px">
+      <label class="f"><span>병역 구분</span>
+        <select id="serviceType">
+          <option value="해당 없음" selected>해당 없음</option>
+          <option value="현역병·사회복무요원 등">현역병·사회복무요원 등</option>
+          <option value="전문연구요원·산업기능요원">전문연구요원·산업기능요원 (나이 차감 없음)</option>
+        </select>
+      </label>
+      <label class="f"><span>병역 복무 개월 (최대 72)</span>
+        <div class="inline"><input type="text" id="serviceMonths" inputmode="numeric" value="0" placeholder="0"><span class="unit">개월</span></div>
+      </label>
+    </div>
+    <p class="agebox" id="agebox">생년월일과 취업일을 넣으면 <b>취업일 기준 만 나이</b>와 병역 차감 후 <b>감면 심사 나이</b>가 표시됩니다.</p>
+  </section>
+
+  <!-- 2. 유형·제외 요건 -->
+  <section class="card">
+    <div class="step"><i class="n">2</i><h2>유형·제외 요건</h2></div>
+    <p class="step-sub">해당하는 항목만 체크하세요. 60세 이상은 생년월일로 자동 판정됩니다.</p>
+    <div class="checks">
+      <label class="chk"><input type="checkbox" id="disabled"><span>장애인·국가유공 상이자 등<small>장애인복지법상 장애인, 국가유공 상이자 등 (청년이 아니어도 70%·3년)</small></span></label>
+      <label class="chk"><input type="checkbox" id="career"><span>경력단절근로자 요건 충족<small>같은 기업 1년 이상 근무 후 결혼·임신·출산·육아·자녀교육·가족돌봄으로 퇴직, 퇴직 후 2~15년 이내 재취업</small></span></label>
+      <label class="chk"><input type="checkbox" id="execRelated"><span>임원이거나 최대주주·대표자의 친족<small>임원·최대주주·배우자·직계존비속·친족은 감면 제외 (조특령 §27②)</small></span></label>
+      <label class="chk"><input type="checkbox" id="daily"><span>일용근로자<small>일용근로자는 감면 제외</small></span></label>
+      <label class="chk"><input type="checkbox" id="uninsured"><span>4대보험(국민연금·건강보험) 가입·납부 사실이 확인되지 않음<small>납부사실이 확인되지 않으면 감면 제외</small></span></label>
+    </div>
+  </section>
+
+  <!-- 3. 회사 -->
+  <section class="card">
+    <div class="step"><i class="n">3</i><h2>회사 요건</h2></div>
+    <p class="step-sub">회사의 중소기업 해당 여부와 주된 업종을 확인하세요.</p>
+    <div class="grid">
+      <label class="f"><span>중소기업기본법상 중소기업</span>
+        <select id="sme"><option value="Y" selected>예 (중소기업)</option><option value="N">아니오</option></select>
+      </label>
+      <label class="f"><span>부양가족 수 (본인 제외)</span>
+        <div class="inline"><input type="text" id="dependents" inputmode="numeric" value="0"><span class="unit">명</span></div>
+      </label>
+    </div>
+    <label class="f" style="margin-top:11px"><span>주된 업종 (감면대상 24개 업종)</span>
+      <select id="industry"></select>
+    </label>
+    <p class="hint">목록에 없으면 감면 대상 업종이 아닐 수 있습니다. 정확한 업종 코드는 회사와 국세청에서 확인하세요.</p>
+  </section>
+
+  <!-- 4. 연도별 급여 -->
+  <section class="card">
+    <div class="step"><i class="n">4</i><h2>연도별 급여 (원천징수영수증)</h2></div>
+    <p class="step-sub">홈택스 → My홈택스 → 지급명세서에서 연도별 근로소득 원천징수영수증을 열어 <b>총급여</b>를 옮겨 적으세요. 해당 없는 해는 비워두면 됩니다.<br>세액공제 합계는 모르면 기본값(표준세액공제 13만 원) 그대로 두세요. 중간에 입·퇴사해 감면 대상 기간이 일부인 해만 <b>감면대상 급여</b>를 직접 적으면 됩니다.</p>
+    <div id="yearCards"></div>
+    <details class="adv">
+      <summary>고급 설정 — 산출세액을 알면 더 정확해집니다 (선택)</summary>
+      <div class="advbody">
+        <p class="hint" style="margin:0 0 8px">원천징수영수증의 <b>산출세액</b>·<b>소득공제 합계</b>를 알면 그 값을 그대로 씁니다. 비우면 근로소득공제·기본세율·기본공제+국민연금(4.5%)로 예상 계산합니다. 기타 종합소득(사업·이자·배당)이 있으면 적어주세요.</p>
+        <table class="advtable"><thead><tr><th>연도</th><th>산출세액</th><th>소득공제 합계</th><th>기타 종합소득</th></tr></thead><tbody id="advRows"></tbody></table>
+      </div>
+    </details>
+    <div class="btnrow">
+      <button class="btn-primary" id="go">환급액 계산하기</button>
+      <button class="btn-ghost" id="demo">예시 채우기</button>
+    </div>
+    <p class="hint" style="text-align:center; margin-top:2px">감면을 받으면 근로소득세액공제도 함께 줄어들어, 단순히 산출세액×90%로 계산한 금액보다 적게 나오는 것이 정상입니다.</p>
+  </section>
+
+  <div id="result" hidden></div>
+
+  <footer>
+    <nav class="footnav" aria-label="계산해봄 다른 계산기">
+      <a href="https://cranbeldor.github.io/">계산해봄 전체 계산기</a>
+      <a href="https://cranbeldor.github.io/yeonmal/">연말정산</a>
+      <a href="https://cranbeldor.github.io/yangdo/">양도소득세</a>
+      <a href="https://cranbeldor.github.io/jongbu/">종부세</a>
+      <a href="https://cranbeldor.github.io/haeoe/">해외주식</a>
+      <a href="https://cranbeldor.github.io/baedal/">배달마진</a>
+      <a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 전체 보기</a>
+    </nav>
+    <div class="notice">※ 본 계산기는 참고용 모의계산이며 법적·세무적 효력이 없습니다. 최종 경정청구·신고는 홈택스를 확인하세요.</div>
+    <p class="copy">2026.12.17 기준 공개 법령(조특법 §30, 조특령 §27, 소득세법 §47·§55·§59) 반영 · 감면 적격 여부와 최종 환급액은 국세청·관할 세무서 확인이 필요합니다. · 개인정보 수집·전송 없음</p>
+  </footer>
+</div>
+
+<script>
+/* ==CALC-CORE-START== */
+var CALC = (function () {
+  'use strict';
+
+  var INDUSTRIES = [
+    '농업·임업·어업', '광업', '제조업', '전기·가스·증기 및 공기조절 공급업',
+    '수도·하수·폐기물처리·원료재생업', '건설업', '도매 및 소매업',
+    '운수 및 창고업(통관업 제외)', '숙박 및 음식점업(주점·비알코올음료점업 제외)',
+    '정보통신업(비디오물감상실·가상자산 매매중개업 제외)', '부동산업(부동산 임대업 제외)',
+    '연구개발업', '광고업', '시장조사 및 여론조사업',
+    '건축기술·엔지니어링 및 기타 과학기술 서비스업',
+    '기타 전문·과학 및 기술 서비스업(수의업 제외)',
+    '사업시설 관리·사업 지원 및 임대 서비스업', '기술 및 직업훈련학원', '컴퓨터학원',
+    '사회복지 서비스업', '개인 및 소비용품 수리업', '창작 및 예술 관련 서비스업',
+    '도서관·사적지 및 유사 여가 관련 서비스업', '스포츠 서비스업'
+  ];
+
+  var RATE_YOUTH = 0.9, YEARS_YOUTH = 5;
+  var RATE_OTHER = 0.7, YEARS_OTHER = 3;
+  var CAP_FROM_2023 = 2000000, CAP_TO_2022 = 1500000;
+  var HIRE_LIMIT = 20261231;           // 감면 대상 취업기한 2026-12-31
+  var SERVICE_MONTH_CAP = 72;          // 병역 차감 최대 6년
+
+  /* ---- 날짜 유틸 (YYYY-MM-DD 문자열 기반, 시간대 영향 없음) ---- */
+  function pad2(n) { return n < 10 ? '0' + n : '' + n; }
+
+  function parseDate(s) {
+    if (typeof s !== 'string') return null;
+    var m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(s);
+    if (!m) return null;
+    var y = +m[1], mo = +m[2], d = +m[3];
+    if (mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+    return { y: y, m: mo, d: d };
+  }
+  function ymdKey(dt) { return dt.y * 10000 + dt.m * 100 + dt.d; }
+  function daysInMonth(y, m) { return new Date(Date.UTC(y, m, 0)).getUTCDate(); }
+  function addMonths(dt, n) {
+    var t = dt.y * 12 + (dt.m - 1) + n;
+    var y = Math.floor(t / 12), m = t - y * 12 + 1;
+    return { y: y, m: m, d: Math.min(dt.d, daysInMonth(y, m)) };
+  }
+  function ageAt(birth, when) {
+    var a = when.y - birth.y;
+    if (when.m < birth.m || (when.m === birth.m && when.d < birth.d)) a -= 1;
+    return a;
+  }
+  function toISO(dt) { return dt.y + '-' + pad2(dt.m) + '-' + pad2(dt.d); }
+  function lastDayOf(y, m) { return { y: y, m: m, d: daysInMonth(y, m) }; }
+
+  /* ---- 반올림: 엑셀 ROUND(x,0) / ROUNDDOWN(x,-1) 재현 ---- */
+  function round0(x) { return x >= 0 ? Math.floor(x + 0.5) : -Math.floor(-x + 0.5); }
+
+  /* ---- 02시트: 자격·업종 판정 ---- */
+  function assess(p) {
+    var birth = parseDate(p.birth), hire = parseDate(p.hire);
+    if (!birth || !hire || ymdKey(hire) < ymdKey(birth)) {
+      return { ok: false, reason: 'date', kind: '판정 불가', rate: 0, years: 0,
+               eligible: false, raw_age: null, cut_months: 0, judged_age: null,
+               end: null, hire_ok: false, industry_ok: false, excluded: false,
+               hire_lower: null, senior: false, youth: false, etc: false };
+    }
+    var rawAge = ageAt(birth, hire);
+    var cut = 0;
+    if (p.service_type === '현역병·사회복무요원 등') {
+      var mv = Number(p.service_months);
+      if (!isFinite(mv) || mv < 0) mv = 0;
+      cut = Math.min(SERVICE_MONTH_CAP, Math.floor(mv));
+    }
+    var judged = ageAt(addMonths(birth, cut), hire);
+
+    var youth = judged >= 15 && judged <= 34;
+    var senior = rawAge >= 60;
+    var etc = p.disabled === 'Y' || p.career_break === 'Y';
+
+    var kind = youth ? '청년' : ((senior || etc) ? '청년 외' : '대상 아님');
+    var rate = kind === '청년' ? RATE_YOUTH : (kind === '청년 외' ? RATE_OTHER : 0);
+    var years = kind === '청년' ? YEARS_YOUTH : (kind === '청년 외' ? YEARS_OTHER : 0);
+    var end = years ? lastDayOf(hire.y + years, hire.m) : null;
+
+    var lower = (senior || etc) ? { y: 2014, m: 1, d: 1 } : { y: 2012, m: 1, d: 1 };
+    var hireOk = ymdKey(hire) <= HIRE_LIMIT && ymdKey(hire) >= ymdKey(lower);
+    var industryOk = INDUSTRIES.indexOf(p.industry) >= 0;
+    var excluded = (p.exec_related === 'Y') || (p.daily === 'Y') || (p.insured === 'N');
+    var eligible = (kind !== '대상 아님') && hireOk && industryOk && !excluded && (p.sme === 'Y');
+
+    return {
+      ok: true, raw_age: rawAge, cut_months: cut, judged_age: judged,
+      kind: kind, rate: rate, years: years, end: end ? toISO(end) : null,
+      hire_ok: hireOk, industry_ok: industryOk, excluded: excluded,
+      eligible: eligible, hire_lower: toISO(lower),
+      senior: senior, youth: youth, etc: etc
+    };
+  }
+
+  /* ---- 04시트: 연도별 계산 ---- */
+  function earnedDeduction(gross) {
+    if (!(gross > 0)) return 0;
+    var d;
+    if (gross <= 5000000) d = gross * 0.7;
+    else if (gross <= 15000000) d = 3500000 + (gross - 5000000) * 0.4;
+    else if (gross <= 45000000) d = 7500000 + (gross - 15000000) * 0.15;
+    else if (gross <= 100000000) d = 12000000 + (gross - 45000000) * 0.05;
+    else d = 14750000 + (gross - 100000000) * 0.02;
+    return Math.min(20000000, d);
+  }
+
+  function computedTax(base, year) {
+    if (!(base > 0)) return 0;
+    var t = (year <= 2022) ? [
+      [12000000, 0.06, 0], [46000000, 0.15, 1080000], [88000000, 0.24, 5220000],
+      [150000000, 0.35, 14900000], [300000000, 0.38, 19400000], [500000000, 0.40, 25400000],
+      [1000000000, 0.42, 35400000], [Infinity, 0.45, 65400000]
+    ] : [
+      [14000000, 0.06, 0], [50000000, 0.15, 1260000], [88000000, 0.24, 5760000],
+      [150000000, 0.35, 15440000], [300000000, 0.38, 19940000], [500000000, 0.40, 25940000],
+      [1000000000, 0.42, 35940000], [Infinity, 0.45, 65940000]
+    ];
+    for (var i = 0; i < t.length; i++) {
+      if (base <= t[i][0]) return base * t[i][1] - t[i][2];
+    }
+    return 0;
+  }
+
+  function creditLimit(year, gross) {
+    if (gross <= 33000000) return 740000;
+    if (gross <= 70000000) return Math.max(660000, 740000 - (gross - 33000000) * 0.008);
+    if (gross <= 120000000) return Math.max(500000, 660000 - (gross - 70000000) * 0.5);
+    if (year <= 2022) return 500000;
+    return Math.max(200000, 500000 - (gross - 120000000) * 0.5);
+  }
+
+  function num0(v) {
+    if (v === null || v === undefined || v === '') return 0;
+    var n = Number(v);
+    return isFinite(n) ? n : 0;
+  }
+  function optNum(v) {
+    if (v === null || v === undefined || v === '') return null;
+    var n = Number(v);
+    return isFinite(n) ? n : null;
+  }
+
+  function calcYear(row, a, dependents) {
+    var year = Number(row.year);
+    var gross = num0(row.gross);
+    var targetRaw = optNum(row.target_pay);
+    var target = (targetRaw === null) ? gross : targetRaw;
+    var other = num0(row.other_income);
+    var credit = num0(row.credit);
+
+    var ded = earnedDeduction(gross);
+    var earned = Math.max(0, gross - ded);
+    var total = earned + other;
+
+    var dedEst = round0(1500000 * (1 + dependents) + gross * 0.045);
+    var dedRaw = optNum(row.deduction);
+    var dedUse = (dedRaw === null) ? dedEst : dedRaw;
+    var base = Math.max(0, total - dedUse);
+
+    var taxEst = computedTax(base, year);
+    var taxRaw = optNum(row.tax);
+    var tax = (taxRaw === null) ? taxEst : taxRaw;
+
+    var inPeriod = !!a.end && year >= Number(a.hire ? a.hire.slice(0, 4) : 0) && year <= Number(a.end.slice(0, 4));
+    var cap = (year <= 2022) ? CAP_TO_2022 : CAP_FROM_2023;
+    var rate = inPeriod ? a.rate : 0;
+
+    var reduction = 0;
+    if (inPeriod && a.eligible && tax > 0 && gross > 0 && total > 0) {
+      reduction = Math.min(cap, round0(tax * (target / gross) * (earned / total) * a.rate));
+    }
+
+    var cBefore = 0;
+    if (tax > 0) {
+      var c1 = (tax <= 1300000) ? tax * 0.55 : 715000 + (tax - 1300000) * 0.3;
+      cBefore = Math.min(c1, creditLimit(year, gross));
+    }
+    var cAfter = (tax <= 0 || cBefore <= 0) ? 0 : round0(cBefore * (1 - reduction / tax));
+
+    var decidedBefore = (tax <= 0) ? 0 : Math.max(0, tax - cBefore - credit);
+    var decidedAfter = (tax <= 0) ? 0 : Math.max(0, tax - reduction - cAfter - credit);
+    var save = Math.max(0, round0(decidedBefore - decidedAfter));
+    var local = Math.floor(save / 100) * 10;   // 지방소득세 10%, 10원 미만 절사
+    var totalSave = save + local;
+    var applied = row.applied || '';
+    var refund = (applied === '미반영') ? totalSave : 0;
+
+    return {
+      year: year, in_period: inPeriod, rate: rate, cap: cap,
+      reduction: reduction, credit_before: cBefore, credit_after: cAfter,
+      save: save, local: local, total_save: totalSave, refund: refund,
+      tax: tax, target_pay: target, earned: earned, total_income: total,
+      applied: applied, capped: (reduction > 0 && reduction === cap)
+    };
+  }
+
+  function calcAll(input) {
+    var p = (input && input.profile) || {};
+    var a = assess(p);
+    a.hire = p.hire || null;
+    var dep = num0(p.dependents);
+    var rows = ((input && input.years) || []).map(function (r) { return calcYear(r, a, dep); });
+    var sumReduction = 0, sumSave = 0, sumRefund = 0;
+    rows.forEach(function (r) {
+      sumReduction += r.reduction; sumSave += r.total_save; sumRefund += r.refund;
+    });
+    return { assess: a, rows: rows, sum_reduction: sumReduction, sum_save: sumSave, sum_refund: sumRefund };
+  }
+
+  return {
+    INDUSTRIES: INDUSTRIES,
+    assess: assess, calcYear: calcYear, calcAll: calcAll,
+    earnedDeduction: earnedDeduction, computedTax: computedTax, creditLimit: creditLimit,
+    round0: round0,
+    parseDate: parseDate, ageAt: ageAt, addMonths: addMonths
+  };
+})();
+/* ==CALC-CORE-END== */
+
+/* ---------------- 화면(UI) 코드 ---------------- */
+(function () {
+  'use strict';
+  var YEAR_FROM = 2021, YEAR_TO = 2026;
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* 세 자리 콤마 — toLocaleString/Intl 미지원 환경(구형 WebView)에서도 동일하게 */
+  function comma(n) {
+    var v = Math.round(Number(n) || 0);
+    var s = String(Math.abs(v)), out = '', c = 0;
+    for (var i = s.length - 1; i >= 0; i--) {
+      out = s.charAt(i) + out;
+      if (++c % 3 === 0 && i > 0) out = ',' + out;
+    }
+    return (v < 0 ? '-' : '') + out;
+  }
+  function won(n) { return comma(n) + '원'; }
+  function readNum(v) {
+    if (v === null || v === undefined) return null;
+    var s = String(v).replace(/[^0-9.]/g, '');
+    if (s === '') return null;
+    var n = Number(s);
+    return isFinite(n) ? n : null;
+  }
+  function addComma(el) {
+    el.addEventListener('blur', function () {
+      var n = readNum(el.value);
+      el.value = (n === null) ? '' : comma(n);
+    });
+  }
+
+  /* 업종 옵션 */
+  var ind = $('industry');
+  var opt0 = document.createElement('option');
+  opt0.value = ''; opt0.textContent = '— 업종을 선택하세요 —';
+  ind.appendChild(opt0);
+  CALC.INDUSTRIES.forEach(function (name) {
+    var o = document.createElement('option');
+    o.value = name; o.textContent = name;
+    ind.appendChild(o);
+  });
+  ind.value = CALC.INDUSTRIES[9];
+
+  /* 연도 카드 */
+  var cards = $('yearCards'), advRows = $('advRows');
+  for (var y = YEAR_FROM; y <= YEAR_TO; y++) {
+    var box = document.createElement('div');
+    box.className = 'ycard';
+    box.innerHTML =
+      '<div class="yhead"><strong>' + y + '년</strong><span class="tag">귀속연도</span></div>' +
+      '<div class="yfields">' +
+        '<label><span>총급여</span><input type="text" inputmode="numeric" id="g' + y + '" placeholder="예: 38,000,000"></label>' +
+        '<label><span>세액공제 합계</span><input type="text" inputmode="numeric" id="c' + y + '" value="130,000"></label>' +
+        '<label><span>감면대상 급여 (선택)</span><input type="text" inputmode="numeric" id="t' + y + '" placeholder="비우면 총급여 전액"></label>' +
+        '<label><span>그해 반영 여부</span><select id="a' + y + '">' +
+          '<option value="">선택 안 함</option>' +
+          '<option value="미반영" selected>미반영 (신청 안 함)</option>' +
+          '<option value="반영">반영 (이미 감면받음)</option>' +
+        '</select></label>' +
+      '</div>';
+    cards.appendChild(box);
+    addComma($('g' + y)); addComma($('c' + y)); addComma($('t' + y));
+
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td>' + y + '</td>' +
+      '<td><input type="text" inputmode="numeric" id="x' + y + '" placeholder="자동"></td>' +
+      '<td><input type="text" inputmode="numeric" id="d' + y + '" placeholder="자동"></td>' +
+      '<td><input type="text" inputmode="numeric" id="o' + y + '" placeholder="0"></td>';
+    advRows.appendChild(tr);
+    addComma($('x' + y)); addComma($('d' + y)); addComma($('o' + y));
+  }
+  addComma($('dependents')); addComma($('serviceMonths'));
+
+  /* 실시간 나이 표시 */
+  function updateAge() {
+    var box = $('agebox');
+    var birth = $('birth').value, hire = $('hire').value;
+    if (!birth || !hire) {
+      box.innerHTML = '생년월일과 취업일을 넣으면 <b>취업일 기준 만 나이</b>와 병역 차감 후 <b>감면 심사 나이</b>가 표시됩니다.'
+        + '<br>병역을 다녀왔다면 병역 구분과 복무 개월을 넣어 보세요 — 만 34세를 넘겨도 <b>청년 감면(90%·5년)</b>이 가능합니다.';
+      return;
+    }
+    var p = readProfile();
+    var a = CALC.assess(p);
+    if (!a.ok) { box.textContent = '생년월일과 취업일을 확인해 주세요.'; return; }
+    var parts = ['취업일 기준 만 <b>' + a.raw_age + '세</b>'];
+    if (a.cut_months > 0) parts.push('병역 ' + a.cut_months + '개월 차감 → 심사 나이 <b>' + a.judged_age + '세</b>');
+    parts.push('판정 유형 <b>' + a.kind + '</b>' + (a.rate ? ' (감면율 ' + Math.round(a.rate * 100) + '%·' + a.years + '년)' : ''));
+    box.innerHTML = parts.join(' · ');
+  }
+
+  function readProfile() {
+    return {
+      birth: $('birth').value,
+      hire: $('hire').value,
+      service_type: $('serviceType').value,
+      service_months: readNum($('serviceMonths').value) || 0,
+      exec_related: $('execRelated').checked ? 'Y' : 'N',
+      daily: $('daily').checked ? 'Y' : 'N',
+      insured: $('uninsured').checked ? 'N' : 'Y',
+      disabled: $('disabled').checked ? 'Y' : 'N',
+      career_break: $('career').checked ? 'Y' : 'N',
+      industry: $('industry').value,
+      sme: $('sme').value,
+      dependents: readNum($('dependents').value) || 0
+    };
+  }
+
+  ['birth', 'hire', 'serviceType', 'serviceMonths', 'disabled', 'career'].forEach(function (id) {
+    $(id).addEventListener('change', updateAge);
+    $(id).addEventListener('input', updateAge);
+  });
+
+  /* 예시 채우기 (가상 인물) */
+  $('demo').addEventListener('click', function () {
+    $('birth').value = '1995-06-14';
+    $('hire').value = '2021-03-02';
+    $('serviceType').value = '현역병·사회복무요원 등';
+    $('serviceMonths').value = '24';
+    $('disabled').checked = false; $('career').checked = false;
+    $('execRelated').checked = false; $('daily').checked = false; $('uninsured').checked = false;
+    $('sme').value = 'Y';
+    $('industry').value = CALC.INDUSTRIES[9];
+    $('dependents').value = '0';
+    var demoPay = { 2021: 30000000, 2022: 38000000, 2023: 41000000, 2024: 44000000, 2025: 47000000, 2026: 49000000 };
+    for (var yy = YEAR_FROM; yy <= YEAR_TO; yy++) {
+      $('g' + yy).value = comma(demoPay[yy]);
+      $('c' + yy).value = '130,000';
+      $('t' + yy).value = (yy === 2026) ? '12,250,000' : '';
+      $('a' + yy).value = (yy === 2026) ? '반영' : '미반영';
+      $('x' + yy).value = ''; $('d' + yy).value = ''; $('o' + yy).value = '';
+    }
+    updateAge();
+    run(true);
+  });
+
+  function reasonList(a, p) {
+    var out = [];
+    if (!a.ok) { out.push('생년월일과 최초 취업일을 정확히 입력해 주세요.'); return out; }
+    if (a.kind === '대상 아님') {
+      out.push('취업일 기준 만 ' + a.raw_age + '세' + (a.cut_months ? ' (병역 ' + a.cut_months + '개월 차감 후 ' + a.judged_age + '세)' : '') +
+        '로 청년(15~34세)·60세 이상·장애인·경력단절 요건에 해당하지 않습니다.');
+    }
+    if (!a.hire_ok) {
+      out.push('취업일이 현행 감면 대상 취업기간(' + a.hire_lower + ' ~ 2026-12-31) 밖입니다.');
+    }
+    if (!a.industry_ok) out.push('선택한 업종이 감면대상 24개 업종에 없습니다. 회사의 주된 업종을 확인해 주세요.');
+    if (p.exec_related === 'Y') out.push('임원·최대주주·대표자 친족은 감면 대상에서 제외됩니다.');
+    if (p.daily === 'Y') out.push('일용근로자는 감면 대상이 아닙니다.');
+    if (p.insured === 'N') out.push('4대보험 가입·납부 사실이 확인되지 않으면 감면받을 수 없습니다.');
+    if (p.sme === 'N') out.push('중소기업기본법상 중소기업이 아니면 감면 대상이 아닙니다.');
+    return out;
+  }
+
+  function statusOf(r, a, thisYear) {
+    if (!a.eligible) return { cls: 'done', text: '자격 미충족' };
+    if (!r.in_period) return { cls: 'done', text: '감면기간 아님' };
+    if (r.applied === '반영') return { cls: 'done', text: '반영 완료' };
+    if (r.applied === '') return { cls: 'done', text: '반영 여부 미선택' };
+    if (r.refund > 0) {
+      return (r.year >= thisYear)
+        ? { cls: 'refund', text: '연말정산 때 반영' }
+        : { cls: 'refund', text: '소급 청구 대상' };
+    }
+    return { cls: 'done', text: '환급액 없음' };
+  }
+
+  function run(silent) {
+    var p = readProfile();
+    var years = [];
+    for (var yy = YEAR_FROM; yy <= YEAR_TO; yy++) {
+      var gross = readNum($('g' + yy).value);
+      if (gross === null) continue;
+      years.push({
+        year: yy, gross: gross,
+        target_pay: readNum($('t' + yy).value),
+        other_income: readNum($('o' + yy).value),
+        deduction: readNum($('d' + yy).value),
+        tax: readNum($('x' + yy).value),
+        credit: readNum($('c' + yy).value),
+        applied: $('a' + yy).value
+      });
+    }
+    var res = CALC.calcAll({ profile: p, years: years });
+    var a = res.assess;
+    var out = $('result');
+    out.hidden = false;
+
+    var html = '';
+    var reasons = reasonList(a, p);
+    var good = a.ok && a.eligible;
+
+    html += '<section class="card" style="padding:16px 15px">';
+    html += '<div class="verdict' + (good ? '' : ' bad') + '">';
+    html += '<span class="badge">' + (good ? '감면 대상' : '대상 아님 · 확인 필요') + '</span>';
+    if (a.ok) {
+      html += '<p class="vtitle">' + a.kind + (a.rate ? ' · ' + Math.round(a.rate * 100) + '% · ' + a.years + '년' : '') + '</p>';
+      html += '<ul class="facts">';
+      html += '<li>취업일 기준 만 ' + a.raw_age + '세' +
+        (a.cut_months ? ' · 병역 ' + a.cut_months + '개월 차감 → 심사 나이 ' + a.judged_age + '세' : '') + '</li>';
+      if (a.end) html += '<li>감면 기간 ' + p.hire + ' ~ ' + a.end + '</li>';
+      html += '<li>업종 ' + (a.industry_ok ? '적격' : '미충족') + ' · 제외 요건 ' + (a.excluded ? '있음' : '없음') +
+        ' · 중소기업 ' + (p.sme === 'Y' ? '확인' : '아님') + ' · 취업기한 ' + (a.hire_ok ? '충족' : '미충족') + '</li>';
+      if (!a.eligible && reasons.length === 0) reasons.push('입력값을 다시 확인해 주세요.');
+      html += '</ul>';
+      if (!good) {
+        html += '<ul class="facts" style="margin-top:8px">';
+        reasons.forEach(function (t) { html += '<li>' + t + '</li>'; });
+        html += '</ul>';
+      }
+    } else {
+      html += '<p class="vtitle">생년월일·취업일을 입력하세요</p><ul class="facts">';
+      reasons.forEach(function (t) { html += '<li>' + t + '</li>'; });
+      html += '</ul>';
+    }
+    html += '</div>';
+
+    var thisYear = (new Date()).getFullYear();
+    var pastRefund = 0, curRefund = 0;
+    res.rows.forEach(function (r) {
+      if (r.refund > 0) { if (r.year < thisYear) pastRefund += r.refund; else curRefund += r.refund; }
+    });
+
+    if (good) {
+      html += '<div class="stats">' +
+        '<div class="stat total"><span>감면세액 합계 (입력 연도)</span><strong>' + won(res.sum_reduction) + '</strong></div>' +
+        '<div class="stat"><span>실제 환급액 합계</span><strong>' + won(res.sum_save) + '</strong></div>' +
+        '<div class="stat hl"><span>지금 청구 가능한 소급 환급액</span><strong>' + won(pastRefund) + '</strong></div>' +
+        '</div>';
+      html += '<p class="hint" style="margin:0 0 4px">실제 환급액은 감면으로 근로소득세액공제가 줄어든 뒤의 차액(국세+지방소득세 10% 절사)입니다. 소급 환급액은 그중 <b>미반영</b>으로 선택한 <b>지난 귀속연도</b>분입니다.' +
+        (curRefund > 0 ? ' ' + thisYear + '년 귀속분 ' + won(curRefund) + '은 내년 2월 연말정산에서 감면신청서로 반영하는 금액(경정청구 대상 아님)이라 위 소급액에서 뺐습니다.' : '') +
+        '</p>';
+    }
+
+    if (res.rows.length) {
+      html += '<div class="sechead"><h3>연도별 계산</h3><em>국세 + 지방소득세 반영</em></div>';
+      res.rows.forEach(function (r) {
+        var st = statusOf(r, a, thisYear);
+        html += '<div class="rrow">';
+        html += '<div class="top"><span class="yr">' + r.year + '년</span><span class="st ' + st.cls + '">' + st.text + '</span>' +
+          (r.capped ? '<span class="st capped">감면한도 ' + Math.round(r.cap / 10000) + '만 원 적용</span>' : '') + '</div>';
+        html += '<div class="nums">' +
+          '<span>감면세액 <b>' + won(r.reduction) + '</b></span>' +
+          '<span>실제 환급 <b>' + won(r.total_save) + '</b></span>' +
+          '<span class="rf">소급 환급 <b>' + won(r.refund) + '</b></span>' +
+          '</div>';
+        html += '<p class="fine">감면대상 급여 ' + won(r.target_pay) +
+          ' · 산출세액 ' + won(r.tax) +
+          ' · 근로소득세액공제 ' + won(r.credit_before) + '→' + won(r.credit_after) +
+          ' · 국세 절감 ' + won(r.save) + (r.local > 0 ? ' + 지방소득세 ' + won(r.local) : '') + '</p>';
+        html += '</div>';
+      });
+    } else {
+      html += '<p class="hint">연도별 총급여를 하나 이상 입력하면 연도별 표가 표시됩니다.</p>';
+    }
+    html += '</section>';
+
+    /* 결과 하단 CTA */
+    html += '<div class="cta">' +
+      '<span class="eb">5년치 한 번에 · 엑셀 자동계산</span>' +
+      '<h3>5년치 연도별 일괄 계산 + 경정청구 서식 가이드·PDF 매뉴얼이 필요하다면?</h3>' +
+      '<p>이 계산기는 대표적인 경계만 반영한 모의계산입니다. 26호 엑셀은 2021~2030년 8시트로 자격·업종 24개 판정, 연도별 한도(150만/200만 원), 이직 기산점 유불리 비교, 홈택스 경정청구 입력값 매핑과 D-day까지 한 파일에서 계산합니다.</p>' +
+      '<a class="paid" href="https://litt.ly/cranbeldor/sale/WqmUvPd" target="_blank" rel="noopener">26호 엑셀 패키지 보기 · 5,000원</a>' +
+      '<a class="free" href="https://litt.ly/cranbeldor/sale/dFhFSYK" target="_blank" rel="noopener">연말정산 절세 체크리스트 무료로 받기</a>' +
+      '<small>수령 후 7일 이내 사유 불문 전액 환불 · 세무 자문이 아닌 계산 도구입니다</small>' +
+      '</div>';
+
+    out.innerHTML = html;
+    if (!silent) out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  $('go').addEventListener('click', function () { run(false); });
+  updateAge();
+})();
+</script>
+</body>
+</html>
