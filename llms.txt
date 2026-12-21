@@ -1,6 +1,6 @@
-# 계산해봄 — 2026 생활·세금 무료 계산기 10종 · 무료 크롬 확장 4종
+# 계산해봄 — 2026 생활·세금 무료 계산기 10종 · 무료 크롬 확장 5종
 
-> 계산해봄은 2026년 세법·금융·플랫폼 요금 기준으로 만든 무료 간이 계산기 10종과 100% 로컬 처리 무료 크롬 확장 4종을 제공하는 한국어 웹 도구입니다. 회원가입·로그인·설치 없이 브라우저에서 바로 계산하며, 입력값은 서버로 전송되지 않습니다. 결과는 참고용 모의계산이며 법적·세무 자문이 아닙니다.
+> 계산해봄은 2026년 세법·금융·플랫폼 요금 기준으로 만든 무료 간이 계산기 10종과 100% 로컬 처리 무료 크롬 확장 5종을 제공하는 한국어 웹 도구입니다. 회원가입·로그인·설치 없이 브라우저에서 바로 계산하며, 입력값은 서버로 전송되지 않습니다. 결과는 참고용 모의계산이며 법적·세무 자문이 아닙니다.
 
 기준일: 2026-12-21 (계산기별 기준 법령·갱신일은 각 페이지 표기)
 운영: 계산해봄 (cranbeldor.github.io) · 한국어(ko-KR) · 무료 · 광고·추적 최소화
@@ -8,7 +8,7 @@
 
 ## 핵심 페이지
 - [계산해봄 홈](https://cranbeldor.github.io/): 무료 계산기 10종 통합 화면. 탭에서 바로 계산하고 결과를 URL로 공유.
-- [무료 크롬 확장 4종](https://cranbeldor.github.io/extensions/): zip 다운로드·1분 설치 안내. 100% 로컬 처리 · 로그인 불필요 · 서버 전송 0.
+- [무료 크롬 확장 5종](https://cranbeldor.github.io/extensions/): zip 다운로드·1분 설치 안내. 100% 로컬 처리 · 로그인 불필요 · 서버 전송 0.
 - [실무 엑셀 템플릿 27종 (리틀리 에일렌)](https://litt.ly/cranbeldor): 계산 결과를 보관·제출하는 유료 엑셀 템플릿 상점.
 
 ## 무료 계산기 10종
@@ -23,11 +23,12 @@
 - [단가 비교·셀러 마진 계산기](https://cranbeldor.github.io/unit-margin/): 100g·100ml·개당 단가 비교, 쿠팡·스마트스토어 등 채널 수수료 반영 순이익·손익분기 판매가·본전 ROAS.
 - [화장품 전성분 분석기 (INCI QuickCheck)](https://cranbeldor.github.io/inci-quickcheck/): 오프라인 사전 376종, EU 26종 향료 알레르겐·EU 2023/1545 확장, 임산부 주의, 모공 막힘·말라세지아 표시.
 
-## 무료 크롬 확장 4종 (zip · Chrome 102+ · Manifest V3)
+## 무료 크롬 확장 5종 (zip · Chrome 102+ · Manifest V3)
 - [CleanGrid Table Exporter v1.0.0](https://cranbeldor.github.io/extensions/cleangrid-table-exporter-v1.0.0.zip): 웹 표·병합셀 정규화 → Markdown·TSV·CSV·JSON·XLSX 내보내기. 권한: activeTab, scripting, storage.
 - [UnitMargin v1.0.0](https://cranbeldor.github.io/extensions/unitmargin-v1.0.0.zip): 쇼핑 페이지 단가 비교·셀러 마진 계산. 웹 버전: https://cranbeldor.github.io/unit-margin/
 - [INCI QuickCheck v1.0.0](https://cranbeldor.github.io/extensions/inci-quickcheck-v1.0.0.zip): 화장품 전성분 자동 탐지·분류. 웹 버전: https://cranbeldor.github.io/inci-quickcheck/
 - [ChatMD v1.0.0](https://cranbeldor.github.io/extensions/chatmd-v1.0.0.zip): ChatGPT·Claude·Gemini·Perplexity 화면 대화를 Markdown·Obsidian 콜아웃·JSON·TXT로 로컬 내보내기.
+- [JD Lens v1.0.0](https://cranbeldor.github.io/extensions/jdlens-v1.0.0.zip): 채용공고 연봉·마감·복리후생(44종)·스킬·주의 신호 로컬 요약, 최대 20개 보관·최대 4개 비교 표. 권한: activeTab, scripting, storage.
 - 공통: 100% 로컬 처리 · 로그인 불필요 · 서버 전송 0 · 계정·결제·광고 없음 · 외부 전송 없음(권한은 activeTab·scripting·storage의 로컬 저장뿐).
 - [CleanGrid 개인정보처리방침](https://cranbeldor.github.io/cleangrid-privacy/)
 
@@ -39,6 +40,7 @@
 - 배달앱 수수료: 배민·쿠팡이츠 상생요금제(2026년), 부가세 10%.
 - 채널 수수료: 쿠팡·네이버 스마트스토어·11번가·G마켓·옥션 공개 수수료율(2026.12.21 기준).
 - 전성분: EU 26종 향료 알레르겐, EU 2023/1545 확장 목록, 오프라인 사전 376종. 일반 화장품 성분 정보이며 의학적 조언·진단이 아닙니다.
+- JD Lens: 규칙 기반 추정이며 기준 최저시급 기본값 2026년 10,320원/시간(고용노동부 고시 제2025-47호, 2027년 1월 1일부터 10,700원), 날짜는 한국 시간(KST) 기준.
 
 ## 이용 규칙
 - 개인정보 수집·전송 없음: 모든 계산은 브라우저 안에서 수행됩니다.
