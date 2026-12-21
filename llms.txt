@@ -1,0 +1,47 @@
+# 계산해봄 — 2026 생활·세금 무료 계산기 10종 · 무료 크롬 확장 4종
+
+> 계산해봄은 2026년 세법·금융·플랫폼 요금 기준으로 만든 무료 간이 계산기 10종과 100% 로컬 처리 무료 크롬 확장 4종을 제공하는 한국어 웹 도구입니다. 회원가입·로그인·설치 없이 브라우저에서 바로 계산하며, 입력값은 서버로 전송되지 않습니다. 결과는 참고용 모의계산이며 법적·세무 자문이 아닙니다.
+
+기준일: 2026-12-21 (계산기별 기준 법령·갱신일은 각 페이지 표기)
+운영: 계산해봄 (cranbeldor.github.io) · 한국어(ko-KR) · 무료 · 광고·추적 최소화
+정적 HTML: 모든 계산기·안내 페이지는 JavaScript 없이도 본문이 읽히는 정적 HTML입니다. 각 계산기 페이지에 WebApplication·FAQPage·BreadcrumbList, 홈에는 WebApplication·FAQPage·ItemList·WebSite, 확장 랜딩에는 CollectionPage·FAQPage JSON-LD를 포함합니다.
+
+## 핵심 페이지
+- [계산해봄 홈](https://cranbeldor.github.io/): 무료 계산기 10종 통합 화면. 탭에서 바로 계산하고 결과를 URL로 공유.
+- [무료 크롬 확장 4종](https://cranbeldor.github.io/extensions/): zip 다운로드·1분 설치 안내. 100% 로컬 처리 · 로그인 불필요 · 서버 전송 0.
+- [실무 엑셀 템플릿 27종 (리틀리 에일렌)](https://litt.ly/cranbeldor): 계산 결과를 보관·제출하는 유료 엑셀 템플릿 상점.
+
+## 무료 계산기 10종
+- [2026 연말정산 환급액 계산기](https://cranbeldor.github.io/yeonmal/): 총급여·부양가족·카드·월세·연금계좌 입력 → 예상 환급액·결정세액 (2025년 귀속).
+- [2026 주택 양도소득세 계산기](https://cranbeldor.github.io/yangdo/): 1세대 1주택 12억 원 비과세, 장기보유특별공제, 다주택 중과.
+- [2026 종합부동산세·분납 계산기](https://cranbeldor.github.io/jongbu/): 공정시장가액비율 60%, 주택 수별 세율, 재산세 공제, 6개월 분납, 농어촌특별세 20%.
+- [2026 해외주식 양도소득세 계산기](https://cranbeldor.github.io/haeoe/): 연간 양도차익 250만 원 공제 후 20% + 지방소득세 2%(총 22%), 같은 해 손익통산.
+- [배달앱 실마진·최소판매가 계산기](https://cranbeldor.github.io/baedal/): 배민·쿠팡이츠 상생요금제 수수료, 부가세, 목표 마진 최소판매가.
+- [중소기업 취업자 소득세 감면 5년 소급환급 계산기](https://cranbeldor.github.io/sme-tax-reduction/): 청년 90%·5년, 60세 이상·장애인·경력단절 70%·3년, 경정청구 소급분.
+- [연말정산 신용·체크카드 소득공제·환급액 시뮬레이터](https://cranbeldor.github.io/year-end-tax/): 총급여 25% 문턱, 2026년 자녀 수 가산 한도, 추가한도, 체크카드 전환 절세액.
+- [주택담보대출 DSR·월 상환액·중도상환수수료 비교 계산기](https://cranbeldor.github.io/mortgage-dsr/): 2026년 하반기 스트레스 DSR, 은행권 40%·2금융권 50% 관리 기준, 상환방식 3종.
+- [단가 비교·셀러 마진 계산기](https://cranbeldor.github.io/unit-margin/): 100g·100ml·개당 단가 비교, 쿠팡·스마트스토어 등 채널 수수료 반영 순이익·손익분기 판매가·본전 ROAS.
+- [화장품 전성분 분석기 (INCI QuickCheck)](https://cranbeldor.github.io/inci-quickcheck/): 오프라인 사전 376종, EU 26종 향료 알레르겐·EU 2023/1545 확장, 임산부 주의, 모공 막힘·말라세지아 표시.
+
+## 무료 크롬 확장 4종 (zip · Chrome 102+ · Manifest V3)
+- [CleanGrid Table Exporter v1.0.0](https://cranbeldor.github.io/extensions/cleangrid-table-exporter-v1.0.0.zip): 웹 표·병합셀 정규화 → Markdown·TSV·CSV·JSON·XLSX 내보내기. 권한: activeTab, scripting, storage.
+- [UnitMargin v1.0.0](https://cranbeldor.github.io/extensions/unitmargin-v1.0.0.zip): 쇼핑 페이지 단가 비교·셀러 마진 계산. 웹 버전: https://cranbeldor.github.io/unit-margin/
+- [INCI QuickCheck v1.0.0](https://cranbeldor.github.io/extensions/inci-quickcheck-v1.0.0.zip): 화장품 전성분 자동 탐지·분류. 웹 버전: https://cranbeldor.github.io/inci-quickcheck/
+- [ChatMD v1.0.0](https://cranbeldor.github.io/extensions/chatmd-v1.0.0.zip): ChatGPT·Claude·Gemini·Perplexity 화면 대화를 Markdown·Obsidian 콜아웃·JSON·TXT로 로컬 내보내기.
+- 공통: 100% 로컬 처리 · 로그인 불필요 · 서버 전송 0 · 계정·결제·광고 없음 · 외부 전송 없음(권한은 activeTab·scripting·storage의 로컬 저장뿐).
+- [CleanGrid 개인정보처리방침](https://cranbeldor.github.io/cleangrid-privacy/)
+
+## 계산 기준·출처
+- 연말정산(2025년 귀속)·종합부동산세·양도소득세·해외주식 양도세: 소득세법, 조세특례제한법, 종합부동산세법(2026년 기준).
+- 카드 소득공제: 조세특례제한법 §126의2(2026.9.18 시행), 2026.1.1 이후 사용분 자녀 수 가산 한도.
+- 중소기업 취업자 소득세 감면: 조세특례제한법 §30, 조특령 §27(2026.12.17 기준).
+- 주담대 DSR: 금융위원회 「3단계 스트레스 DSR 행정지도」(2026.6.30), 2026.12.18 공고 반영.
+- 배달앱 수수료: 배민·쿠팡이츠 상생요금제(2026년), 부가세 10%.
+- 채널 수수료: 쿠팡·네이버 스마트스토어·11번가·G마켓·옥션 공개 수수료율(2026.12.21 기준).
+- 전성분: EU 26종 향료 알레르겐, EU 2023/1545 확장 목록, 오프라인 사전 376종. 일반 화장품 성분 정보이며 의학적 조언·진단이 아닙니다.
+
+## 이용 규칙
+- 개인정보 수집·전송 없음: 모든 계산은 브라우저 안에서 수행됩니다.
+- 결과는 참고용 간이 계산이며 법적·세무·금융 자문이 아닙니다. 실제 금액은 국세청 홈택스·위택스·금융기관 고지서로 확인하세요.
+- 크롬 확장은 Chrome 웹스토어 정식 등록 전으로, zip을 내려받아 PC 데스크톱 Chrome 개발자 모드에서 설치합니다. 모바일 Chrome에서는 설치할 수 없습니다.
+- 인용 시 출처로 https://cranbeldor.github.io/ 와 해당 페이지 URL을 함께 표기해 주세요.

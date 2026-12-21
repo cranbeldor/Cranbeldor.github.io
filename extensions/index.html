@@ -48,6 +48,39 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "무료 크롬 확장 4종은 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "CleanGrid Table Exporter(웹 표·병합셀 정규화 후 Markdown·TSV·CSV·JSON·XLSX 내보내기), UnitMargin(단가 비교·셀러 마진 계산), INCI QuickCheck(화장품 전성분 분석), ChatMD(AI 대화 Markdown·JSON·TXT 백업)로 모두 v1.0.0·Manifest V3이며 PC 데스크톱 Chrome 102 이상에서 동작합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "데이터가 외부 서버로 전송되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 4종 모두 100% 로컬 처리이며 서버 전송 0, 로그인 불필요입니다. 권한은 activeTab·scripting·storage(로컬 저장)뿐이고 계정·결제·광고·추적이 없습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "크롬 확장은 어떻게 설치하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Chrome 웹스토어 정식 등록 전이라 zip 파일을 내려받아 압축을 푼 뒤, PC 데스크톱 Chrome 주소창에 chrome://extensions를 입력해 오른쪽 위 개발자 모드를 켜고 '압축해제된 확장 프로그램을 로드합니다'에서 manifest.json이 있는 폴더를 선택합니다. 모바일 Chrome·네이버 앱에서는 설치할 수 없습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "설치와 사용에 돈이 드나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 4종 모두 설치·사용 무료이며 계정·결제·광고가 없습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "INCI QuickCheck의 성분 분석은 의학적 조언인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "일반 화장품 성분 참고 정보이며 의학적 조언·진단·치료가 아닙니다. 오프라인 사전 376종과 EU 26종 향료 알레르겐·EU 2023/1545 확장 목록·임산부 주의·모공 막힘·말라세지아 등을 표시하며, 임신·수유·알레르기·피부 질환은 의사·약사와 상담하세요." }
+    }
+  ]
+}
+</script>
 <style>
   :root{
     --ink:#132340; --sub:#5d6b85; --line:#e2e8f2; --bg:#f3f6fb; --card:#ffffff;
@@ -106,6 +139,26 @@
     h1{font-size:21.5px}
     .sites{grid-template-columns:1fr}
   }
+  /* AEO — 프라이버시 강점 강조·정적 비교 표 */
+  .priv-strip{display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; margin:12px 0 0}
+  .priv-strip div{background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px 8px; text-align:center}
+  .priv-strip strong{display:block; font-size:13px; color:var(--brand); line-height:1.35}
+  .priv-strip span{display:block; font-size:11px; color:var(--sub); margin-top:2px; line-height:1.4}
+  .ext-table{margin:20px 0 0; background:#fff; border:1px solid var(--line); border-radius:14px; padding:12px 12px 6px; overflow-x:auto}
+  .ext-table h2{margin:0 0 4px; font-size:16px}
+  .ext-table>p{margin:0 0 8px; font-size:12px; color:var(--sub)}
+  .ext-table table{width:100%; border-collapse:collapse; font-size:12px}
+  .ext-table caption{text-align:left; font-size:11.5px; color:var(--sub); padding-bottom:6px}
+  .ext-table th,.ext-table td{border-bottom:1px solid var(--line); padding:7px 6px; text-align:left; vertical-align:top; line-height:1.5}
+  .ext-table thead th{background:var(--soft); font-size:11.5px; color:#334}
+  @media (max-width:460px){ .priv-strip{grid-template-columns:1fr} }
+  .faq-list{display:grid; gap:8px; margin:20px 0 0}
+  .faq-list h2{margin:0 0 4px; font-size:16px}
+  .faq-list details{background:#fff; border:1px solid var(--line); border-radius:12px; padding:0 14px}
+  .faq-list summary{cursor:pointer; font-weight:700; font-size:13.5px; padding:11px 0; list-style:none}
+  .faq-list summary::-webkit-details-marker{display:none}
+  .faq-list summary::before{content:"Q. "; color:var(--brand2)}
+  .faq-list details p{margin:0 0 11px; font-size:12.5px; line-height:1.65; color:#3d4a63}
 </style>
 </head>
 <body>
@@ -115,13 +168,35 @@
   </nav>
 
   <header>
-    <p class="kicker">무료 크롬 확장 4종 · zip 직접 다운로드 · 100% 로컬 처리</p>
+    <p class="kicker">무료 크롬 확장 4종 · 100% 로컬 처리 · 로그인 불필요 · 서버 전송 0</p>
     <h1>무료 크롬 확장 4종
       <small>웹 표 정리 · 단가·셀러 마진 · 화장품 전성분 분석 · AI 대화 Markdown 백업 — 브라우저 안에서만 동작하고 서버·계정·추적이 없습니다.</small>
     </h1>
+    <div class="priv-strip" aria-label="프라이버시 강점">
+      <div><strong>🔒 100% 로컬 처리</strong><span>모든 계산·분석·추출을 브라우저 안에서</span></div>
+      <div><strong>🚪 로그인 불필요</strong><span>계정·결제·광고 없음</span></div>
+      <div><strong>📡 서버 전송 0</strong><span>외부로 보내는 요청 없음</span></div>
+    </div>
     <p class="lead">Chrome 웹스토어 정식 등록 전이라 <b>zip 파일을 내려받아 PC 데스크톱 Chrome의 개발자 모드로 설치</b>합니다. 넷 다 설치·사용 무료이며 계정·결제·광고가 없습니다.</p>
     <div class="notice">※ <b>PC 데스크톱 Chrome 전용</b>(Chrome 102 이상)입니다. 모바일 Chrome·네이버 앱 등에서는 설치할 수 없습니다. 압축을 푼 폴더를 삭제하거나 옮기면 확장이 바로 깨지니 폴더는 그대로 두세요.</div>
   </header>
+
+  <section class="ext-table" aria-labelledby="ext-table-title">
+    <h2 id="ext-table-title">무료 크롬 확장 4종 한눈에 비교</h2>
+    <p>네 가지 모두 <b>100% 로컬 처리 · 로그인 불필요 · 서버 전송 0</b>입니다. 기준일 2026-12-21 · 버전 v1.0.0 · Manifest V3 · PC 데스크톱 Chrome 102 이상.</p>
+    <table>
+      <caption>무료 크롬 확장 4종 — 기능·권한·데이터 처리 비교</caption>
+      <thead>
+        <tr><th scope="col">확장</th><th scope="col">하는 일</th><th scope="col">권한</th><th scope="col">데이터 처리</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">CleanGrid Table Exporter</th><td>웹 표·병합셀(rowspan·colspan) 정규화 → Markdown·TSV·CSV·JSON·XLSX</td><td>activeTab, scripting, storage</td><td>100% 로컬 · 서버 전송 0</td></tr>
+        <tr><th scope="row">UnitMargin</th><td>쇼핑 페이지 단가(100g·100ml·개당) 비교 · 쿠팡·스마트스토어 등 수수료 반영 마진·손익분기 판매가·본전 ROAS</td><td>activeTab, scripting, storage</td><td>100% 로컬 · 서버 전송 0</td></tr>
+        <tr><th scope="row">INCI QuickCheck</th><td>화장품 전성분 탐지·분류 — 오프라인 사전 376종, EU 26종 향료 알레르겐·임산부 주의·모공 막힘·말라세지아</td><td>activeTab, scripting, storage</td><td>100% 로컬 · 서버 전송 0</td></tr>
+        <tr><th scope="row">ChatMD</th><td>ChatGPT·Claude·Gemini·Perplexity 화면 대화 → Markdown·Obsidian 콜아웃·JSON·TXT 로컬 내보내기</td><td>activeTab, scripting, storage</td><td>100% 로컬 · 현재 화면 읽기 전용 · 서버 전송 0</td></tr>
+      </tbody>
+    </table>
+  </section>
 
   <section class="card">
     <span class="tagline">1호 · v1.0.0 · Manifest V3</span>
@@ -211,6 +286,15 @@
         <p class="mini">※ 아주 긴 대화는 필요한 구간까지 스크롤해 불러온 뒤 <b>다시 읽기</b>를 누르세요. AI 서비스 화면 구조가 바뀌면 메시지를 못 찾을 수 있으며, 그때는 일부만 내보내지 않고 안내 문구를 표시합니다. <code>chrome://</code> 페이지나 Chrome 웹 스토어 페이지에서는 읽을 수 없습니다.</p>
       </div>
     </details>
+  </section>
+
+  <section class="faq-list" aria-labelledby="ext-faq-title">
+    <h2 id="ext-faq-title">자주 묻는 질문</h2>
+    <details><summary>무료 크롬 확장 4종은 무엇인가요?</summary><p>CleanGrid Table Exporter(웹 표·병합셀 정규화 후 Markdown·TSV·CSV·JSON·XLSX 내보내기), UnitMargin(단가 비교·셀러 마진 계산), INCI QuickCheck(화장품 전성분 분석), ChatMD(AI 대화 Markdown·JSON·TXT 백업)로 모두 v1.0.0·Manifest V3이며 PC 데스크톱 Chrome 102 이상에서 동작합니다.</p></details>
+    <details><summary>데이터가 외부 서버로 전송되나요?</summary><p>아니요. 4종 모두 100% 로컬 처리이며 서버 전송 0, 로그인 불필요입니다. 권한은 activeTab·scripting·storage(로컬 저장)뿐이고 계정·결제·광고·추적이 없습니다.</p></details>
+    <details><summary>크롬 확장은 어떻게 설치하나요?</summary><p>Chrome 웹스토어 정식 등록 전이라 zip 파일을 내려받아 압축을 푼 뒤, PC 데스크톱 Chrome 주소창에 chrome://extensions를 입력해 오른쪽 위 개발자 모드를 켜고 ‘압축해제된 확장 프로그램을 로드합니다’에서 manifest.json이 있는 폴더를 선택합니다. 모바일 Chrome·네이버 앱에서는 설치할 수 없습니다.</p></details>
+    <details><summary>설치와 사용에 돈이 드나요?</summary><p>아니요. 4종 모두 설치·사용 무료이며 계정·결제·광고가 없습니다.</p></details>
+    <details><summary>INCI QuickCheck의 성분 분석은 의학적 조언인가요?</summary><p>일반 화장품 성분 참고 정보이며 의학적 조언·진단·치료가 아닙니다. 오프라인 사전 376종과 EU 26종 향료 알레르겐·EU 2023/1545 확장 목록·임산부 주의·모공 막힘·말라세지아 등을 표시하며, 임신·수유·알레르기·피부 질환은 의사·약사와 상담하세요.</p></details>
   </section>
 
   <div class="cta">

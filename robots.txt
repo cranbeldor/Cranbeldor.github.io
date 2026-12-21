@@ -1,3 +1,40 @@
+# 계산해봄 (cranbeldor.github.io) — AI 검색·인용 봇 명시 허용
+# AI 검색 답변·요약에서 출처로 인용되는 검색·인용 봇을 명시적으로 허용합니다.
+# 학습 전용 봇(GPTBot·CCBot 등)도 아래 * 규칙으로 허용하며 따로 차단하지 않습니다.
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: *
 Allow: /
 

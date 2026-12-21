@@ -71,6 +71,39 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "중소기업 취업자 소득세 감면은 누가 받을 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "취업일 기준 만 15~34세 청년(병역 복무 최대 6년 차감)은 소득세 90%·5년, 60세 이상·장애인·경력단절근로자는 70%·3년입니다. 중소기업기본법상 중소기업의 감면대상 24개 업종이어야 하며 임원·최대주주 및 친족, 일용근로자, 4대보험 미가입자는 제외됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "감면 한도는 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2023년 귀속분부터 연 200만 원, 2022년 이전 귀속분은 연 150만 원입니다(소득세 기준이며 지방소득세 10%는 별도 감면)." }
+    },
+    {
+      "@type": "Question",
+      "name": "왜 산출세액의 90%보다 환급액이 적게 나오나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "감면을 받으면 근로소득세액공제도 함께 줄어들기 때문에 단순히 산출세액×90%로 계산한 금액보다 실제 환급액이 적게 나옵니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "지난 연도에 못 받은 감면은 돌려받을 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "미반영 과거 연도분은 경정청구로 소급 환급을 받을 수 있습니다. 이 계산기는 연도별 총급여를 넣으면 지금 경정청구할 수 있는 소급분을 합산합니다. 최종 경정청구·신고는 홈택스에서 확인하세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과가 법적 효력이 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 참고용 모의계산이며 법적·세무적 효력이 없습니다. 2026.12.17 기준 공개 법령(조특법 §30, 조특령 §27, 소득세법 §47·§55·§59)을 반영했고, 감면 적격 여부와 최종 환급액은 국세청·관할 세무서 확인이 필요합니다." }
+    }
+  ]
+}
+</script>
 <style>
   :root{
     --ink:#132340; --sub:#5d6b85; --line:#e2e8f2; --bg:#f3f6fb; --card:#ffffff;
@@ -312,6 +345,30 @@
   </section>
 
   <div id="result" hidden></div>
+
+  <section class="card" aria-labelledby="faq-title">
+    <div class="step"><i class="n">?</i><h2 id="faq-title">자주 묻는 질문</h2></div>
+    <details class="adv">
+      <summary>중소기업 취업자 소득세 감면은 누가 받을 수 있나요?</summary>
+      <div class="advbody"><p class="hint">취업일 기준 만 15~34세 청년(병역 복무 최대 6년 차감)은 소득세 90%·5년, 60세 이상·장애인·경력단절근로자는 70%·3년입니다. 중소기업기본법상 중소기업의 감면대상 24개 업종이어야 하며 임원·최대주주 및 친족, 일용근로자, 4대보험 미가입자는 제외됩니다.</p></div>
+    </details>
+    <details class="adv">
+      <summary>감면 한도는 얼마인가요?</summary>
+      <div class="advbody"><p class="hint">2023년 귀속분부터 연 200만 원, 2022년 이전 귀속분은 연 150만 원입니다(소득세 기준이며 지방소득세 10%는 별도 감면).</p></div>
+    </details>
+    <details class="adv">
+      <summary>왜 산출세액의 90%보다 환급액이 적게 나오나요?</summary>
+      <div class="advbody"><p class="hint">감면을 받으면 근로소득세액공제도 함께 줄어들기 때문에 단순히 산출세액×90%로 계산한 금액보다 실제 환급액이 적게 나옵니다.</p></div>
+    </details>
+    <details class="adv">
+      <summary>지난 연도에 못 받은 감면은 돌려받을 수 있나요?</summary>
+      <div class="advbody"><p class="hint">미반영 과거 연도분은 경정청구로 소급 환급을 받을 수 있습니다. 이 계산기는 연도별 총급여를 넣으면 지금 경정청구할 수 있는 소급분을 합산합니다. 최종 경정청구·신고는 홈택스에서 확인하세요.</p></div>
+    </details>
+    <details class="adv">
+      <summary>계산 결과가 법적 효력이 있나요?</summary>
+      <div class="advbody"><p class="hint">아니요. 참고용 모의계산이며 법적·세무적 효력이 없습니다. 2026.12.17 기준 공개 법령(조특법 §30, 조특령 §27, 소득세법 §47·§55·§59)을 반영했고, 감면 적격 여부와 최종 환급액은 국세청·관할 세무서 확인이 필요합니다.</p></div>
+    </details>
+  </section>
 
   <footer>
     <nav class="footnav" aria-label="계산해봄 다른 계산기">
