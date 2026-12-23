@@ -16,7 +16,14 @@
 <meta property="og:title" content="2026 종합부동산세·분납 계산기">
 <meta property="og:description" content="2026년 종합부동산세를 무료로 계산하세요. 1세대1주택 12억 원·그 외 9억 원 기본공제, 공정시장가액비율 60%, 주택 수별 세율, 고령자·장기보유 세액공제, 세부담상한 150%, 농어촌특별세 20%와 분납 가능액을 한 번에 확인합니다.">
 <meta property="og:url" content="https://cranbeldor.github.io/jongbu/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://cranbeldor.github.io/og/og-jongbu.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="종합부동산세 계산기 — 계산해봄">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cranbeldor.github.io/og/og-jongbu.png">
+<meta name="twitter:image:alt" content="종합부동산세 계산기 — 계산해봄">
 <meta name="twitter:title" content="2026 종합부동산세·분납 계산기">
 <meta name="twitter:description" content="2026년 종합부동산세를 무료로 계산하세요. 1세대1주택 12억 원·그 외 9억 원 기본공제, 공정시장가액비율 60%, 주택 수별 세율, 고령자·장기보유 세액공제, 세부담상한 150%, 농어촌특별세 20%와 분납 가능액을 한 번에 확인합니다.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M9 10h14v4H9zm0 7h4v5H9zm5 0h4v5h-4zm5 0h4v5h-4z' fill='%23fff'/%3E%3C/svg%3E">
@@ -41,7 +48,7 @@
     "공정시장가액비율 60% 적용 과세표준과 주택 수별 누진세율",
     "재산세 공제 추정과 1세대1주택 고령자·장기보유 세액공제(최대 80%)",
     "세부담상한 150% 적용 여부와 농어촌특별세 20%",
-    "종부세 250만 원 초과 시 6개월 분납 가능액 계산"
+    "종합부동산세 납부세액(농어촌특별세 포함) 300만 원 초과 시 6개월 분납 가능액 계산"
   ],
   "publisher": {
     "@type": "Organization",
@@ -92,7 +99,7 @@
       "name": "종부세 분납은 어떤 조건인가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "종부세액이 250만 원을 넘으면 신청할 수 있습니다. 250만 원 초과 500만 원 이하이면 250만 원을 초과한 금액을, 500만 원을 넘으면 세액의 50%를 6개월 뒤(다음 해 6월 15일까지) 납부합니다. 분납을 원하면 납부 기한 내에 신청해야 합니다."
+        "text": "종합부동산세 납부세액(농어촌특별세 포함)이 300만 원을 넘으면 신청할 수 있습니다. 300만 원 초과 600만 원 이하이면 300만 원을 초과한 금액을, 600만 원을 넘으면 납부할 세액의 50% 이하를 6개월 뒤(다음 해 6월 15일까지) 납부합니다. 종부세액만 보면 250만 원 초과가 기준인데, 농어촌특별세가 종부세액의 20%라서 농특세 포함 300만 원과 같은 기준선입니다. 종부세를 분납하면 농어촌특별세도 같은 비율로 분납되며, 납부 기한(12월 15일) 내에 홈택스나 관할 세무서에 신청해야 합니다."
       }
     },
     {
@@ -429,7 +436,7 @@ a.tab-btn[aria-current="page"]:hover{color:#fff}
           <tr><th scope="row">1세대1주택 세액공제</th><td>고령자 60세 20%·65세 30%·70세 40%, 장기보유 5년 20%·10년 40%·15년 50%, 합계 최대 80%</td></tr>
           <tr><th scope="row">세부담상한</th><td>직전 연도 종부세액의 150%</td></tr>
           <tr><th scope="row">농어촌특별세</th><td>종부세액의 20% (지방소득세 아님)</td></tr>
-          <tr><th scope="row">분납</th><td>종부세액 250만 원 초과 시 250만 원 초과분, 500만 원 초과 시 50%를 6개월 뒤 납부</td></tr>
+          <tr><th scope="row">분납</th><td>납부할 세액(농어촌특별세 포함) 300만 원 초과 시 300만 원 초과분(600만 원 이하), 600만 원 초과 시 납부할 세액의 50% 이하를 6개월 뒤 납부. 종부세를 분납하면 농어촌특별세도 같은 비율로 분납(종부세액 250만 원 = 농특세 포함 300만 원)</td></tr>
           <tr><th scope="row">납부 일정</th><td>12월 1~15일 납부 (분납분은 다음 해 6월 15일까지)</td></tr>
         </tbody>
       </table>
@@ -437,7 +444,7 @@ a.tab-btn[aria-current="page"]:hover{color:#fff}
 
     <h3>결과를 읽는 법</h3>
     <p>결과의 <strong>총 납부세액</strong>은 종부세와 농어촌특별세를 합한 금액입니다. 12월에 내는 재산세와는 별개로 부과되며, 표의 ‘재산세 공제(추정)’는 종부세에서 재산세와 중복되는 부분을 빼 주는 금액입니다. 공시가격과 표준세율로 추정한 값이라 실제 고지서와 약간 차이가 날 수 있습니다.</p>
-    <p><strong>분납</strong>은 종부세액이 250만 원을 넘을 때 신청할 수 있습니다. 250만 원 초과 500만 원 이하이면 초과분만, 500만 원 초과면 세액의 50%를 6개월 뒤에 내면 되므로, 목돈 부담을 줄이고 싶을 때 활용하세요.</p>
+    <p><strong>분납</strong>은 종합부동산세 납부세액(농어촌특별세 포함)이 300만 원을 넘을 때 신청할 수 있습니다. 300만 원 초과 600만 원 이하이면 300만 원을 넘는 금액만, 600만 원을 초과하면 납부할 세액의 50% 이하를 6개월 뒤(다음 해 6월 15일까지)에 내면 되므로, 목돈 부담을 줄이고 싶을 때 활용하세요. 농어촌특별세는 종부세액의 20%라서 종부세액 250만 원이 농특세 포함 300만 원과 같은 기준선이고, 종부세를 분납하면 농어촌특별세도 같은 비율로 분납됩니다.</p>
     <div class="notice">공시가격은 매년 4월 말 확정되고, 세부담상한은 직전 연도에 실제로 낸 종부세액을 기준으로 판단합니다. 재산세 공제·공동명의 특례·합산배제(임대주택 등)는 개별 사실관계에 따라 달라지므로, 정확한 금액은 12월 고지서와 위택스에서 확인하세요.</div>
 
     <h3>자주 묻는 질문 (FAQ)</h3>
@@ -459,7 +466,7 @@ a.tab-btn[aria-current="page"]:hover{color:#fff}
       </details>
       <details>
         <summary>종부세 분납은 어떤 조건인가요?</summary>
-        <p>종부세액이 250만 원을 넘으면 신청할 수 있습니다. 250만 원 초과 500만 원 이하이면 250만 원을 초과한 금액을, 500만 원을 넘으면 세액의 50%를 6개월 뒤(다음 해 6월 15일까지) 납부합니다. 분납을 원하면 납부 기한 내에 신청해야 합니다.</p>
+        <p>종합부동산세 납부세액(농어촌특별세 포함)이 300만 원을 넘으면 신청할 수 있습니다. 300만 원 초과 600만 원 이하이면 300만 원을 초과한 금액을, 600만 원을 넘으면 납부할 세액의 50% 이하를 6개월 뒤(다음 해 6월 15일까지) 납부합니다. 종부세액만 보면 250만 원 초과가 기준인데, 농어촌특별세가 종부세액의 20%라서 농특세 포함 300만 원과 같은 기준선입니다. 종부세를 분납하면 농어촌특별세도 같은 비율로 분납되며, 납부 기한(12월 15일) 내에 홈택스나 관할 세무서에 신청해야 합니다.</p>
       </details>
       <details>
         <summary>세부담상한 150%는 무엇인가요?</summary>
@@ -594,9 +601,13 @@ function calcCb(){
   var total = jong + nong;
 
   var distributable = 0, distribNote = '';
-  if(jong > 250*MAN){
-    if(jong <= 500*MAN){ distributable = jong - 250*MAN; distribNote = '250만 원 초과분을 6개월 뒤 납부'; }
-    else { distributable = Math.floor(jong*0.5); distribNote = '세액의 50%를 6개월 뒤 납부'; }
+  /* 국세청 2026-11-26 보도참고자료: 납부할 세액(농어촌특별세 포함) 300만 원 초과 시 분납
+     - 300만 원 초과 600만 원 이하: 납부할 세액 - 300만 원
+     - 600만 원 초과: 납부할 세액의 50% 이하
+     농특세가 종부세액의 20%이므로 본세 250만 원 = 농특세 포함 300만 원(같은 기준선) */
+  if(total > 300*MAN){
+    if(total <= 600*MAN){ distributable = total - 300*MAN; distribNote = '농특세 포함 300만 원 초과분을 6개월 뒤 납부'; }
+    else { distributable = Math.floor(total*0.5); distribNote = '납부할 세액의 50% 이하를 6개월 뒤 납부'; }
   }
 
   var html = '';
