@@ -336,7 +336,7 @@ input[type=number]{-moz-appearance:textfield}
       <li>입력값 서버 전송 0</li>
       <li>계산기 10종 + 확장 5종</li>
       <li><a href="https://cranbeldor.github.io/extensions/">확장 zip 받기 →</a></li>
-      <li><a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 32종 →</a></li>
+      <li><a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 34종 →</a></li>
     </ul>
   </section>
   <div class="page-intro">
@@ -1025,7 +1025,7 @@ input[type=number]{-moz-appearance:textfield}
       <a href="https://hakgun.pages.dev/">학군 — 아파트 단지별 학교·학원 비교</a>
     </div>
     <div class="links">
-      <a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 32종 전체 보기</a>
+      <a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 34종 전체 보기</a>
       <a href="https://cranbeldor.github.io/sitemap.xml">사이트맵</a>
     </div>
     <p>계산해봄은 2026년 세법·플랫폼 요금 기준으로 만든 무료 간이 계산기입니다. 결과는 참고용이며 법적·세무 자문이 아닙니다. 실제 신고·납부 금액은 국세청 홈택스, 위택스, 각 플랫폼 정산서를 확인하세요.</p>
@@ -1043,6 +1043,11 @@ input[type=number]{-moz-appearance:textfield}
 var won = function(n){
   if(!isFinite(n)) n = 0;
   return Math.round(n).toLocaleString('ko-KR') + '원';
+};
+var neg = function(n){
+  if(!isFinite(n)) n = 0;
+  n = Math.round(n);
+  return n === 0 ? '0원' : '-' + won(Math.abs(n));
 };
 var wonShort = function(n){
   n = Math.round(n);
@@ -1207,11 +1212,11 @@ function calcYe(){
   var effRate = gross > 0 ? (totalTax/gross*100) : 0;
   var rows = [
     ['근로소득금액', won(workIncome), 'sub'],
-    ['인적공제', '-'+won(personal)],
-    ['신용카드 등 소득공제', '-'+won(cardDed)],
+    ['인적공제', neg(personal)],
+    ['신용카드 등 소득공제', neg(cardDed)],
     ['과세표준', won(taxBase), 'sub'],
     ['산출세액', won(san)],
-    ['세액공제 합계', '-'+won(creditSum)],
+    ['세액공제 합계', neg(creditSum)],
     ['적용 공제 방식', usedStandard ? '표준세액공제 13만 원' : '특별세액공제', 'sub'],
     ['결정세액(국세)', won(decided)],
     ['지방소득세(10%)', won(localTax)],
@@ -1330,9 +1335,9 @@ function calcGt(){
     ['양도차익', won(gain)],
   ];
   if(isOne && sell > 1200000000) rows.push(['과세 양도차익(안분)', won(taxableGain), 'sub']);
-  rows.push(['장기보유특별공제 ('+ltRate+'%)', '-'+won(ltDed)]);
+  rows.push(['장기보유특별공제 ('+ltRate+'%)', neg(ltDed)]);
   if(ltNote) rows.push([ltNote, '', 'sub']);
-  rows.push(['기본공제', '-'+won(Math.min(250*MAN, Math.max(0, baseDed - taxBase)))]);
+  rows.push(['기본공제', neg(Math.min(250*MAN, Math.max(0, baseDed - taxBase)))]);
   rows.push(['과세표준', won(taxBase), 'sub']);
   rows.push(['세율', rateNote || '-', 'sub']);
   rows.push(['산출세액', won(tax)]);
@@ -1409,12 +1414,12 @@ function calcCb(){
   html += '<div class="kpi-sub">종부세 '+won(jong)+' + 농어촌특별세 '+won(nong)+'</div></div>';
 
   var rows = [
-    ['기본공제', '-'+won(basicDed), 'sub'],
+    ['기본공제', neg(basicDed), 'sub'],
     ['공정시장가액비율', '60%', 'sub'],
     ['과세표준', won(jaeBase)],
     ['산출세액', won(san)],
-    ['재산세 공제(추정)', '-'+won(jaeDed)],
-    ['1세대1주택 세액공제', rateSum > 0 ? '-'+won(credit)+' ('+rateSum+'%)' : '해당 없음'],
+    ['재산세 공제(추정)', neg(jaeDed)],
+    ['1세대1주택 세액공제', rateSum > 0 ? neg(credit)+' ('+rateSum+'%)' : '해당 없음'],
     ['세부담상한 적용', capped ? '적용됨 (전년 150%)' : '해당 없음', 'sub'],
     ['종합부동산세', won(jong), 'sub'],
     ['농어촌특별세(20%)', won(nong)],
@@ -1455,7 +1460,7 @@ function calcOs(){
 
   var rows = [
     ['양도차익', won(gain)],
-    ['기본공제 (250만 원 한도)', '-'+won(baseDed)],
+    ['기본공제 (250만 원 한도)', neg(baseDed)],
     ['과세표준', won(taxBase), 'sub'],
     ['양도소득세 (20%)', won(tax)],
     ['지방소득세 (2%)', won(local)],
@@ -1525,10 +1530,10 @@ function calcDe(){
 
   var rows = [
     ['판매가 (부가세 포함)', won(P)],
-    ['중개·결제 수수료 ('+pct((rm+rp)*100)+')', '-'+won(fee)],
-    ['가게부담 배달비', '-'+won(type==='general'?D:1.1*D)],
-    ['식재료비', '-'+won(type==='general'?C/1.1:C)],
-    ['포장·부자재비', '-'+won(type==='general'?K/1.1:K)],
+    ['중개·결제 수수료 ('+pct((rm+rp)*100)+')', neg(fee)],
+    ['가게부담 배달비', neg(type==='general'?D:1.1*D)],
+    ['식재료비', neg(type==='general'?C/1.1:C)],
+    ['포장·부자재비', neg(type==='general'?K/1.1:K)],
     ['실순이익', won(profit), 'total']
   ];
   html += '<table class="breakdown">';

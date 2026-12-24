@@ -2,14 +2,14 @@
 
 > 계산해봄은 2026년 세법·금융·플랫폼 요금 기준으로 만든 무료 간이 계산기 10종과 100% 로컬 처리 무료 크롬 확장 5종을 제공하는 한국어 웹 도구입니다. 회원가입·로그인·설치 없이 브라우저에서 바로 계산하며, 입력값은 서버로 전송되지 않습니다. 결과는 참고용 모의계산이며 법적·세무 자문이 아닙니다.
 
-기준일: 2026-12-21 (계산기별 기준 법령·갱신일은 각 페이지 표기)
+기준일: 2026-12-25 (계산기별 기준 법령·갱신일은 각 페이지 표기)
 운영: 계산해봄 (cranbeldor.github.io) · 한국어(ko-KR) · 무료 · 광고·추적 최소화
 정적 HTML: 모든 계산기·안내 페이지는 JavaScript 없이도 본문이 읽히는 정적 HTML입니다. 각 계산기 페이지에 WebApplication·FAQPage·BreadcrumbList, 홈에는 WebApplication·FAQPage·ItemList·WebSite, 확장 랜딩에는 CollectionPage·FAQPage JSON-LD를 포함합니다.
 
 ## 핵심 페이지
 - [계산해봄 홈](https://cranbeldor.github.io/): 무료 계산기 10종 통합 화면. 탭에서 바로 계산하고 결과를 URL로 공유.
 - [무료 크롬 확장 5종](https://cranbeldor.github.io/extensions/): zip 다운로드·1분 설치 안내. 100% 로컬 처리 · 로그인 불필요 · 서버 전송 0.
-- [실무 엑셀 템플릿 32종 (리틀리 에일렌)](https://litt.ly/cranbeldor): 계산 결과를 보관·제출하는 유료 엑셀 템플릿 상점.
+- [실무 엑셀 템플릿 34종 (리틀리 에일렌)](https://litt.ly/cranbeldor): 계산 결과를 보관·제출하는 유료 엑셀 템플릿 상점.
 
 ## 무료 계산기 10종
 - [2026 연말정산 환급액 계산기](https://cranbeldor.github.io/yeonmal/): 총급여·부양가족·카드·월세·연금계좌 입력 → 예상 환급액·결정세액 (2025년 귀속).

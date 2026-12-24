@@ -388,7 +388,7 @@
       <label class="f"><span>지역</span>
         <select id="region">
           <option value="metro" selected>수도권·규제지역 (서울·경기·인천 포함)</option>
-          <option value="local">지방 비규제지역 (2026.12.31까지 2단계)</option>
+          <option value="local">지방 비규제지역 (2027.6.30까지 2단계)</option>
         </select>
       </label>
       <label class="f"><span>금리 유형 (스트레스 적용비율)</span>
@@ -443,7 +443,7 @@
         </select>
       </label>
       <label class="f"><span>적용 수수료율</span>
-        <div class="inline"><input type="text" id="feeRate" inputmode="decimal" placeholder="0.55" autocomplete="off"><span class="unit">%</span></div>
+        <div class="inline"><input type="text" id="feeRate" inputmode="decimal" placeholder="0.55" value="0.55" autocomplete="off"><span class="unit">%</span></div>
       </label>
     </div>
     <p class="hint">· 2026년 공시 대표 요율(은행연합회 소비자포털, 2026년 기준). 상품·약정 시점·개인 조건에 따라 달라지므로 약정서의 요율을 확인해 직접 입력하세요.<br>· 2025.1.13 이후 신규 대출은 실비용 범위에서 요율을 산정해 대폭 낮아졌고, 기존 대출은 약정 당시 요율이 유지됩니다.</p>
@@ -468,7 +468,7 @@
     <h3>2) 2026년 하반기 스트레스 금리 (지역·금리유형별)</h3>
     <div class="tblscroll">
     <table>
-      <thead><tr><th>구분</th><th>수도권·규제지역</th><th>지방 비규제 (2026.12.31까지)</th></tr></thead>
+      <thead><tr><th>구분</th><th>수도권·규제지역</th><th>지방 비규제 (2027.6.30까지)</th></tr></thead>
       <tbody>
         <tr><th>변동형</th><td>+3.00%p</td><td>+0.75%p</td></tr>
         <tr><th>혼합형 · 고정 30% 미만</th><td>+2.40%p</td><td>+0.45%p</td></tr>
@@ -545,7 +545,7 @@
     <h3>LTV·DSR·DTI 네 관문 한도와 취득세·분양권 잔금까지 계산하려면?</h3>
     <p>이 계산기는 DSR과 월 상환액·중도상환수수료만 다룹니다. 부동산 자금 계산 엑셀은 LTV·DSR·DTI·총액한도 중 가장 작은 값과 병목 기준을 알려 주고, 취득세·중개보수·등기비, 상환방식 3종 비교, 청약 가점, 분양권 잔금 타임라인을 한 파일에서 계산합니다.</p>
     <a class="paid" href="https://litt.ly/cranbeldor/sale/AmJwfcS" target="_blank" rel="noopener">부동산 자금 계산 엑셀 보기 · 5,000원</a>
-    <a class="free" href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 32종 전체 보기</a>
+    <a class="free" href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 34종 전체 보기</a>
     <small>수령 후 7일 이내 사유 불문 전액 환불 · 금융 자문이 아닌 계산 도구입니다</small>
   </div>
 
@@ -620,7 +620,7 @@
     if (s === 3 || s === 2.4 || s === 1.8 || s === 1.2 || s === 0.9 || s === 0.6 || s === 0.3 || s === 0.15) str = s.toFixed(2);
     return '+' + str + '%p';
   }
-  function regionName(region) { return region === 'local' ? '지방 비규제(2026.12.31까지 2단계)' : '수도권·규제지역'; }
+  function regionName(region) { return region === 'local' ? '지방 비규제(2027.6.30까지 2단계)' : '수도권·규제지역'; }
 
   /* ---------- 상환 계산 ---------- */
   function monthlyEqual(P, ratePct, years) {
@@ -699,7 +699,8 @@
     if (prepayAmt <= 0) prepayAmt = amount;
     var elapsed = Math.floor(parseNum($('elapsed').value));
     if (elapsed < 0) elapsed = 0;
-    var feeRate = parseNum($('feeRate').value);
+    var feeRateRaw = String($('feeRate').value == null ? '' : $('feeRate').value).trim();
+    var feeRate = feeRateRaw === '' ? parseNum($('feePreset').value) : parseNum(feeRateRaw);
 
     if (!(income > 0)) {
       out.hidden = false;
@@ -894,6 +895,7 @@
     run(false);
   });
 
+  if (!$('feeRate').value.trim()) $('feeRate').value = $('feePreset').value;
   updateStress();
 })();
 </script>

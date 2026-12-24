@@ -545,7 +545,7 @@ a.tab-btn[aria-current="page"]:hover{color:#fff}
       <a href="https://cranbeldor.github.io/">전체 계산기 허브</a> · <a href="https://cranbeldor.github.io/yeonmal/">연말정산</a> · <a href="https://cranbeldor.github.io/yangdo/">양도소득세</a> · <a href="https://cranbeldor.github.io/jongbu/">종부세</a> · <a href="https://cranbeldor.github.io/haeoe/">해외주식</a> · <a href="https://cranbeldor.github.io/baedal/">배달마진</a> · <a href="https://cranbeldor.github.io/year-end-tax/">카드 공제</a> · <a href="https://cranbeldor.github.io/mortgage-dsr/">주담대 DSR</a> · <a href="https://cranbeldor.github.io/unit-margin/">단가·마진</a> · <a href="https://cranbeldor.github.io/inci-quickcheck/">전성분 분석</a> · <a href="https://hakgun.pages.dev/">학군</a>
     </nav>
     <div class="links">
-      <a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 32종 전체 보기</a>
+      <a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 34종 전체 보기</a>
       <a href="https://cranbeldor.github.io/sitemap.xml">사이트맵</a>
     </div>
     <p>계산해봄은 2026년 세법·플랫폼 요금 기준으로 만든 무료 간이 계산기입니다. 결과는 참고용이며 법적·세무 자문이 아닙니다. 실제 신고·납부 금액은 국세청 홈택스, 위택스, 각 플랫폼 정산서를 확인하세요.</p>
@@ -562,6 +562,11 @@ a.tab-btn[aria-current="page"]:hover{color:#fff}
 var won = function(n){
   if(!isFinite(n)) n = 0;
   return Math.round(n).toLocaleString('ko-KR') + '원';
+};
+var neg = function(n){
+  if(!isFinite(n)) n = 0;
+  n = Math.round(n);
+  return n === 0 ? '0원' : '-' + won(Math.abs(n));
 };
 var wonShort = function(n){
   n = Math.round(n);
@@ -652,10 +657,10 @@ function calcDe(){
 
   var rows = [
     ['판매가 (부가세 포함)', won(P)],
-    ['중개·결제 수수료 ('+pct((rm+rp)*100)+')', '-'+won(fee)],
-    ['가게부담 배달비', '-'+won(type==='general'?D:1.1*D)],
-    ['식재료비', '-'+won(type==='general'?C/1.1:C)],
-    ['포장·부자재비', '-'+won(type==='general'?K/1.1:K)],
+    ['중개·결제 수수료 ('+pct((rm+rp)*100)+')', neg(fee)],
+    ['가게부담 배달비', neg(type==='general'?D:1.1*D)],
+    ['식재료비', neg(type==='general'?C/1.1:C)],
+    ['포장·부자재비', neg(type==='general'?K/1.1:K)],
     ['실순이익', won(profit), 'total']
   ];
   html += '<table class="breakdown">';
