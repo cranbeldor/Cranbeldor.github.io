@@ -400,7 +400,7 @@
       &nbsp;&nbsp;산출세액 = 과세표준 × 세율 − 누진공제 (§55①: 1,400만 6% · 5,000만 15% · 8,800만 24% · 1.5억 35% · 3억 38% · 5억 40% · 10억 42% · 초과 45%)<br>
       <b>자녀세액공제(§59의2)</b> = 2027년 귀속 10세 이상(2017년생 제외) 자녀 1명 25만 · 2명 55만 · 3명 이상 55만 + 2명 초과 1명당 40만 원 (세액공제)
     </div>
-    <p class="mini">· 공적연금만 있는 경우의 812만 5,000원(2026년 귀속 516만 6,666원)은 연금소득공제 조문으로 소득금액이 정확히 300만 원(100만 원)이 되는 총연금액입니다. · 자녀세액공제는 기본공제대상 자녀·손자녀가 대상이고, 지방소득세도 함께 줄어드는 것으로 계산했습니다. · §59의2①은 ‘기본공제대상자에 해당하는 자녀·손자녀’로서 10세 이상(2027년 귀속)만 규정하고 나이 상한은 없습니다. §50①3호 괄호가 제51조①2호의 장애인은 나이 제한을 받지 않는다고 정하므로, 2000년생 장애 자녀(2027년 만 27세)처럼 20세가 넘어도 장애인으로서 기본공제대상자가 되면 자녀세액공제 대상입니다.</p>
+    <p class="mini">· 공적연금만 있는 경우의 812만 5,000원(2026년 귀속 516만 6,666원)은 연금소득공제 조문으로 소득금액이 정확히 300만 원(100만 원)이 되는 총연금액입니다. · 소득 유형 ‘근로+다른 소득’에 공적연금이 있으면 연금소득금액(총연금 − 연금소득공제)도 소득금액 합계액에 더합니다(§50①3호). · 자녀세액공제는 기본공제대상 자녀·손자녀가 대상이고, 지방소득세도 함께 줄어드는 것으로 계산했습니다. · §59의2①은 ‘기본공제대상자에 해당하는 자녀·손자녀’로서 10세 이상(2027년 귀속)만 규정하고 나이 상한은 없습니다. §50①3호 괄호가 제51조①2호의 장애인은 나이 제한을 받지 않는다고 정하므로, 2000년생 장애 자녀(2027년 만 27세)처럼 20세가 넘어도 장애인으로서 기본공제대상자가 되면 자녀세액공제 대상입니다.</p>
 
     <h3>가족 1명 기준 판정 예시 (2027년 귀속)</h3>
     <div class="tblscroll">
@@ -696,7 +696,7 @@
       return { ok: m.salary <= L.salary, value: m.salary, limit: L.salary, income: workIncome(m.salary) };
     }
     if (m.kind === 'work_other') {
-      var a = workIncome(m.salary) + m.other;
+      var a = workIncome(m.salary) + m.other + pensionIncome(m.pension);
       return { ok: a <= L.income, value: a, limit: L.income, income: a };
     }
     if (m.kind === 'pension') {
@@ -736,6 +736,7 @@
     m.y2026 = judge(m, 2026);
     m.y2027 = judge(m, 2027);
     m.childCredit = !!(active && m.y2027.eligible && rel === 'desc' && childCreditAge(birth, 2027));
+    m.childCredit2026 = !!(active && m.y2026.eligible && rel === 'desc' && childCreditAge(birth, 2026));
     return m;
   }
 
@@ -747,7 +748,7 @@
     for (i = 0; i < rawMembers.length; i++) members.push(normMember(rawMembers[i], i));
     var n2027 = 0, n2026 = 0, basic2027 = 0, basic2026 = 0;
     var elderCount2027 = 0, elderAdd2027 = 0, disCount2027 = 0, disAdd2027 = 0;
-    var elderAdd2026 = 0, disAdd2026 = 0, ccCount = 0;
+    var elderAdd2026 = 0, disAdd2026 = 0, ccCount = 0, ccCount2026 = 0;
     for (i = 0; i < members.length; i++) {
       var m = members[i];
       if (!m.active) continue;
@@ -762,12 +763,14 @@
       elderAdd2026 += m.y2026.elder;
       disAdd2026 += m.y2026.dis;
       if (m.childCredit) ccCount++;
+      if (m.childCredit2026) ccCount2026++;
     }
     var add2027 = elderAdd2027 + disAdd2027;
     var add2026 = elderAdd2026 + disAdd2026;
     var ded27 = basic2027 + add2027;
     var ded26 = basic2026 + add2026;
     var ccAmt = creditOf(ccCount);
+    var ccAmt2026 = creditOf(ccCount2026);
     var tax = null;
     if (taxBase > 0) {
       var after = Math.max(0, taxBase - ded27);
@@ -781,6 +784,8 @@
       var ta26 = taxOf(after26);
       var saved26 = tb - ta26;
       var local26 = pctRound(saved26, 10);
+      var cApp26 = Math.min(ccAmt2026, ta26);
+      var cLocal26 = pctRound(cApp26, 10);
       tax = {
         base: taxBase, rate: marginalRate(taxBase), after: after,
         taxBefore: tb, taxAfter: ta, saved: saved, localSaved: local, totalSaved: saved + local,
@@ -788,8 +793,9 @@
         grandTotalSaved: saved + local + cApp + cLocal,
         after2026: after26, taxAfter2026: ta26, saved2026: saved26, localSaved2026: local26,
         totalSaved2026: saved26 + local26,
-        grandTotalSaved2026: saved26 + local26 + cApp + cLocal,
-        diffSaved: (saved + local + cApp + cLocal) - (saved26 + local26 + cApp + cLocal),
+        creditApplied2026: cApp26, creditLocal2026: cLocal26, creditTotalSaved2026: cApp26 + cLocal26,
+        grandTotalSaved2026: saved26 + local26 + cApp26 + cLocal26,
+        diffSaved: (saved + local + cApp + cLocal) - (saved26 + local26 + cApp26 + cLocal26),
         deductionDelta: ded27 - ded26
       };
     }
@@ -801,7 +807,7 @@
       disCount2027: disCount2027, disAdd2027: disAdd2027,
       add2027: add2027, elderAdd2026: elderAdd2026, disAdd2026: disAdd2026, add2026: add2026,
       deduction2027: ded27, deduction2026: ded26, diff: ded27 - ded26,
-      childCredit: { count: ccCount, amount: ccAmt }, tax: tax
+      childCredit: { count: ccCount, amount: ccAmt }, childCredit2026: { count: ccCount2026, amount: ccAmt2026 }, tax: tax
     };
   }
 
@@ -839,7 +845,7 @@
     '<div class="grid" style="margin-top:11px">' +
       '<label class="f"><span>소득 유형</span><select class="m-kind">' +
         '<option value="work" selected>근로소득만 (총급여 입력)</option>' +
-        '<option value="work_other">근로 + 다른 소득 (사업·기타 등)</option>' +
+        '<option value="work_other">근로 + 다른 소득 (사업·기타·공적연금 등)</option>' +
         '<option value="pension">공적연금만 (총연금액 입력)</option>' +
         '<option value="other">사업·기타소득만 (소득금액 입력)</option>' +
       '</select></label>' +
@@ -879,7 +885,7 @@
 
   function incomeDesc(m) {
     if (m.kind === 'work') return '총급여 ' + amtShort(m.salary);
-    if (m.kind === 'work_other') return '총급여 ' + amtShort(m.salary) + ' + 다른 소득 ' + amtShort(m.other);
+    if (m.kind === 'work_other') return '총급여 ' + amtShort(m.salary) + ' + 다른 소득 ' + amtShort(m.other) + (m.pension > 0 ? ' + 공적연금 ' + amtShort(m.pension) : '');
     if (m.kind === 'pension') return '공적연금 ' + amtShort(m.pension);
     return '소득금액 ' + amtShort(m.other);
   }
@@ -998,15 +1004,17 @@
 
     /* ---- 6) 자녀세액공제 ---- */
     var descEligible = active.filter(function (m) { return m.rel === 'desc' && m.y2027.eligible; });
-    if (descEligible.length > 0) {
-      var cc = r.childCredit;
+    var descEligible2026 = active.filter(function (m) { return m.rel === 'desc' && m.y2026.eligible; });
+    if (descEligible.length > 0 || r.childCredit2026.count > 0) {
+      var cc = r.childCredit, cc26 = r.childCredit2026;
       out.push('<div class="sechead"><h3>자녀세액공제 (2027년 귀속)</h3><em>소득세법 §59의2 · 10세 이상, 2017년생 제외</em></div>' +
         '<div class="tblscroll"><table class="bt"><tbody>' +
-        '<tr><th>기본공제대상 자녀·손자녀</th><td>' + descEligible.length + '명</td></tr>' +
+        '<tr><th>기본공제대상 자녀·손자녀 (2027)</th><td>' + descEligible.length + '명</td></tr>' +
         '<tr><th>그중 10세 이상 (2017년생 제외)</th><td>' + cc.count + '명</td></tr>' +
         '<tr class="total"><th>자녀세액공제 (세액공제)</th><td>' + won(cc.amount) + '</td></tr>' +
+        '<tr><th>참고 — 2026년 귀속(종전) 자녀세액공제</th><td>기본공제대상 ' + descEligible2026.length + '명 중 9세 이상(2017년생 제외) ' + cc26.count + '명 → ' + won(cc26.amount) + '</td></tr>' +
         '</tbody></table></div>' +
-        '<p class="mini">· 2027년 귀속 기준 10세 이상은 2016년생 이하입니다(2017년생은 부칙 §2③으로 제외, 2018년생은 9세). 1명 25만 · 2명 55만 · 3명 이상 55만 + 2명 초과 1명당 40만 원이며, 자녀가 기본공제대상자여야 합니다. · §59의2①은 10세 이상만 규정하고 나이 상한이 없어, §50①3호 괄호로 나이 제한을 받지 않는 장애인 자녀는 20세가 넘어도 기본공제대상자이면 자녀세액공제 대상입니다.</p>');
+        '<p class="mini">· 2027년 귀속 기준 10세 이상은 2016년생 이하입니다(2017년생은 부칙 §2③으로 제외, 2018년생은 9세). 2026년 귀속은 9세 이상(같은 부칙 §2②1호)이고 2017년생은 두 해 모두 제외되어 연령 경계는 같지만, 기본공제대상자 판정(2026년 소득금액 100만·총급여 500만)이 달라 대상 인원이 달라질 수 있습니다. 1명 25만 · 2명 55만 · 3명 이상 55만 + 2명 초과 1명당 40만 원이며, 자녀가 기본공제대상자여야 합니다. · §59의2①은 10세 이상만 규정하고 나이 상한이 없어, §50①3호 괄호로 나이 제한을 받지 않는 장애인 자녀는 20세가 넘어도 기본공제대상자이면 자녀세액공제 대상입니다.</p>');
     }
 
     /* ---- 7) 절세액 ---- */
@@ -1024,7 +1032,8 @@
           '<tr class="total"><th>총 절세액 (2027년 귀속)</th><td>' + won(t.grandTotalSaved) + '</td></tr>';
       }
       trows += '<tr><th>참고 — 2026년 귀속(종전 기준) 총 절세액</th><td>' + won(t.grandTotalSaved2026) +
-        (t.diffSaved !== 0 ? ' (차이 ' + signedWon(t.diffSaved) + ')' : '') + '</td></tr>';
+        ' (인적공제 ' + won(t.totalSaved2026) + (t.creditTotalSaved2026 > 0 ? ' + 자녀세액공제·지방세 ' + won(t.creditTotalSaved2026) : '') + ')' +
+        (t.diffSaved !== 0 ? ' · 차이 ' + signedWon(t.diffSaved) : '') + '</td></tr>';
       out.push('<div class="sechead"><h3>예상 절세액 (2027년 귀속)</h3><em>과세표준 기준 · 지방소득세 10% 포함</em></div>' +
         '<div class="tblscroll"><table class="bt"><tbody>' + trows + '</tbody></table></div>' +
         '<p class="mini">· 산출세액 = 과세표준 × 세율 − 누진공제(소득세법 §55①). 지방소득세는 소득세액의 10%입니다. 근로소득세액공제·연금보험료공제·특별소득공제 등 다른 공제는 반영하지 않은 단순 비교입니다.</p>');
@@ -1045,10 +1054,11 @@
     var kind = el.querySelector('.m-kind').value;
     var showSalary = (kind === 'work' || kind === 'work_other');
     var showOther = (kind === 'work_other' || kind === 'other');
-    var showPension = (kind === 'pension');
+    var showPension = (kind === 'pension' || kind === 'work_other');
     el.querySelector('.m-f-salary').hidden = !showSalary;
     el.querySelector('.m-f-other').hidden = !showOther;
     el.querySelector('.m-f-pension').hidden = !showPension;
+    el.querySelector('.m-f-pension small').textContent = (kind === 'work_other') ? '공적연금 있으면 입력 · 비과세 연금 제외' : '비과세 연금 제외';
     el.querySelector('.m-l-other').textContent = (kind === 'work_other') ? '다른 소득금액 (만원)' : '소득금액 합계 (만원)';
     el.querySelector('.m-f-living').hidden = !(rel === 'asc' || rel === 'sib');
     var parts = [];
@@ -1057,7 +1067,7 @@
     else if (rel === 'desc') parts.push('직계비속 — 2027년 귀속 20세 이하(2007년생 이상) · 생계 요건 없음');
     else parts.push('형제자매 — 2027년 귀속 20세 이하(2007년생 이상) 또는 60세 이상(1967년생 이하)');
     if (kind === 'work') parts.push('근로소득만 → 총급여 750만 원 이하(2027)');
-    else if (kind === 'work_other') parts.push('총급여 − 근로소득공제 + 다른 소득금액 ≤ 300만 원');
+    else if (kind === 'work_other') parts.push('총급여 − 근로소득공제 + 다른 소득금액 + 연금소득금액 ≤ 300만 원(2027)');
     else if (kind === 'pension') parts.push('총연금 − 연금소득공제 ≤ 300만 원');
     else parts.push('소득금액 합계 ≤ 300만 원');
     el.querySelector('.mhint').textContent = parts.join(' · ');
