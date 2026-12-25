@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>2027 아이맞이지원금 계산기 — 첫째 1,000만원·아동기본수당·차액 정산 | 계산해봄</title>
+<meta name="description" content="2027년 1월 1일 이후 출생아부터 받는 아이맞이지원금(첫째 1,000·둘째 1,200·셋째 1,500만원, 우대지역 +500만원)과 아동기본수당(월 20~30만원, 현금 50%+지역사랑상품권 50%, 가정양육 +30만원)을 계산합니다. 1~6월생 7월 차액 정산까지 무료.">
+<meta name="theme-color" content="#123a63">
+<meta name="keywords" content="아이맞이지원금, 아이맞이지원금 계산기, 2027 아이맞이지원금, 아동기본수당, 아동기본수당 계산기, 1~6월 출생아 차액 정산, 2027년 1월생, 첫째 1000만원, 둘째 1200만원, 셋째 1500만원, 우대지역 500만원, 부모급여, 첫만남이용권, 아동수당, 가정양육 30만원, 지역사랑상품권 50%">
+<meta name="author" content="계산해봄">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="naver-site-verification" content="a1fa47b4f48c183cfce4399f5d0ff42ca47b0bed" />
+<link rel="canonical" href="https://cranbeldor.github.io/child-benefit-2027/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="계산해봄 - 2027 제도변경 무료 계산기">
+<meta property="og:title" content="2027 아이맞이지원금·아동기본수당 계산기 — 첫째 1,000만원·1~6월생 차액 정산">
+<meta property="og:description" content="출생일·순위·지역만 고르면 아이맞이지원금(첫째 1,000만·우대 +500만)과 아동기본수당(월 20~30만, 현금 50%+상품권 50%), 1~6월생 7월 차액 정산까지 무료 계산.">
+<meta property="og:url" content="https://cranbeldor.github.io/child-benefit-2027/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2027 아이맞이지원금·아동기본수당 계산기 — 첫째 1,000만원·1~6월생 차액 정산">
+<meta name="twitter:description" content="아이맞이지원금(첫째 1,000만·우대 +500만)·아동기본수당(월 20~30만, 현금 50%+상품권 50%)·1~6월생 7월 차액 정산 계산. 100% 브라우저 로컬.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M9 10h14v4H9zm0 7h4v5H9zm5 0h4v5h-4zm5 0h4v5h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2027 아이맞이지원금·아동기본수당 계산기 (계산해봄)",
+  "url": "https://cranbeldor.github.io/child-benefit-2027/",
+  "description": "2027년 1월 1일 이후 출생아부터 받는 아이맞이지원금(첫째 1,000만·둘째 1,200만·셋째 이상 1,500만 원, 우대지역 +500만 원)과 아동기본수당(월 20~30만 원, 현금 50% + 지역사랑상품권 50%, 0~1세 가정양육 +30만 원), 2027년 1~6월 출생아의 7월 차액 정산 예상액을 계산합니다.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "dateModified": "2026-12-25",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "featureList": [
+    "출생일 기준 2026-12-31 / 2027-01-01 / 2027-06-30 / 2027-07-01 구간 판별",
+    "출생 순위(첫째·둘째·셋째 이상)와 우대지역 여부에 따른 아이맞이지원금 총액·분기 4회 분할 계산",
+    "아동기본수당 월액과 현금 50% + 지역사랑상품권 50% 분리 표시, 0~1세 가정양육 가산금 반영",
+    "2027년 1~6월 출생아의 7월 차액 정산 예상액(기존 급여 수령 개월 수 입력)",
+    "0~1세 24개월 및 0~12세 156개월 누적 지원액 계산"
+  ],
+  "publisher": { "@type": "Organization", "name": "계산해봄", "url": "https://cranbeldor.github.io/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "계산해봄", "item": "https://cranbeldor.github.io/" },
+    { "@type": "ListItem", "position": 2, "name": "2027 아이맞이지원금·아동기본수당 계산기", "item": "https://cranbeldor.github.io/child-benefit-2027/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "아이맞이지원금은 언제부터 받을 수 있나요?",
+      "acceptedAnswer": {"@type": "Answer", "text": "2027년 1월 1일 이후 출생아부터 받습니다. 2027년 7월 1일 시행 예정이며, 2027년 1~6월 출생아는 출생 월부터 6월까지 기존 첫만남이용권·부모급여·아동수당을 먼저 받고 7월 이후 차액을 정산받습니다. 2026년 12월 31일 이전 출생아는 종전 제도가 유지됩니다. 2026-12-02 국회 예산 의결·2026-12-03 보건복지부 발표 기준이며, 아동수당법 개정안은 2026-12-21 국회 법제사법위원회를 통과한 뒤 본회의 의결·공포를 앞두고 있습니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "아이맞이지원금은 얼마를 받나요?",
+      "acceptedAnswer": {"@type": "Answer", "text": "기본지역은 첫째 1,000만 원, 둘째 1,200만 원, 셋째 이상 1,500만 원이고, 우대지역은 500만 원을 더해 첫째 1,500만 원, 둘째 1,700만 원, 셋째 이상 2,000만 원입니다. 출생 후 1년간 분기별로 4회, 현금으로 나누어 받습니다. 발표 자료에 소득·재산 기준은 없습니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "아동기본수당은 얼마이고 어떻게 지급되나요?",
+      "acceptedAnswer": {"@type": "Answer", "text": "13세 미만 아동에게 기본지역 월 20만 원(현금 10만 원 + 지역사랑상품권 등 10만 원), 우대지역 월 30만 원(현금 15만 원 + 지역사랑상품권 등 15만 원)을 매월 지급합니다. 어린이집을 이용하지 않고 가정에서 양육하는 0~1세는 월 30만 원을 전액 현금으로 추가 지급해, 기본지역 가정양육 0~1세는 월 50만 원(현금 40만 + 상품권 10만), 우대지역은 월 60만 원(현금 45만 + 상품권 15만)이 됩니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "2027년 1~6월 출생아는 7월에 얼마를 정산받나요?",
+      "acceptedAnswer": {"@type": "Answer", "text": "2027년 1~6월 출생아는 상반기에 기존 급여를 먼저 받고, 7월 이후 아이맞이지원금 총액에서 1~6월에 받은 첫만남이용권·부모급여를 뺀 차액을 정산받습니다. 기본지역 첫째 기준 1월생은 첫만남이용권 200만 원 + 부모급여 600만 원(월 100만 원×6개월) = 800만 원을 받고 7월 이후 200만 원을 받으며, 6월생은 300만 원을 받고 700만 원을 받습니다. 아동기본수당 차액은 기수령 개월 × (아동기본수당 월액 − 기존 아동수당 월액)으로, 1월생 기본지역은 6개월 × (20만 − 10만) = 60만 원입니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "2026년생이나 어린이집을 이용하는 아이도 받을 수 있나요?",
+      "acceptedAnswer": {"@type": "Answer", "text": "2026년 12월 31일 이전 출생아는 아이맞이지원금·아동기본수당 대상이 아니고 종전 제도(아동수당은 2027년 10세 미만까지 단계 확대)가 유지됩니다. 어린이집을 이용하는 0~1세는 가정양육 가산금 월 30만 원이 빠지고 아동기본수당 기본액만 받습니다. 어린이집 이용 시 받은 부모급여 차액(0세반 현금 41.6만 원)을 7월 정산에서 어떻게 처리하는지는 아직 발표되지 않았습니다."}
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#132340; --sub:#5d6b85; --line:#e2e8f2; --bg:#f3f6fb; --card:#ffffff;
+    --brand:#123a63; --brand2:#1c5c96; --accent:#0f8f7f; --warn:#b4451a; --soft:#eef3fa;
+    --ok:#0b7a5c; --okbg:#e8f6f1;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  [hidden]{display:none!important}
+  html,body{margin:0; padding:0}
+  body{
+    background:var(--bg); color:var(--ink); line-height:1.55;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:15px; -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 14px 56px}
+  header{padding:26px 0 6px}
+  .kicker{display:inline-block; margin:0 0 10px; padding:4px 10px; border-radius:999px;
+    background:#e3edf9; color:var(--brand2); font-size:12px; font-weight:700; letter-spacing:.02em}
+  h1{font-size:24px; line-height:1.3; margin:0 0 10px; letter-spacing:-.02em}
+  h1 small{display:block; font-size:14px; font-weight:600; color:var(--sub); margin-top:6px; letter-spacing:0}
+  .lead{margin:0 0 14px; color:#3d4a63; font-size:14px}
+  .notice{
+    background:#fff8ef; border:1px solid #f0dcc4; color:#7a4a1d;
+    border-radius:12px; padding:11px 13px; font-size:12.5px; line-height:1.5; margin:0 0 18px;
+  }
+  .private{display:flex; gap:8px; align-items:flex-start; font-size:12.5px; color:var(--sub); margin:0 0 20px}
+  .private b{color:var(--ok)}
+  .dot{flex:0 0 auto; width:7px; height:7px; border-radius:50%; background:var(--ok); margin-top:7px}
+  section.card{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:16px 15px; margin:0 0 14px; box-shadow:0 1px 2px rgba(16,32,64,.04);
+  }
+  .step{display:flex; align-items:center; gap:9px; margin:0 0 4px}
+  .step .n{flex:0 0 auto; width:22px; height:22px; border-radius:50%; background:var(--brand);
+    color:#fff; font-size:12px; font-weight:700; display:flex; align-items:center; justify-content:center}
+  .step h2{font-size:15.5px; margin:0; letter-spacing:-.01em}
+  .step-sub{margin:2px 0 14px 31px; font-size:12.5px; color:var(--sub)}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:11px}
+  .grid.one{grid-template-columns:1fr}
+  label.f{display:block; min-width:0}
+  label.f > span{display:block; font-size:12.5px; font-weight:600; color:#38465f; margin:0 0 5px}
+  input[type=text],input[type=date],input[type=number],select{
+    width:100%; padding:11px 11px; border:1px solid #cfd9e8; border-radius:10px; background:#fff;
+    font-size:15px; color:var(--ink); font-family:inherit; appearance:none;
+  }
+  select{background-image:url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%235d6b85' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat; background-position:right 11px center; padding-right:30px}
+  input:focus,select:focus{outline:none; border-color:var(--brand2); box-shadow:0 0 0 3px rgba(28,92,150,.13)}
+  input::placeholder{color:#a7b2c6}
+  .inline{display:flex; gap:8px; align-items:center}
+  .inline .unit{flex:0 0 auto; font-size:13px; color:var(--sub)}
+  .chk{display:flex; gap:9px; align-items:flex-start; font-size:13.5px; color:#2f3d57;
+    background:#fbfcfe; border:1px solid var(--line); border-radius:10px; padding:10px 11px}
+  .chk input{flex:0 0 auto; width:18px; height:18px; margin:1px 0 0; accent-color:var(--brand2)}
+  .chk span small{display:block; color:var(--sub); font-size:12px; margin-top:2px}
+  .hint{margin:9px 0 0; font-size:12px; color:var(--sub)}
+  .chips{display:flex; gap:7px; flex-wrap:wrap; margin:12px 0 0}
+  .chip{padding:8px 11px; border-radius:999px; font-size:12px; font-weight:700;
+    background:#e9f1fb; color:var(--brand2); border:1px solid #cfe0f3}
+  .btnrow{display:flex; gap:9px; margin:16px 0 4px}
+  button{font-family:inherit; cursor:pointer; border:0}
+  .btn-primary{flex:1 1 auto; background:linear-gradient(180deg,#1c5c96,#123a63); color:#fff;
+    padding:15px 18px; border-radius:12px; font-size:16px; font-weight:800; letter-spacing:-.01em;
+    box-shadow:0 6px 16px rgba(18,58,99,.22)}
+  .btn-primary:active{transform:translateY(1px)}
+  .btn-ghost{flex:0 0 auto; background:#eef2f8; color:#3a4a66; padding:15px 14px; border-radius:12px; font-size:13px; font-weight:700}
+  /* ---------- 결과 공통 ---------- */
+  #result{margin:20px 0 0}
+  #result:empty{display:none}
+  .verdict{border-radius:16px; padding:16px; margin:0 0 12px; border:1px solid #cfe6dd; background:var(--okbg)}
+  .verdict.bad{border-color:#f0dcc4; background:#fff8ef}
+  .badge{display:inline-block; font-size:11.5px; font-weight:800; letter-spacing:.02em; color:#fff;
+    background:var(--ok); border-radius:999px; padding:3px 10px; margin:0 0 8px}
+  .verdict.bad .badge{background:var(--warn)}
+  .vtitle{margin:0 0 8px; font-size:19px; font-weight:800; letter-spacing:-.02em}
+  .facts{margin:0; padding:0; list-style:none; font-size:13px; color:#31405c}
+  .facts li{position:relative; padding-left:13px; margin:4px 0}
+  .facts li::before{content:""; position:absolute; left:0; top:8px; width:5px; height:5px; border-radius:50%; background:#9fb0c9}
+  .stats{display:grid; gap:9px; margin:0 0 12px}
+  .stat{background:#fff; border:1px solid var(--line); border-radius:13px; padding:12px 14px; display:flex; align-items:center; justify-content:space-between; gap:10px}
+  .stat span{font-size:12.5px; color:var(--sub); font-weight:600; min-width:0}
+  .stat span small{display:block; font-weight:500; font-size:11px; color:#7b88a0; margin-top:2px; line-height:1.4}
+  .stat strong{font-size:19px; letter-spacing:-.02em; white-space:nowrap}
+  .stat.hl{background:linear-gradient(180deg,#f2fbf7,#eaf7f2); border-color:#c6e8da}
+  .stat.hl strong{color:var(--ok)}
+  .stat.total strong{color:var(--brand)}
+  .stat.bad strong{color:var(--warn); font-size:15px}
+  .sechead{display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:2px 10px; margin:18px 0 8px}
+  .sechead h3{font-size:14.5px; margin:0; letter-spacing:-.01em}
+  .sechead em{font-style:normal; font-size:11.5px; color:var(--sub)}
+  .bt{width:100%; border-collapse:collapse; font-size:12.5px}
+  .bt th, .bt td{padding:7px 5px; border-bottom:1px solid var(--line); text-align:right; vertical-align:top; line-height:1.5}
+  .bt th{text-align:left; font-weight:600; color:var(--sub); font-size:12px}
+  .bt td{color:var(--ink); font-weight:600; white-space:nowrap}
+  .bt th small, .bt td small{display:block; font-weight:500; color:var(--sub); font-size:11px; white-space:normal}
+  .bt tr.total th, .bt tr.total td{font-weight:800; border-bottom:0}
+  .bt tr.total td{color:var(--brand)}
+  .bt tr.pick th, .bt tr.pick td{background:#f2fbf7}
+  .bt td.l{text-align:left; white-space:normal}
+  .tblscroll{overflow-x:auto; -webkit-overflow-scrolling:touch}
+  .mini{font-size:11.5px; color:var(--sub); margin:6px 0 0; line-height:1.55}
+  .tips{margin:10px 0 0; padding:11px 13px; border-radius:11px; background:var(--soft); border:1px solid #dbe6f5; font-size:12.5px; color:#2c3d5c; line-height:1.65}
+  .tips b{color:var(--brand)}
+  .err{background:#fdecec; border:1px solid #f5c9c9; color:#8c2323; border-radius:12px; padding:12px 13px; font-size:13px; margin:12px 0 0}
+  .empty{background:#fff; border:1px dashed #cfd9e8; border-radius:12px; padding:16px; text-align:center; font-size:13px; color:var(--sub)}
+  /* ---------- 안내(가이드) ---------- */
+  .guide{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 16px; margin:22px 0 0; box-shadow:0 1px 2px rgba(16,32,64,.04)}
+  .guide h2{font-size:17px; margin:0 0 9px; letter-spacing:-.02em}
+  .guide h2.faqh{margin-top:24px}
+  .guide h3{font-size:14.5px; margin:20px 0 7px; letter-spacing:-.01em}
+  .guide h3:first-of-type{margin-top:12px}
+  .guide p, .guide li{font-size:13px; color:#3d4a63; line-height:1.7}
+  .guide p{margin:0 0 8px}
+  .guide ul, .guide ol{margin:6px 0 10px; padding-left:19px}
+  .guide li{margin:3px 0}
+  .guide strong{color:var(--ink)}
+  .guide .tblscroll{margin:8px 0 10px}
+  .guide table{width:100%; border-collapse:collapse; font-size:12.5px; min-width:380px}
+  .guide th, .guide td{border-bottom:1px solid var(--line); padding:7px 6px; text-align:left; vertical-align:top; line-height:1.55}
+  .guide thead th{background:#f5f8fc; color:#465570; font-size:12px; white-space:nowrap}
+  .guide tbody th{font-weight:700; color:var(--ink); white-space:nowrap}
+  .guide td{color:#3d4a63}
+  .guide table.wide{min-width:700px}
+  .guide table.wide th, .guide table.wide td{white-space:nowrap}
+  .guide table.wide th:last-child, .guide table.wide td:last-child{white-space:normal; min-width:160px}
+  .guide .tblscroll{border:1px solid #e8eef7; border-radius:8px}
+  .guide .formula{background:var(--soft); border:1px solid #dbe6f5; border-radius:10px; padding:10px 12px; font-size:12.5px; color:#2c3d5c; margin:8px 0 12px; line-height:1.65}
+  .guide details{border:1px solid var(--line); border-radius:11px; padding:10px 12px; margin:0 0 8px; background:#fbfcfe}
+  .guide details summary{font-weight:700; font-size:13.5px; cursor:pointer; list-style:none}
+  .guide details summary::-webkit-details-marker{display:none}
+  .guide details summary::before{content:"Q. "; color:var(--brand2); font-weight:800}
+  .guide details p{margin:7px 0 0}
+  .srclist{margin:6px 0 10px; padding-left:18px; font-size:12.5px}
+  .srclist li{margin:4px 0; line-height:1.55; word-break:break-all}
+  .srclist a{color:var(--brand2); text-decoration:none; font-weight:600}
+  .srclist a:hover{text-decoration:underline}
+  /* ---------- 소프트 배너 1줄 ---------- */
+  .softline{margin:18px 0 0; padding:11px 13px; border:1px solid var(--line); border-radius:12px; background:#fff;
+    font-size:12.5px; color:#3d4a63; line-height:1.65}
+  .softline a{color:var(--brand2); font-weight:700; text-decoration:none}
+  .softline a:hover{text-decoration:underline}
+  footer{margin:22px 0 0; padding:0 2px}
+  footer .notice{margin:0 0 10px}
+  footer p.copy{margin:0; font-size:11.5px; color:#8b98ad}
+  .crumbs{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:16px 0 0; font-size:12px; color:var(--sub)}
+  .crumbs a{color:var(--brand2); text-decoration:none; font-weight:700}
+  .crumbs a:hover{text-decoration:underline}
+  .footnav{margin:16px 0 12px; padding:12px 0 0; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:6px 12px; font-size:12px}
+  .footnav a{color:var(--brand2); text-decoration:none; font-weight:600}
+  .footnav a:hover{text-decoration:underline}
+  @media (max-width:460px){
+    .grid{grid-template-columns:1fr}
+    h1{font-size:20px; word-break:keep-all}
+    h1 small{word-break:keep-all}
+    .stat strong{font-size:17.5px}
+    .stat{padding:11px 12px}
+    .guide table{min-width:0; font-size:11.5px}
+    .guide table.wide{min-width:700px; font-size:11.5px}
+    .guide th, .guide td{padding:6px 4px}
+    .guide tbody th{white-space:normal; word-break:keep-all}
+    .guide thead th{white-space:normal; word-break:keep-all}
+    .bt{font-size:12px}
+    .bt th, .bt td{padding:6px 4px}
+  }
+  @media print{.btnrow,.chips,.softline,.footnav{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="crumbs" aria-label="현재 위치">
+    <a href="https://cranbeldor.github.io/">계산해봄</a><span>›</span><span>2027 아이맞이지원금·아동기본수당 계산기</span>
+  </nav>
+
+  <header>
+    <p class="kicker">무료 계산 · 100% 브라우저 로컬 · 2027-07 시행 예정 · 추정</p>
+    <h1>2027 아이맞이지원금·아동기본수당 계산기
+      <small>출생일·순위·지역만 고르면 총액, 분기 4회, 현금·지역사랑상품권, 1~6월생 7월 차액 정산까지.</small>
+    </h1>
+    <p class="lead">2027년 1월 1일 이후 출생아부터 받는 <b>아이맞이지원금</b>(첫째 1,000만·둘째 1,200만·셋째 이상 1,500만 원, 우대지역 +500만 원)과 <b>아동기본수당</b>(월 20~30만 원 + 0~1세 가정양육 30만 원)을 계산합니다. 2027년 1~6월 출생아는 기존 첫만남이용권·부모급여·아동수당을 먼저 받고 <b>7월 이후 차액을 정산</b>합니다.</p>
+    <div class="notice">※ 본 계산기는 <b>2027-07-01 시행 예정·법 개정 및 시행 공고 단계의 추정치</b>입니다. 2026-12-02 국회 예산 의결·보건복지부 2026-12-03 보도참고자료(붙임 2) 기준이며, 아동수당법 개정안의 본회의 의결·공포와 시행령에 따라 금액·대상·지급 방식이 달라질 수 있습니다. 참고용 모의계산으로 법률·행정 자문이 아닙니다.</div>
+    <p class="private"><i class="dot"></i><span><b>개인정보 수집 0건</b> — 입력한 출생일·순위 같은 값은 서버로 전송되지 않고 이 브라우저 안에서만 계산됩니다. 회원가입·설치 없이 바로 쓸 수 있습니다.</span></p>
+  </header>
+
+  <!-- 한 줄 답 (AEO) -->
+  <section class="card" aria-labelledby="qa-title">
+    <div class="step"><i class="n">✓</i><h2 id="qa-title">한 줄 답 — 2027 아이맞이지원금·아동기본수당</h2></div>
+    <ul class="facts" style="margin-top:10px">
+      <li><b>아이맞이지원금</b>: 첫째 1,000만·둘째 1,200만·셋째 이상 1,500만 원, 우대지역 +500만 원(첫째 1,500만·둘째 1,700만·셋째 이상 2,000만 원). 출생 후 1년간 <b>분기 4회 현금</b>.</li>
+      <li><b>아동기본수당</b>: 월 20만 원(우대지역 30만 원) — <b>현금 50% + 지역사랑상품권 등 50%</b>. 0~1세 가정양육은 월 30만 원 전액 현금 추가(기본지역 월 50만·우대지역 월 60만 원).</li>
+      <li><b>대상</b>: 2027년 1월 1일 이후 출생아(2027-07-01 시행 예정). 1~6월 출생아는 기존 급여를 먼저 받고 7월 이후 차액 정산. 2026-12-31 이전 출생아는 종전 제도 유지.</li>
+      <li><b>상태</b>: 2027년 예산 확정(2026-12-02)·보건복지부 개편방안(2026-12-03) 기준 <b>추정</b>. 아동수당법 개정안은 2026-12-21 국회 법제사법위원회 통과 후 본회의 의결·공포 전(2026-12-25 확인).</li>
+    </ul>
+  </section>
+
+  <!-- 입력 -->
+  <section class="card" id="calc" aria-labelledby="calc-title">
+    <div class="step"><i class="n">1</i><h2 id="calc-title">아이 정보 입력</h2></div>
+    <p class="step-sub">출생일(예정일)·출생 순위·지역만 고르면 바로 계산됩니다. <b>2027-07 시행 예정·추정</b></p>
+    <div class="grid">
+      <label class="f"><span>출생일 (예정일)</span>
+        <input type="date" id="dob" min="2020-01-01" max="2035-12-31" autocomplete="off" aria-describedby="months-hint">
+      </label>
+      <label class="f"><span>출생 순위</span>
+        <select id="rank">
+          <option value="1" selected>첫째</option>
+          <option value="2">둘째</option>
+          <option value="3">셋째 이상</option>
+        </select>
+      </label>
+    </div>
+    <div class="grid" style="margin-top:11px">
+      <label class="f"><span>거주 지역</span>
+        <select id="region">
+          <option value="metro" selected>기본지역 (수도권)</option>
+          <option value="nonmetro">기본지역 (비수도권)</option>
+          <option value="pref">우대지역 (지방우대지수 · +500만 원)</option>
+        </select>
+      </label>
+      <label class="f" id="months-wrap" hidden><span>기존 급여 수령 개월 수</span>
+        <div class="inline"><input type="number" id="months" min="0" max="6" step="1" inputmode="numeric" placeholder="자동"><span class="unit">개월</span></div>
+      </label>
+    </div>
+    <p class="hint" id="months-hint" hidden>2027년 1~6월 출생아만 입력합니다. 출생월~6월 개월 수가 자동 입력됩니다(예: 3월생 → 4개월). 실제 부모급여·아동수당을 받은 개월 수로 고쳐도 됩니다.</p>
+    <label class="chk" style="margin-top:11px">
+      <input type="checkbox" id="homecare">
+      <span><b>0~1세 가정양육</b> (어린이집·유치원을 이용하지 않고 가정에서 양육)<small>아동기본수당에 월 30만 원(전액 현금) 가산 · 0~1세(24개월)만 적용</small></span>
+    </label>
+    <div class="btnrow">
+      <button class="btn-primary" type="button" id="go">계산하기</button>
+      <button class="btn-ghost" type="button" id="reset">초기화</button>
+    </div>
+    <div class="chips" aria-label="예시 채우기">
+      <button type="button" class="chip" id="demo-h1">예시 ① 2027-01-15 첫째(1월생 차액)</button>
+      <button type="button" class="chip" id="demo-h2">예시 ② 2027-08-15 둘째·우대지역</button>
+    </div>
+    <p class="hint" style="text-align:center; margin-top:10px">입력값을 바꾸면 결과가 바로 갱신됩니다. 입력값은 서버로 전송되지 않습니다.</p>
+  </section>
+
+  <div id="result" aria-live="polite"></div>
+
+  <!-- 소프트 배너 1줄 -->
+  <p class="softline">🧮 <a href="https://cranbeldor.github.io/">계산해봄 다른 무료 계산기</a> · <a href="https://hakgun.pages.dev/">학군 비교</a> · <a href="https://litt.ly/cranbeldor">리틀리 실무 엑셀 템플릿(단품 5,000원 · 모음집 7,000~9,000원)</a></p>
+
+  <!-- 안내 -->
+  <section class="guide" aria-labelledby="guide-title">
+    <h2 id="guide-title">2027 아이맞이지원금·아동기본수당 한눈에</h2>
+    <p>2027년 7월 1일 시행 예정인 양육지원급여 개편은 기존 <strong>첫만남이용권·부모급여·아동수당</strong>을 <strong>아이맞이지원금</strong>과 <strong>아동기본수당</strong>으로 통합한 제도입니다. 2026년 12월 2일 국회가 2027년 예산을 의결하면서 <strong>2027년 1월 1일 이후 출생아</strong>까지 소급 적용하는 예산(2,389억 원)이 반영됐습니다. 2026년 12월 3일 보건복지부 보도참고자료 붙임 2 「2027년 양육지원급여 개편방안」이 이 계산기의 기준입니다.</p>
+    <div class="tblscroll">
+    <table>
+      <thead><tr><th>구분</th><th>2027년 개편 내용 (확정 예산·정부안 기준)</th></tr></thead>
+      <tbody>
+        <tr><th>아이맞이지원금</th><td>기본지역 첫째 1,000만·둘째 1,200만·셋째 이상 1,500만 원 + 우대지역 500만 원(첫째 1,500만·둘째 1,700만·셋째 이상 2,000만 원). 출생 후 1년간 <b>분기 4회 현금</b> 지급(사용처·기한 제한 없음)</td></tr>
+        <tr><th>아동기본수당</th><td>만 13세 미만. 기본지역 월 20만 원(현금 10만 + 지역사랑상품권 등 10만), 우대지역 월 30만 원(현금 15만 + 상품권 15만). 0~1세 가정양육 가산금 월 30만 원(전액 현금). 13세 생일이 도래하는 달의 전달까지(총 156개월)</td></tr>
+        <tr><th>적용 대상</th><td><b>2027년 1월 1일 이후 출생아</b>. 2027-07-01 시행. 2027년 1~6월 출생아는 기존 급여를 먼저 받고 7월 이후 차액 정산. 2026-12-31 이전 출생아는 종전 제도 유지</td></tr>
+        <tr><th>근거·일자</th><td>2026-08-28 정부안 발표 → 2026-12-02 국회 예산 의결 → 2026-12-03 보건복지부 보도참고자료(붙임 2) → 2026-12-07 국회 보건복지위원회 통과 → 2026-12-21 국회 법제사법위원회 통과(본회의 의결·공포 전) → 2026-12-22 「2027년 경제정책방향」에서 재확인</td></tr>
+        <tr><th>우대지역</th><td>행정안전부 지방우대지수 기준 권역별 지방정부 지정 현황. 구체적인 시·군·구 명단은 시행령·고시 전(추정)</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h3>계산식</h3>
+    <div class="formula">
+      아이맞이지원금 = 순위별 기본액(첫째 1,000만·둘째 1,200만·셋째 이상 1,500만 원) + 우대지역 500만 원<br>
+      분기 지급액 = 아이맞이지원금 ÷ 4 (출생 후 1년간 4회)<br>
+      아동기본수당 월액 = 기본지역 20만 원 / 우대지역 30만 원 + (0~1세 가정양육 시 30만 원)<br>
+      &nbsp;&nbsp;· 현금 = 월 기본액 × 50% + 가정양육 가산금(전액 현금) &nbsp;· 지역사랑상품권 등 = 월 기본액 × 50%<br>
+      출생 후 1년 합계 = 아이맞이지원금 + 아동기본수당 월액 × 12개월<br>
+      0~12세 누적 = 아이맞이지원금 + 아동기본수당 월 기본액 × 156개월 + 가정양육 가산금 × 24개월<br>
+      [2027년 1~6월 출생아 7월 차액 정산(추정)]<br>
+      아이맞이지원금 차액 = 아이맞이지원금 총액 − (첫만남이용권 + 0세 부모급여 월 100만 원 × 기수령 개월 수)<br>
+      아동기본수당 차액 = 기수령 개월 수 × (아동기본수당 월 기본액 − 기존 아동수당 월액)
+    </div>
+    <p class="mini">· 회차별 아이맞이지원금은 총액을 4등분한 균등 분할로 가정했습니다(첫째 250만·둘째 300만·셋째 이상 375만 원, 우대지역 +125만 원). 실제 분할 비율·지급일은 시행령·안내 확정 전입니다.<br>· 기존 아동수당 월액은 2026년 기준 수도권 10만·비수도권 10.5만·인구감소지역(우대) 11만 원으로 추정했습니다(특별지역 12만 원). 새 우대지역은 지방우대지수 기준이라 현행 인구감소지역과 범위가 다를 수 있습니다.<br>· 출생 후 1년 합계는 1~6월 출생아도 7월 차액 정산 후의 <b>개편 기준 1년 몫</b>입니다(1~6월 기지급분 포함).</p>
+
+    <h3>출생 시기·순위·지역별 예시</h3>
+    <div class="tblscroll">
+    <table class="wide">
+      <thead><tr><th>출생일</th><th>순위</th><th>지역</th><th>가정양육</th><th>아이맞이지원금</th><th>아동기본수당 0~1세 월액</th><th>출생 후 1년 합계</th><th>7월 이후 정산(1~6월생)</th></tr></thead>
+      <tbody>
+        <tr><th>2026-12-31</th><td>첫째</td><td>기본</td><td>–</td><td>대상 아님</td><td>–</td><td>–</td><td>종전 제도 유지</td></tr>
+        <tr><th>2027-01-01</th><td>첫째</td><td>기본(수도권)</td><td>미적용</td><td>10,000,000</td><td>200,000</td><td>12,400,000</td><td>2,000,000</td></tr>
+        <tr><th>2027-01-15</th><td>첫째</td><td>기본(수도권)</td><td>적용</td><td>10,000,000</td><td>500,000</td><td>16,000,000</td><td>2,000,000 (+아동기본수당 600,000)</td></tr>
+        <tr><th>2027-03-10</th><td>둘째</td><td>기본(비수도권)</td><td>적용</td><td>12,000,000</td><td>500,000</td><td>18,000,000</td><td>5,000,000 (+아동기본수당 380,000)</td></tr>
+        <tr><th>2027-06-30</th><td>첫째</td><td>기본(수도권)</td><td>미적용</td><td>10,000,000</td><td>200,000</td><td>12,400,000</td><td>7,000,000 (+아동기본수당 100,000)</td></tr>
+        <tr><th>2027-07-01</th><td>첫째</td><td>기본(수도권)</td><td>미적용</td><td>10,000,000</td><td>200,000</td><td>12,400,000</td><td>없음(출생월부터 직접 적용)</td></tr>
+        <tr><th>2027-08-15</th><td>둘째</td><td>기본(수도권)</td><td>적용</td><td>12,000,000</td><td>500,000</td><td>18,000,000</td><td>없음(출생월부터 직접 적용)</td></tr>
+        <tr><th>2027-09-01</th><td>셋째 이상</td><td>우대지역</td><td>적용</td><td>20,000,000</td><td>600,000</td><td>27,200,000</td><td>없음(출생월부터 직접 적용)</td></tr>
+        <tr><th>2027-07-01</th><td>첫째</td><td>우대지역</td><td>미적용</td><td>15,000,000</td><td>300,000</td><td>18,600,000</td><td>없음(출생월부터 직접 적용)</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="mini">금액 단위: 원. 표가 넓어 모바일에서는 좌우로 스크롤해 전체 열을 볼 수 있습니다. 1~6월 출생아의 '7월 이후 정산'은 출생월~6월에 기존 급여(첫만남이용권·0세 부모급여 현금 월 100만 원)를 출생월~6월 개월 수만큼 받았다고 가정한 추정치입니다(예: 3월 10일생 → 4개월). 0~1세 월액은 가정양육 여부에 따라 달라지며, 우대지역 0~1세 가정양육 셋째 이상은 월 60만 원(현금 45만 + 상품권 15만)입니다.</p>
+
+    <h3>2027년 1~6월 출생아 7월 차액 정산 계산법</h3>
+    <p>2027년 1~6월에 태어난 아이는 출생 월부터 6월까지 <strong>기존 급여(첫만남이용권·부모급여·아동수당)</strong>를 먼저 받습니다. 7월 이후 개편 급여를 지급할 때 이미 받은 금액을 빼고 차액을 정산합니다.</p>
+    <p><strong>보건복지부 공식 예시(2027년 1월생 첫째·기본지역)</strong>: 상반기에 첫만남이용권 200만 원 + 부모급여 600만 원(월 100만 원×6개월) = 800만 원을 받습니다. 아이맞이지원금 1,000만 원에서 800만 원을 빼면 7월 이후 200만 원을 받습니다(1년 합계 1,000만 원). 아동기본수당은 1~6월분 120만 원(월 20만×6개월)에서 기존 아동수당 60만 원(월 10만×6개월)을 뺀 60만 원이 7월에 정산됩니다.</p>
+    <div class="tblscroll">
+    <table>
+      <thead><tr><th>출생월<br>(기본지역·첫째)</th><th>1~6월<br>기지급</th><th>7월 이후<br>아이맞이지원금</th><th>아동기본수당<br>차액</th></tr></thead>
+      <tbody>
+        <tr><th>1월</th><td>800만 원</td><td>200만 원</td><td>60만 원</td></tr>
+        <tr><th>2월</th><td>700만 원</td><td>300만 원</td><td>50만 원</td></tr>
+        <tr><th>3월</th><td>600만 원</td><td>400만 원</td><td>40만 원</td></tr>
+        <tr><th>4월</th><td>500만 원</td><td>500만 원</td><td>30만 원</td></tr>
+        <tr><th>5월</th><td>400만 원</td><td>600만 원</td><td>20만 원</td></tr>
+        <tr><th>6월</th><td>300만 원</td><td>700만 원</td><td>10만 원</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="mini">· 부모급여를 0세 가정양육 현금(월 100만 원)으로 받고, 출생월~6월 개월 수만큼 기존 급여를 수령한 경우입니다. 둘째 이상은 첫만남이용권이 300만 원이라 7월 이후 아이맞이지원금이 첫째보다 100만 원(셋째 이상 400만 원) 더 많습니다.<br>· 어린이집 이용으로 부모급여를 보육료 바우처로 받은 달의 처리 방식은 보건복지부 자료에 아직 없습니다.<br>· 0~1세 가정양육 가산금(월 30만 원)의 1~6월분 소급 여부는 발표 자료에 없어 계산에서 제외했습니다.</p>
+
+    <h3>기존 급여와의 관계 — 통합 대체</h3>
+    <div class="tblscroll">
+    <table>
+      <thead><tr><th>구분</th><th>현행(2026년)</th><th>2027년 개편</th></tr></thead>
+      <tbody>
+        <tr><th>출생 목돈</th><td>첫만남이용권 첫째 200만·둘째 이상 300만 원(국민행복카드 바우처)</td><td>아이맞이지원금 첫째 1,000만·둘째 1,200만·셋째 이상 1,500만 원 + 우대지역 500만 원(현금, 분기 4회)</td></tr>
+        <tr><th>0~1세 월 지급</th><td>부모급여 0세 월 100만·1세 월 50만 원(가정양육 현금 기준)</td><td>아동기본수당 월 20~30만 원(현금 50% + 지역사랑상품권 50%) + 0~1세 가정양육 가산금 월 30만 원(현금)</td></tr>
+        <tr><th>아동수당</th><td>2026년 9세 미만 · 월 10~13만 원(수도권 10·비수도권 10.5·인구감소 우대 11·특별 12만 원)</td><td>아동기본수당으로 통합 · 13세 미만(2027년 10세 미만 → 2030년 13세 미만) · 월 20~30만 원</td></tr>
+        <tr><th>적용 시점</th><td>2026-12-31 이전 출생아는 현행 유지</td><td>2027-01-01 이후 출생아 · 2027-07-01 시행(1~6월생은 7월 차액 정산)</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="mini">현행 부모급여는 어린이집 이용 시 보육료 바우처(0세반 58.4만 원)와 현금 차액(41.6만 원)으로 나뉘어 지급됩니다. 개편 후 어린이집 이용 0~1세는 가정양육 가산금(월 30만 원)이 빠지고 아동기본수당 기본액만 받습니다.</p>
+
+    <h3>계산기가 반영하지 않는 것</h3>
+    <ul>
+      <li><b>우대지역 시·군·구 명단</b> — 지방우대지수 고시 전이라 선택한 지역이 우대지역인지 직접 확인해야 합니다.</li>
+      <li><b>아이맞이지원금 회차별 지급일·분할 비율</b> — 균등 4분할·출생월 기준 3개월 간격으로 가정했습니다. 2027년 1~6월 출생아의 7월 이후 정산 지급일·회차도 미정입니다.</li>
+      <li><b>어린이집 이용 시 부모급여 차액</b>(0세반 현금 41.6만 원)을 기지급액으로 어떻게 차감하는지 — 발표 자료에 없어 가정양육 현금 월 100만 원 기준으로 계산했습니다.</li>
+      <li><b>1~6월 출생아의 가정양육 가산금 1~6월분 소급 여부</b> — 발표 자료에 없어 제외했습니다.</li>
+      <li><b>지급월 15일 주민등록 주소지 변동</b>(이사), 지자체별 지역사랑상품권 종류·사용처, 2028년 이후 제도 변경.</li>
+      <li>발표 자료에 소득·재산 기준은 없습니다. 세금·환수 등은 반영하지 않은 총액입니다.</li>
+    </ul>
+
+    <h3>법령 추진 경과·근거</h3>
+    <ul>
+      <li><b>2026-08-28</b> 정부, 2027년 예산안 발표 — 첫만남이용권·부모급여·아동수당을 아이맞이지원금·아동기본수당으로 통합 개편안 제시(당시 2027-07-01 이후 출생아 기준).</li>
+      <li><b>2026-12-02</b> 국회, 2027년 예산 의결 — 2027-01-01 이후 출생아까지 소급 적용 예산 2,389억 원 증액(아동기본수당 3조 3,000억 원·아이맞이지원금 1조 1,000억 원).</li>
+      <li><b>2026-12-03</b> 보건복지부 보도참고자료 — 「2027년 예산 153조 3,397억 원 확정」 붙임 2 「2027년 양육지원급여 개편방안」: 1~6월 출생아는 기존 급여 지급 후 7월 이후 차액 정산.</li>
+      <li><b>2026-12-07</b> 국회 보건복지위원회, 아동수당법 일부개정안(대안) 의결.</li>
+      <li><b>2026-12-21</b> 국회 법제사법위원회 수정가결 — 본회의 의결·공포 전(2026-12-25 확인). 개정안은 법 이름을 「아동기본수당법」으로 바꾸고 13세 미만 월 20만 원 이상, 1세 미만 아이맞이지원금 1,000만 원 이상의 하한만 규정하며, 세부 금액·출생순위·지역·보육 형태별 기준은 대통령령(시행령)에 맡깁니다.</li>
+      <li><b>2026-12-22</b> 정부 「2027년 경제정책방향」 — 첫째 1,000만·둘째 1,200만·셋째 이상 1,500만 원(우대지역 500만 원 추가), 아동기본수당 월 20만 원(우대지역 10만 원 추가) 재확인.</li>
+      <li><b>2027-07-01</b> 시행 예정. 우대지역은 행정안전부 지방우대지수(「지방우대지수 운영 및 관리 규정」 고시) 기준 권역별 지방정부 지정 현황을 따릅니다.</li>
+    </ul>
+
+    <h2 class="faqh" id="faq-title">자주 묻는 질문</h2>
+    <details open>
+      <summary>아이맞이지원금은 언제부터 받을 수 있나요?</summary>
+      <p>2027년 1월 1일 이후 출생아부터 받습니다. 2027년 7월 1일 시행 예정이며, 2027년 1~6월 출생아는 출생 월부터 6월까지 기존 첫만남이용권·부모급여·아동수당을 먼저 받고 7월 이후 차액을 정산받습니다. 2026년 12월 31일 이전 출생아는 종전 제도가 유지됩니다. 2026-12-02 국회 예산 의결·2026-12-03 보건복지부 발표 기준이며, 아동수당법 개정안은 2026-12-21 국회 법제사법위원회를 통과한 뒤 본회의 의결·공포를 앞두고 있습니다.</p>
+    </details>
+    <details>
+      <summary>아이맞이지원금은 얼마를 받나요?</summary>
+      <p>기본지역은 첫째 1,000만 원, 둘째 1,200만 원, 셋째 이상 1,500만 원이고, 우대지역은 500만 원을 더해 첫째 1,500만 원, 둘째 1,700만 원, 셋째 이상 2,000만 원입니다. 출생 후 1년간 분기별로 4회, 현금으로 나누어 받습니다. 발표 자료에 소득·재산 기준은 없습니다.</p>
+    </details>
+    <details>
+      <summary>아동기본수당은 얼마이고 어떻게 지급되나요?</summary>
+      <p>13세 미만 아동에게 기본지역 월 20만 원(현금 10만 원 + 지역사랑상품권 등 10만 원), 우대지역 월 30만 원(현금 15만 원 + 지역사랑상품권 등 15만 원)을 매월 지급합니다. 어린이집을 이용하지 않고 가정에서 양육하는 0~1세는 월 30만 원을 전액 현금으로 추가 지급해, 기본지역 가정양육 0~1세는 월 50만 원(현금 40만 + 상품권 10만), 우대지역은 월 60만 원(현금 45만 + 상품권 15만)이 됩니다.</p>
+    </details>
+    <details>
+      <summary>2027년 1~6월 출생아는 7월에 얼마를 정산받나요?</summary>
+      <p>2027년 1~6월 출생아는 상반기에 기존 급여를 먼저 받고, 7월 이후 아이맞이지원금 총액에서 1~6월에 받은 첫만남이용권·부모급여를 뺀 차액을 정산받습니다. 기본지역 첫째 기준 1월생은 첫만남이용권 200만 원 + 부모급여 600만 원(월 100만 원×6개월) = 800만 원을 받고 7월 이후 200만 원을 받으며, 6월생은 300만 원을 받고 700만 원을 받습니다. 아동기본수당 차액은 기수령 개월 × (아동기본수당 월액 − 기존 아동수당 월액)으로, 1월생 기본지역은 6개월 × (20만 − 10만) = 60만 원입니다.</p>
+    </details>
+    <details>
+      <summary>2026년생이나 어린이집을 이용하는 아이도 받을 수 있나요?</summary>
+      <p>2026년 12월 31일 이전 출생아는 아이맞이지원금·아동기본수당 대상이 아니고 종전 제도(아동수당은 2027년 10세 미만까지 단계 확대)가 유지됩니다. 어린이집을 이용하는 0~1세는 가정양육 가산금 월 30만 원이 빠지고 아동기본수당 기본액만 받습니다. 어린이집 이용 시 받은 부모급여 차액(0세반 현금 41.6만 원)을 7월 정산에서 어떻게 처리하는지는 아직 발표되지 않았습니다.</p>
+    </details>
+
+    <h2 class="faqh" id="src-title">출처</h2>
+    <ol class="srclist">
+      <li>보건복지부 보도참고자료(2026-12-03) 「2027년 예산 153조 3,397억 원 확정」 붙임 2 「2027년 양육지원급여 개편방안」 — <a href="https://www.korea.kr/docViewer/result/2026.12/03/63e21712ca09a95579d5317972fef4b6/63e21712ca09a95579d5317972fef4b6.files/7.html" target="_blank" rel="noopener noreferrer">대한민국 정책브리핑 문서</a></li>
+      <li>연합뉴스(2026-12-03) 「내년 1~6월 출생아도 아이맞이지원금…복지부 예산 153조원」 — <a href="https://www.yna.co.kr/view/AKR20261203084500530" target="_blank" rel="noopener noreferrer">yna.co.kr</a></li>
+      <li>복지로(2026-12-04) 「내년 복지예산 153조 원 규모…출산·양육 부담↓」 — <a href="https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1310715_1114.html" target="_blank" rel="noopener noreferrer">bokjiro.go.kr</a></li>
+      <li>인구전략위원회 정책참고자료(2026-09-23) 「2027년 7월 이후, 우리 아이는 어떤 지원을 받게 될까요? 아이맞이지원금·아동기본수당 Q&A」 — <a href="https://www.betterfuture.go.kr/home/kor/M916047858/board.do?act=detail&deleteAt=N&idx=3131" target="_blank" rel="noopener noreferrer">betterfuture.go.kr</a></li>
+      <li>연합뉴스(2026-12-22) 「[2027 경제정책] 첫째 출산에 1천만원…」 — <a href="https://www.yna.co.kr/view/AKR20261221154600530" target="_blank" rel="noopener noreferrer">yna.co.kr</a></li>
+      <li>연합뉴스(2026-08-28) 「내년 7월 출생아부터 첫째 1천만원·셋째 1천500만원 현금 지원」 — <a href="https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1310283_1114.html" target="_blank" rel="noopener noreferrer">복지로</a></li>
+      <li>베이비뉴스(2026-12-21) 「아동수당법 개정안 법사위 통과… 아동기본수당 월 20만 원 이상으로 인상」 — <a href="https://www.ibabynews.com/news/articleView.html?idxno=158653" target="_blank" rel="noopener noreferrer">ibabynews.com</a></li>
+      <li>보건복지부 「아동수당 지급」(현행 월 10~13만 원) — <a href="https://www.mohw.go.kr/menu.es?mid=a10711030100" target="_blank" rel="noopener noreferrer">mohw.go.kr</a> · 「부모급여(영아수당) 지급」(0세 월 100만·1세 월 50만 원) — <a href="https://www.mohw.go.kr/menu.es?mid=a10711030600" target="_blank" rel="noopener noreferrer">mohw.go.kr</a></li>
+      <li>대한민국 정책브리핑(2026-03-30) 「아동수당, 13세 미만까지 단계적으로 확대!」 — <a href="https://www.korea.kr/multi/visualNewsView.do?newsId=148961693" target="_blank" rel="noopener noreferrer">korea.kr</a></li>
+      <li>국가법령정보센터 「아동수당법 시행령」(2026-03-27 일부개정) — <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?chrClsCd=010202&lsiSeq=285049" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+    </ol>
+    <p class="mini">최종 갱신일: <b>2026-12-25</b> · 작성: 계산해봄 · 기준: 2026-12-02 국회 예산 의결, 보건복지부 2026-12-03 보도참고자료 붙임 2, 2026-12-22 「2027년 경제정책방향」, 아동수당법 개정안 법제사법위원회 통과 보도(2026-12-21)</p>
+  </section>
+
+  <footer>
+    <nav class="footnav" aria-label="계산해봄 다른 계산기">
+      <a href="https://cranbeldor.github.io/">계산해봄 전체 계산기</a>
+      <a href="https://cranbeldor.github.io/yeonmal/">연말정산</a>
+      <a href="https://cranbeldor.github.io/year-end-tax/">카드 공제</a>
+      <a href="https://cranbeldor.github.io/sme-tax-reduction/">중소기업 감면</a>
+      <a href="https://cranbeldor.github.io/yangdo/">양도소득세</a>
+      <a href="https://cranbeldor.github.io/jongbu/">종부세</a>
+      <a href="https://cranbeldor.github.io/haeoe/">해외주식</a>
+      <a href="https://cranbeldor.github.io/baedal/">배달마진</a>
+      <a href="https://cranbeldor.github.io/mortgage-dsr/">주담대 DSR</a>
+      <a href="https://cranbeldor.github.io/unit-margin/">단가마진</a>
+      <a href="https://cranbeldor.github.io/inci-quickcheck/">전성분 분석</a>
+      <a href="https://hakgun.pages.dev/">학군</a>
+      <a href="https://apt-fee-meter.pages.dev/">관리비미터</a>
+      <a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener noreferrer">실무 엑셀 전체 보기</a>
+    </nav>
+    <div class="notice">※ 본 계산기는 공개 발표 자료를 바탕으로 한 참고용 모의계산이며 법률·행정 자문이 아닙니다. 2027-07-01 시행 예정·법 개정 및 시행 공고 단계의 추정치이므로, 실제 지급액·대상·지급일은 보건복지부·복지로·지자체 최신 안내를 확인하세요.</div>
+    <p class="copy">2026.12.25 기준 · 보건복지부 2026-12-03 보도참고자료(붙임 2) 반영 · 개인정보 수집·전송 없음</p>
+  </footer>
+</div>
+
+<script>
+/* ==CALC-CORE-START== */
+(function (root) {
+  'use strict';
+  var VERSION = '2026.12.25';
+  var GIFT_BASE = { 1: 10000000, 2: 12000000, 3: 15000000 };
+  var FIRST_MEETING = { 1: 2000000, 2: 3000000, 3: 3000000 };
+  var GIFT_PREF_BONUS = 5000000;
+  var CHILD_BASE = { metro: 200000, nonmetro: 200000, pref: 300000 };
+  var OLD_CHILD = { metro: 100000, nonmetro: 105000, pref: 110000 };
+  var HOMECARE_ADDON = 300000;
+  var PARENT_BENEFIT_0 = 1000000;
+  var PARENT_BENEFIT_1 = 500000;
+  var HOMECARE_MONTHS = 24;
+  var REMAIN_MONTHS = 132;
+  var TOTAL_MONTHS = 156;
+
+  function isInt(n) { return typeof n === 'number' && isFinite(n) && Math.floor(n) === n; }
+
+  function parseISODate(s) {
+    if (typeof s !== 'string') return null;
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s.trim());
+    if (!m) return null;
+    var y = Number(m[1]), mo = Number(m[2]), d = Number(m[3]);
+    if (y < 1900 || y > 2100 || mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+    var dt = new Date(Date.UTC(y, mo - 1, d));
+    if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return null;
+    return { y: y, m: mo, d: d };
+  }
+
+  function cmpDate(p, y, m, d) {
+    if (p.y !== y) return p.y - y;
+    if (p.m !== m) return p.m - m;
+    return p.d - d;
+  }
+
+  function classifyDate(p) {
+    if (cmpDate(p, 2027, 1, 1) < 0) return 'pre';
+    if (cmpDate(p, 2027, 6, 30) <= 0) return 'h1';
+    if (cmpDate(p, 2027, 12, 31) <= 0) return 'h2';
+    return 'after';
+  }
+
+  function defaultMonths(p) {
+    if (classifyDate(p) !== 'h1') return 0;
+    return 7 - p.m; /* 1월 -> 6개월 (1~6월), 6월 -> 1개월 */
+  }
+
+  function addMonthsLabel(y, m, add) {
+    var idx = (m - 1) + add;
+    var ny = y + Math.floor(idx / 12);
+    var nm = (idx % 12) + 1;
+    return ny + '년 ' + nm + '월';
+  }
+
+  function normalizeMonths(v, def) {
+    if (v === null || v === undefined || v === '') return def;
+    var n = typeof v === 'number' ? v : Number(String(v).trim());
+    if (!isFinite(n)) return def;
+    n = Math.floor(n);
+    if (n < 0) n = 0;
+    if (n > 6) n = 6;
+    return n;
+  }
+
+  function compute(input) {
+    input = input || {};
+    var p = parseISODate(input.dob);
+    if (!p) return { ok: false, error: 'invalid_date' };
+
+    var rank = (input.rank === 2 || input.rank === '2') ? 2 : ((input.rank === 3 || input.rank === '3') ? 3 : 1);
+    var region = (input.region === 'nonmetro' || input.region === 'pref') ? input.region : 'metro';
+    var homeCare = !!input.homeCare;
+    var status = classifyDate(p);
+    var eligible = status !== 'pre';
+    var defM = defaultMonths(p);
+    var months = status === 'h1' ? normalizeMonths(input.monthsReceived, defM) : 0;
+
+    var giftBase = GIFT_BASE[rank];
+    var giftBonus = region === 'pref' ? GIFT_PREF_BONUS : 0;
+    var giftTotalFull = giftBase + giftBonus;
+    var quarterlyFull = giftTotalFull / 4;
+
+    var monthlyBase = CHILD_BASE[region];
+    var monthlyCashBase = monthlyBase / 2;
+    var monthlyVoucherBase = monthlyBase / 2;
+    var addonFull = homeCare ? HOMECARE_ADDON : 0;
+    var monthlyTotalFull = monthlyBase + addonFull;
+    var monthlyTotalCashFull = monthlyCashBase + addonFull;
+    var monthlyTotalVoucherFull = monthlyVoucherBase;
+    var oldMonthly = OLD_CHILD[region];
+    var firstMeeting = FIRST_MEETING[rank];
+
+    var out = {
+      ok: true,
+      version: VERSION,
+      status: status,
+      eligible: eligible,
+      birth: {
+        y: p.y, m: p.m, d: p.d,
+        iso: p.y + '-' + (p.m < 10 ? '0' + p.m : p.m) + '-' + (p.d < 10 ? '0' + p.d : p.d),
+        text: p.y + '년 ' + p.m + '월 ' + p.d + '일'
+      },
+      rank: rank,
+      region: region,
+      homeCare: homeCare,
+      monthsReceived: months,
+      monthsDefault: defM,
+      oldChildMonthly: oldMonthly,
+      firstMeeting: firstMeeting,
+      parentBenefit0Monthly: PARENT_BENEFIT_0,
+      parentBenefit1Monthly: PARENT_BENEFIT_1,
+      giftBase: eligible ? giftBase : 0,
+      giftBonus: eligible ? giftBonus : 0,
+      giftTotal: eligible ? giftTotalFull : 0,
+      quarterly: eligible ? quarterlyFull : 0,
+      childMonthlyBase: eligible ? monthlyBase : 0,
+      childMonthlyCashBase: eligible ? monthlyCashBase : 0,
+      childMonthlyVoucherBase: eligible ? monthlyVoucherBase : 0,
+      childMonthlyAddon: eligible ? addonFull : 0,
+      childMonthlyTotal: eligible ? monthlyTotalFull : 0,
+      childMonthlyTotalCash: eligible ? monthlyTotalCashFull : 0,
+      childMonthlyTotalVoucher: eligible ? monthlyTotalVoucherFull : 0
+    };
+
+    if (!eligible) {
+      out.existingReceived = 0;
+      out.parentBenefitReceived = 0;
+      out.giftSettlement = 0;
+      out.childSettlement = 0;
+      out.settlementTotal = 0;
+      out.firstYearGift = 0;
+      out.firstYearChild = 0;
+      out.firstYearChildCash = 0;
+      out.firstYearChildVoucher = 0;
+      out.firstYearTotal = 0;
+      out.child24Total = 0; out.child24Cash = 0; out.child24Voucher = 0;
+      out.child132Total = 0; out.child132Cash = 0; out.child132Voucher = 0;
+      out.child156Total = 0; out.child156Cash = 0; out.child156Voucher = 0;
+      out.cumulativeTotal = 0; out.cumulativeCash = 0; out.cumulativeVoucher = 0;
+      out.quarters = [];
+      return out;
+    }
+
+    var existingReceived = 0, parentBenefitReceived = 0, giftSettlement = 0, childSettlement = 0, settlementTotal = 0;
+    var firstYearGift = giftTotalFull;
+    if (status === 'h1') {
+      parentBenefitReceived = PARENT_BENEFIT_0 * months;
+      existingReceived = firstMeeting + parentBenefitReceived;
+      giftSettlement = Math.max(0, giftTotalFull - existingReceived);
+      childSettlement = months * (monthlyBase - oldMonthly);
+      settlementTotal = giftSettlement + childSettlement;
+      firstYearGift = existingReceived + giftSettlement;
+    }
+    var firstYearChild = monthlyTotalFull * 12;
+    var firstYearChildCash = monthlyTotalCashFull * 12;
+    var firstYearChildVoucher = monthlyTotalVoucherFull * 12;
+    var firstYearTotal = firstYearGift + firstYearChild;
+
+    var child24Total = monthlyTotalFull * HOMECARE_MONTHS;
+    var child24Cash = monthlyTotalCashFull * HOMECARE_MONTHS;
+    var child24Voucher = monthlyTotalVoucherFull * HOMECARE_MONTHS;
+    var child132Total = monthlyBase * REMAIN_MONTHS;
+    var child132Cash = monthlyCashBase * REMAIN_MONTHS;
+    var child132Voucher = monthlyVoucherBase * REMAIN_MONTHS;
+    var child156Total = child24Total + child132Total;
+    var child156Cash = child24Cash + child132Cash;
+    var child156Voucher = child24Voucher + child132Voucher;
+    var cumulativeTotal = giftTotalFull + child156Total;
+
+    var quarters = [];
+    var i;
+    if (status === 'h2' || status === 'after') {
+      var offs = [0, 3, 6, 9];
+      for (i = 0; i < 4; i++) {
+        quarters.push({ n: i + 1, label: addMonthsLabel(p.y, p.m, offs[i]), amount: quarterlyFull });
+      }
+    } else {
+      var labels = ['출생 후 0~3개월 몫', '3~6개월 몫', '6~9개월 몫', '9~12개월 몫'];
+      for (i = 0; i < 4; i++) {
+        quarters.push({ n: i + 1, label: labels[i], amount: quarterlyFull });
+      }
+    }
+
+    out.monthsReceived = months;
+    out.existingReceived = existingReceived;
+    out.parentBenefitReceived = parentBenefitReceived;
+    out.giftSettlement = giftSettlement;
+    out.childSettlement = childSettlement;
+    out.settlementTotal = settlementTotal;
+    out.firstYearGift = firstYearGift;
+    out.firstYearChild = firstYearChild;
+    out.firstYearChildCash = firstYearChildCash;
+    out.firstYearChildVoucher = firstYearChildVoucher;
+    out.firstYearTotal = firstYearTotal;
+    out.child24Total = child24Total;
+    out.child24Cash = child24Cash;
+    out.child24Voucher = child24Voucher;
+    out.child132Total = child132Total;
+    out.child132Cash = child132Cash;
+    out.child132Voucher = child132Voucher;
+    out.child156Total = child156Total;
+    out.child156Cash = child156Cash;
+    out.child156Voucher = child156Voucher;
+    out.cumulativeTotal = cumulativeTotal;
+    out.cumulativeCash = giftTotalFull + child156Cash;
+    out.cumulativeVoucher = child156Voucher;
+    out.quarters = quarters;
+    return out;
+  }
+
+  root.CalcBomChildCore = {
+    VERSION: VERSION,
+    parseISODate: parseISODate,
+    classifyDate: classifyDate,
+    defaultMonths: defaultMonths,
+    normalizeMonths: normalizeMonths,
+    compute: compute
+  };
+})(typeof globalThis !== 'undefined' ? globalThis : this);
+/* ==CALC-CORE-END== */
+
+(function () {
+  'use strict';
+  var Core = window.CalcBomChildCore;
+  var $ = function (id) { return document.getElementById(id); };
+  var dobEl = $('dob'), rankEl = $('rank'), regionEl = $('region'), homeEl = $('homecare');
+  var monthsEl = $('months'), monthsWrap = $('months-wrap'), monthsHint = $('months-hint');
+  var resEl = $('result');
+  var monthsTouched = false;
+
+  function won(n) {
+    var v = Math.round(Number(n) || 0);
+    return v.toLocaleString('ko-KR') + '원';
+  }
+  function wons(n) { /* 1만 원 이상은 읽기 쉽게 콤마 + 원 */
+    return won(n);
+  }
+  function rankLabel(r) { return r === 1 ? '첫째' : (r === 2 ? '둘째' : '셋째 이상'); }
+  function regionLabel(g) { return g === 'pref' ? '우대지역' : (g === 'nonmetro' ? '기본지역(비수도권)' : '기본지역(수도권)'); }
+  function stat(label, value, cls, sub) {
+    return '<div class="stat' + (cls ? ' ' + cls : '') + '"><span>' + label + (sub ? '<small>' + sub + '</small>' : '') + '</span><strong>' + value + '</strong></div>';
+  }
+
+  function syncDob() {
+    var p = Core.parseISODate(dobEl.value);
+    var st = p ? Core.classifyDate(p) : null;
+    var isH1 = st === 'h1';
+    monthsWrap.hidden = !isH1;
+    monthsHint.hidden = !isH1;
+    if (isH1) {
+      if (!monthsTouched || monthsEl.value === '') monthsEl.value = String(Core.defaultMonths(p));
+    } else {
+      monthsTouched = false;
+      monthsEl.value = '';
+    }
+  }
+
+  function buildPre(r) {
+    return '<div class="verdict bad">' +
+      '<span class="badge">대상 아님</span>' +
+      '<p class="vtitle">' + r.birth.text + '생 — 2026-12-31 이전 출생아</p>' +
+      '<ul class="facts">' +
+        '<li>아이맞이지원금·아동기본수당은 <b>2027년 1월 1일 이후 출생아</b>부터 적용됩니다. 2026년 12월 31일 이전 출생아는 종전 제도(첫만남이용권·부모급여·아동수당)가 유지됩니다.</li>' +
+        '<li>현행 아동수당(이 지역 기준 추정): 월 ' + won(r.oldChildMonthly) + ' · 2027년에는 10세 미만으로 대상 연령이 넓어집니다(매년 1살씩 2030년 13세 미만까지).</li>' +
+        '<li>현행 부모급여: 0세 월 1,000,000원 · 1세 월 500,000원(가정양육 현금 기준) · 첫만남이용권 ' + won(r.firstMeeting) + '(바우처).</li>' +
+        '<li>2027년 1월 1일 이후 출생아부터 이 계산기가 적용됩니다.</li>' +
+      '</ul></div>' +
+      '<div class="stats">' +
+        stat('현행 아동수당 월액 (2026 기준·추정)', won(r.oldChildMonthly), '', regionLabel(r.region)) +
+        stat('아이맞이지원금·아동기본수당', '대상 아님', 'bad', '2027-01-01 이후 출생아부터') +
+      '</div>';
+  }
+
+  function buildEligible(r) {
+    var isH1 = r.status === 'h1';
+    var isAfter = r.status === 'after';
+    var badge = isH1 ? '2027년 상반기 출생 · 7월 차액 정산' : (r.status === 'h2' ? '2027년 하반기 출생 · 시행 후 출생' : '2028년 이후 출생 · 제도 유지 가정');
+    var parts = [];
+
+    parts.push('<div class="verdict">' +
+      '<span class="badge">' + badge + ' · 추정</span>' +
+      '<p class="vtitle">출생 후 1년 지원액 ' + won(r.firstYearTotal) + '</p>' +
+      '<ul class="facts">' +
+        '<li>' + r.birth.text + '생 · ' + rankLabel(r.rank) + ' · ' + regionLabel(r.region) + (r.homeCare ? ' · 0~1세 가정양육' : ' · 가정양육 미적용') + '</li>' +
+        '<li>아이맞이지원금 ' + won(r.giftTotal) + (r.giftBonus ? ' (기본 ' + won(r.giftBase) + ' + 우대지역 ' + won(r.giftBonus) + ')' : '') + ' + 아동기본수당 12개월 ' + won(r.firstYearChild) + '</li>' +
+        (isH1
+          ? '<li>1~6월 기존 급여 ' + won(r.existingReceived) + ' 선지급 → 7월 이후 차액 정산 예상 ' + won(r.settlementTotal) + '</li>'
+          : '<li>출생월부터 개편 기준 직접 적용 — 7월 차액 정산 없음</li>') +
+        (isAfter ? '<li>2028년 이후 출생은 2027년 제도가 그대로 유지된다는 가정의 추정치입니다.</li>' : '') +
+        '<li>2027-07-01 시행 예정 · 법 개정·시행 공고 전 추정치 (2026-12-25 확인)</li>' +
+      '</ul></div>');
+
+    parts.push('<div class="stats">' +
+      stat('출생 후 1년 지원액', won(r.firstYearTotal), 'total', '아이맞이지원금 + 아동기본수당 12개월') +
+      stat('아이맞이지원금 (분기 4회)', won(r.giftTotal), '', '분기 ' + won(r.quarterly) + ' × 4회') +
+      stat('아동기본수당 월액 (0~1세)', won(r.childMonthlyTotal), '', '현금 ' + won(r.childMonthlyTotalCash) + ' + 상품권 ' + won(r.childMonthlyTotalVoucher)) +
+      (isH1 ? stat('7월 이후 차액 정산 예상', won(r.settlementTotal), 'hl', '아이맞이지원금 ' + won(r.giftSettlement) + ' + 아동기본수당 ' + won(r.childSettlement)) : '') +
+      stat('0~12세 누적 (개편 기준·추정)', won(r.cumulativeTotal), '', '아이맞이지원금 + 아동기본수당 156개월') +
+      '</div>');
+
+    /* 지원금별 분해 */
+    parts.push('<div class="sechead"><h3>지원금별 분해</h3><em>출생 후 1년(12개월) 기준</em></div>' +
+      '<div class="tblscroll"><table class="bt"><thead><tr><th>항목</th><th>금액</th><th>비고</th></tr></thead><tbody>' +
+      '<tr><th>아이맞이지원금<small>' + rankLabel(r.rank) + ' 기본 ' + won(r.giftBase) + (r.giftBonus ? ' + 우대지역 ' + won(r.giftBonus) : '') + '</small></th><td>' + won(r.giftTotal) + '</td><td class="l">분기 4회 현금</td></tr>' +
+      '<tr><th>아동기본수당 12개월<small>월 ' + won(r.childMonthlyTotal) + ' × 12개월</small></th><td>' + won(r.firstYearChild) + '</td><td class="l">현금 ' + won(r.firstYearChildCash) + ' + 상품권 ' + won(r.firstYearChildVoucher) + '</td></tr>' +
+      '<tr class="total"><th>출생 후 1년 합계</th><td>' + won(r.firstYearTotal) + '</td><td class="l">정산 포함</td></tr>' +
+      '</tbody></table></div>');
+
+    /* 아이맞이지원금 분기 4회 */
+    var qRows = '';
+    for (var i = 0; i < r.quarters.length; i++) {
+      var q = r.quarters[i];
+      qRows += '<tr><th>' + q.n + '회차</th><td class="l">' + q.label + '</td><td>' + won(q.amount) + '</td></tr>';
+    }
+    parts.push('<div class="sechead"><h3>아이맞이지원금 — 분기 4회 분할표</h3><em>' + (isH1 ? '균등 분할 기준(참고)' : '출생월 기준 3개월 간격 가정') + '</em></div>' +
+      '<div class="tblscroll"><table class="bt"><thead><tr><th>회차</th><th>' + (isH1 ? '구분' : '예상 지급 시기') + '</th><th>금액</th></tr></thead><tbody>' +
+      qRows +
+      '<tr class="total"><th>합계</th><td></td><td>' + won(r.giftTotal) + '</td></tr>' +
+      '</tbody></table></div>' +
+      '<p class="mini">' + (isH1
+        ? '· 2027년 1~6월 출생아는 7월 시행 전까지 기존 급여를 먼저 받고, 7월 이후 차액을 정산해 지급합니다. 회차별 지급 시점·금액은 시행령 공고 전입니다. 아래 ‘7월 차액 정산’을 보세요.'
+        : '· 회차별 지급월·분할 비율은 시행령·안내 확정 전입니다. 주소지는 지급월 15일 기준(이사 시 달라질 수 있음)입니다.') + '</p>');
+
+    /* 상반기 차액 정산 */
+    if (isH1) {
+      var fmLabel = r.rank === 1 ? '첫째 2,000,000원' : '둘째 이상 3,000,000원';
+      parts.push('<div class="sechead"><h3>2027년 1~6월 기지급 · 7월 차액 정산 (추정)</h3><em>기존 급여 수령 ' + r.monthsReceived + '개월 기준</em></div>' +
+        '<div class="tblscroll"><table class="bt"><thead><tr><th>계산</th><th>금액</th></tr></thead><tbody>' +
+        '<tr><th>아이맞이지원금 총액</th><td>' + won(r.giftTotal) + '</td></tr>' +
+        '<tr><th>1~6월 기지급<small>첫만남이용권 ' + fmLabel + ' + 부모급여 0세 월 1,000,000원 × ' + r.monthsReceived + '개월</small></th><td>' + won(r.existingReceived) + '</td></tr>' +
+        '<tr class="pick"><th>7월 이후 아이맞이지원금 차액 정산<small>총액 − 1~6월 기지급</small></th><td>' + won(r.giftSettlement) + '</td></tr>' +
+        '<tr><th>아동기본수당 1~6월 소급 차액<small>' + r.monthsReceived + '개월 × (' + won(r.childMonthlyBase) + ' − 기존 아동수당 ' + won(r.oldChildMonthly) + ')</small></th><td>' + won(r.childSettlement) + '</td></tr>' +
+        '<tr class="total"><th>7월 이후 정산 예상 합계</th><td>' + won(r.settlementTotal) + '</td></tr>' +
+        '</tbody></table></div>' +
+        '<div class="tips">' +
+          '· <b>복지부 공식 예시</b>(2027년 1월생 첫째·기본지역, 6개월 수령): 기지급 8,000,000원 → 7월 이후 2,000,000원. 이 계산기도 같은 방식(총액 − 기지급)으로 계산합니다.<br>' +
+          '· 아동기본수당 차액은 기본 수당분만 계산했습니다(현금·지역사랑상품권 50:50 구조 적용 예상, 추정). <b>0~1세 가정양육 가산금의 1~6월분 소급 여부는 발표 자료에 없어 제외</b>했습니다.<br>' +
+          '· 1년 합계 = 기지급 + 정산 = 아이맞이지원금 총액(' + won(r.giftTotal) + ')으로 맞춰집니다. 기지급이 총액을 넘으면 차액은 0원으로 처리합니다.<br>' +
+          '· 기존 급여 수령 개월 수는 0~6개월 범위에서 반영합니다(현재 ' + r.monthsReceived + '개월 · 출생월~6월 자동값 ' + r.monthsDefault + '개월).' +
+        '</div>');
+    }
+
+    /* 아동기본수당 */
+    parts.push('<div class="sechead"><h3>아동기본수당 — 현금 + 지역사랑상품권</h3><em>만 13세 미만 · 매월</em></div>' +
+      '<div class="tblscroll"><table class="bt"><thead><tr><th>구분</th><th>월액</th><th>현금</th><th>지역사랑상품권 등</th></tr></thead><tbody>' +
+      '<tr><th>0~1세' + (r.homeCare ? ' 가정양육' : ' (가정양육 미적용)') + '</th><td>' + won(r.childMonthlyTotal) + '</td><td>' + won(r.childMonthlyTotalCash) + '</td><td>' + won(r.childMonthlyTotalVoucher) + '</td></tr>' +
+      '<tr><th>2~12세</th><td>' + won(r.childMonthlyBase) + '</td><td>' + won(r.childMonthlyCashBase) + '</td><td>' + won(r.childMonthlyVoucherBase) + '</td></tr>' +
+      '</tbody></table></div>' +
+      '<p class="mini">' + (r.homeCare
+        ? '· 0~1세 가정양육 = 기본 ' + won(r.childMonthlyBase) + '(현금 ' + won(r.childMonthlyCashBase) + ' + 상품권 ' + won(r.childMonthlyVoucherBase) + ') + 가정양육 가산금 300,000원(전액 현금) = 월 ' + won(r.childMonthlyTotal) + '.'
+        : '· 가정양육(어린이집 미이용)을 체크하면 0~1세 24개월 동안 월 300,000원(전액 현금) 가산금이 붙습니다.') + '</p>' +
+      '<div class="tblscroll" style="margin-top:8px"><table class="bt"><thead><tr><th>기간</th><th>개월</th><th>합계</th><th>현금</th><th>상품권</th></tr></thead><tbody>' +
+      '<tr><th>0~1세</th><td>24</td><td>' + won(r.child24Total) + '</td><td>' + won(r.child24Cash) + '</td><td>' + won(r.child24Voucher) + '</td></tr>' +
+      '<tr><th>2~12세</th><td>132</td><td>' + won(r.child132Total) + '</td><td>' + won(r.child132Cash) + '</td><td>' + won(r.child132Voucher) + '</td></tr>' +
+      '<tr class="total"><th>0~12세 누적</th><td>156</td><td>' + won(r.child156Total) + '</td><td>' + won(r.child156Cash) + '</td><td>' + won(r.child156Voucher) + '</td></tr>' +
+      '</tbody></table></div>' +
+      '<p class="mini">· 출생 후 1년(12개월) 아동기본수당: <b>' + won(r.firstYearChild) + '</b> (현금 ' + won(r.firstYearChildCash) + ' + 상품권 ' + won(r.firstYearChildVoucher) + ').<br>· 가정양육 가산금은 0~1세 24개월만·전액 현금이며, 어린이집을 이용하면 없습니다. 지역사랑상품권 종류·사용처는 지자체 조례에 따라 다릅니다. 출생월~13세 생일 도래 달 전달까지 156개월(13년) 기준입니다.</p>');
+
+    /* 통합 대체 안내 */
+    parts.push('<div class="tips">' +
+      '<b>기존 급여 통합 대체</b> — 첫만남이용권(첫째 200만·둘째 이상 300만 원, 바우처)과 부모급여(0세 월 100만·1세 월 50만 원)는 <b>아이맞이지원금</b>으로, 기존 아동수당(월 10~13만 원)은 <b>아동기본수당</b>(월 20~30만 원)으로 통합됩니다. 새로 더 얹어 주는 방식이 아닙니다.<br>' +
+      (isH1
+        ? '· 이 아이는 2027년 상반기 출생: 1~6월 기존 급여(' + won(r.firstMeeting) + ' + 부모급여 ' + won(r.parentBenefitReceived) + ')를 먼저 받고, 7월 이후 차액을 정산받습니다.'
+        : (isAfter
+          ? '· 2028년 이후 출생: 2027년 제도가 그대로 유지된다는 가정이며, 이후 정책에 따라 달라질 수 있습니다.'
+          : '· 2027년 7월 1일 이후 출생: 출생월부터 개편 기준이 직접 적용됩니다.')) +
+      '</div>');
+
+    parts.push('<p class="mini" style="margin-top:10px">※ 위 금액은 2026-12-25 확인 공개 자료 기준 추정치이며, 아동수당법 개정안의 본회의 의결·공포와 시행령(대통령령)에 따라 달라질 수 있습니다. 실제 지급 전 복지로·보건복지부·지자체 안내를 확인하세요.</p>');
+
+    return parts.join('');
+  }
+
+  function render() {
+    var dob = dobEl.value;
+    if (!dob) {
+      resEl.innerHTML = '<div class="empty">출생일을 입력하면 <b>아이맞이지원금·아동기본수당</b>과 <b>1~6월생 7월 차액 정산액</b>이 바로 계산됩니다. 아래 예시 버튼으로 먼저 볼 수도 있어요.</div>';
+      return;
+    }
+    var r = Core.compute({
+      dob: dob,
+      rank: rankEl.value,
+      region: regionEl.value,
+      homeCare: homeEl.checked,
+      monthsReceived: monthsEl.value === '' ? null : Number(monthsEl.value)
+    });
+    if (!r.ok) {
+      resEl.innerHTML = '<div class="err">출생일을 정확한 날짜로 입력해 주세요. 예: 2027-08-15</div>';
+      return;
+    }
+    resEl.innerHTML = r.eligible ? buildEligible(r) : buildPre(r);
+  }
+
+  function onDobChange() {
+    monthsTouched = false;
+    syncDob();
+    render();
+  }
+  dobEl.addEventListener('input', onDobChange);
+  dobEl.addEventListener('change', onDobChange);
+  rankEl.addEventListener('change', render);
+  regionEl.addEventListener('change', render);
+  homeEl.addEventListener('change', render);
+  monthsEl.addEventListener('input', function () {
+    monthsTouched = true;
+    if (monthsEl.value !== '') {
+      var n = Number(monthsEl.value);
+      if (isFinite(n)) {
+        if (n > 6) monthsEl.value = '6';
+        if (n < 0) monthsEl.value = '0';
+      }
+    }
+    render();
+  });
+  $('go').addEventListener('click', function () {
+    syncDob();
+    render();
+    if (resEl.scrollIntoView) resEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  $('reset').addEventListener('click', function () {
+    dobEl.value = '';
+    rankEl.value = '1';
+    regionEl.value = 'metro';
+    homeEl.checked = false;
+    monthsTouched = false;
+    monthsEl.value = '';
+    syncDob();
+    render();
+  });
+  $('demo-h1').addEventListener('click', function () {
+    dobEl.value = '2027-01-15';
+    rankEl.value = '1';
+    regionEl.value = 'metro';
+    homeEl.checked = true;
+    monthsTouched = false;
+    syncDob();
+    render();
+  });
+  $('demo-h2').addEventListener('click', function () {
+    dobEl.value = '2027-08-15';
+    rankEl.value = '2';
+    regionEl.value = 'pref';
+    homeEl.checked = true;
+    monthsTouched = false;
+    syncDob();
+    render();
+  });
+
+  syncDob();
+  render();
+})();
+</script>
+</body>
+</html>
