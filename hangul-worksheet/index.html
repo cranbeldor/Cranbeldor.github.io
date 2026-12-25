@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한글·숫자 워크지</title>
+<meta name="description" content="아이 이름·나이·연습 단계(자음·모음·받침 없는 낱말·숫자 1~10)를 고르면 바로 바뀌는 한글·숫자 따라 쓰기 워크지입니다. 무료 인쇄·A4 한 장 저장, 입력값은 브라우저 안에서만 처리됩니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="계산해봄">
+<meta name="theme-color" content="#f6f1ea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M9 10h14v4H9zm0 7h4v5H9zm5 0h4v5h-4zm5 0h4v5h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://cranbeldor.github.io/hangul-worksheet/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="계산해봄 - 2026 세금·생활 계산기">
+<meta property="og:title" content="한글·숫자 워크지 — 무료 인쇄">
+<meta property="og:description" content="아이 이름·나이·단계를 고르면 바로 바뀌는 한글·숫자 따라 쓰기 워크지. A4 한 장 인쇄·PDF 저장.">
+<meta property="og:url" content="https://cranbeldor.github.io/hangul-worksheet/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="한글·숫자 워크지 — 무료 인쇄">
+<meta name="twitter:description" content="아이 이름·나이·단계를 고르면 바로 바뀌는 한글·숫자 따라 쓰기 워크지. A4 한 장 인쇄·PDF 저장.">
+<style>
+  :root{
+    --ink:#2f2a26;
+    --muted:#7a7168;
+    --line:#e5ddd2;
+    --box-line:#d8cfc2;
+    --trace:#cfd6dd;
+    --accent:#e07856;
+    --accent-soft:#fdf0e9;
+    --paper:#ffffff;
+    --bg:#f6f1ea;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Pretendard","Nanum Gothic","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:20px 16px 96px}
+
+  /* ---------- 입력 영역 (화면 전용) ---------- */
+  .controls{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:18px;
+    margin-bottom:18px;
+  }
+  .controls h1{font-size:20px;margin:0 0 4px;font-weight:700}
+  .controls p{margin:0 0 16px;font-size:13px;color:var(--muted);line-height:1.5}
+  .fields{display:grid;grid-template-columns:1.4fr 1fr 1.4fr;gap:12px}
+  .field label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:6px}
+  .field input,.field select{
+    width:100%;
+    font:inherit;
+    font-size:16px;
+    padding:10px 12px;
+    border:1px solid var(--box-line);
+    border-radius:10px;
+    background:#fffdfa;
+    color:var(--ink);
+  }
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+
+  /* ---------- 워크지 ---------- */
+  .sheet{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:28px 30px 20px;
+    box-shadow:0 6px 24px rgba(80,60,40,.08);
+    display:flex;
+    flex-direction:column;
+  }
+  .sheet-head{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:8px 20px;
+    border-bottom:2px solid var(--ink);
+    padding-bottom:12px;
+    margin-bottom:16px;
+  }
+  .sheet-title{font-size:26px;font-weight:800;letter-spacing:-.5px}
+  .sheet-sub{font-size:13px;color:var(--muted);margin-top:4px}
+  .sheet-meta{display:flex;gap:18px;font-size:14px;white-space:nowrap}
+  .sheet-meta .blank{
+    display:inline-block;min-width:92px;
+    border-bottom:1px solid var(--box-line);
+    padding:0 4px 2px;text-align:center;font-weight:700;
+  }
+  .sheet-meta .blank.date{min-width:110px;font-weight:400}
+
+  .grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    flex:1;
+  }
+  .card{
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:12px 14px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:8px;
+    min-height:104px;
+  }
+  .card .hint{font-size:11px;font-weight:700;color:var(--accent);letter-spacing:.4px}
+  .boxes{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .box{
+    width:56px;height:56px;flex:0 0 auto;
+    border:1.5px dashed var(--box-line);
+    border-radius:10px;
+    display:flex;align-items:center;justify-content:center;
+    font-size:36px;font-weight:800;line-height:1;
+    background:
+      linear-gradient(to right,transparent calc(50% - .5px),#f0e9df calc(50% - .5px),#f0e9df calc(50% + .5px),transparent calc(50% + .5px)),
+      linear-gradient(to bottom,transparent calc(50% - .5px),#f0e9df calc(50% - .5px),#f0e9df calc(50% + .5px),transparent calc(50% + .5px));
+  }
+  .box.trace{color:var(--trace);border-style:solid;border-color:#e8e2d8;background-color:#fbf9f5}
+  .box.word{width:50px;height:50px;font-size:31px}
+  .dots{display:flex;flex-wrap:wrap;gap:5px;max-width:76px;align-content:center}
+  .dots i{width:11px;height:11px;border-radius:50%;background:var(--accent);display:block}
+  .arrow{color:var(--muted);font-size:15px}
+
+  .sheet-foot{
+    margin-top:16px;padding-top:10px;
+    border-top:1px solid var(--line);
+    font-size:11px;color:var(--muted);line-height:1.6;
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  }
+
+  /* ---------- 인쇄 버튼 (화면 전용) ---------- */
+  .print-bar{
+    position:fixed;left:0;right:0;bottom:0;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(246,241,234,.92);
+    backdrop-filter:blur(6px);
+    border-top:1px solid var(--line);
+    display:flex;justify-content:center;
+  }
+  .print-btn{
+    font:inherit;font-size:16px;font-weight:700;
+    background:var(--accent);color:#fff;
+    border:0;border-radius:999px;
+    padding:13px 34px;cursor:pointer;
+    box-shadow:0 4px 14px rgba(224,120,86,.35);
+  }
+  .print-btn:hover{background:#cf6a4a}
+  .print-btn:active{transform:translateY(1px)}
+
+  /* ---------- 모바일 ---------- */
+  @media (max-width:560px){
+    .wrap{padding:12px 10px 92px}
+    .controls{padding:14px}
+    .fields{grid-template-columns:1fr 1fr}
+    .field.stage{grid-column:1 / -1}
+    .sheet{padding:20px 16px 14px;border-radius:12px}
+    .sheet-title{font-size:21px}
+    .sheet-meta{gap:12px;font-size:13px}
+    .sheet-meta .blank{min-width:64px}
+    .sheet-meta .blank.date{min-width:84px}
+    .grid{grid-template-columns:1fr}
+    .card{min-height:92px;padding:10px 12px}
+    .box{width:50px;height:50px;font-size:32px}
+    .box.word{width:46px;height:46px;font-size:28px}
+  }
+
+  /* ---------- 인쇄: A4 세로 한 페이지 ---------- */
+  @page{size:A4 portrait;margin:10mm}
+  @media print{
+    body{background:#fff}
+    .wrap{max-width:none;margin:0;padding:0}
+    .controls,.print-bar{display:none !important}
+    .sheet{
+      border:0;border-radius:0;box-shadow:none;
+      padding:2mm 2mm 0;
+      height:274mm;
+      overflow:hidden;
+    }
+    .grid{grid-template-columns:1fr 1fr;gap:3.5mm;grid-auto-rows:1fr}
+    .card{min-height:0;padding:3mm 4mm;border-radius:3mm}
+    .box{width:15mm;height:15mm;font-size:26pt;border-radius:2.5mm}
+    .box.word{width:13.5mm;height:13.5mm;font-size:22pt}
+    .dots{max-width:20mm}
+    .dots i{width:3mm;height:3mm}
+    .sheet-title{font-size:20pt}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="controls" aria-label="워크지 설정">
+    <h1>한글·숫자 워크지 만들기</h1>
+    <p>이름과 나이, 연습 단계를 고르면 아래 워크지가 바로 바뀝니다. 입력한 내용은 이 브라우저 안에서만 쓰이고 어디로도 전송되지 않습니다.</p>
+    <div class="fields">
+      <div class="field">
+        <label for="childName">아이 이름</label>
+        <input id="childName" type="text" maxlength="12" placeholder="예: 지우" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="childAge">나이</label>
+        <select id="childAge">
+          <option value="4">4세</option>
+          <option value="5" selected>5세</option>
+          <option value="6">6세</option>
+          <option value="7">7세</option>
+        </select>
+      </div>
+      <div class="field stage">
+        <label for="stage">연습 단계</label>
+        <select id="stage">
+          <option value="sample" selected>샘플 미리보기 (가나다 / 1~5)</option>
+          <option value="consonant">자음</option>
+          <option value="vowel">모음</option>
+          <option value="word">받침 없는 낱말</option>
+          <option value="number">숫자 1~10</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <main class="sheet" id="sheet" aria-label="인쇄용 워크지">
+    <div class="sheet-head">
+      <div>
+        <div class="sheet-title" id="sheetTitle">가나다 · 숫자 따라 쓰기</div>
+        <div class="sheet-sub" id="sheetSub">연한 글자를 따라 쓰고, 빈 칸에 혼자 써 보세요.</div>
+      </div>
+      <div class="sheet-meta">
+        <span>이름 <span class="blank" id="metaName">&nbsp;</span></span>
+        <span>날짜 <span class="blank date" id="metaDate">&nbsp;</span></span>
+      </div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <div class="sheet-foot">
+      <span>가정에서 인쇄해 사용하는 것은 자유입니다. 재판매는 하지 말아 주세요.</span>
+      <span id="footStage"></span>
+    </div>
+  </main>
+</div>
+
+<div class="print-bar">
+  <button class="print-btn" type="button" id="printBtn">인쇄 / PDF 저장</button>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var CONSONANTS = ["ㄱ","ㄴ","ㄷ","ㄹ","ㅁ","ㅂ","ㅅ","ㅇ","ㅈ","ㅊ","ㅋ","ㅌ","ㅍ","ㅎ"];
+  var VOWELS     = ["ㅏ","ㅑ","ㅓ","ㅕ","ㅗ","ㅛ","ㅜ","ㅠ","ㅡ","ㅣ"];
+  var WORDS      = ["나비","오리","바다","사과","포도","기차","모자","바지","사자","우유"];
+  /* 나이별 문항 수: 어릴수록 적고 크게 */
+  var COUNT_BY_AGE = {"4":4, "5":6, "6":8, "7":10};
+
+  var STAGES = {
+    sample:    {title:"가나다 · 숫자 따라 쓰기", sub:"연한 글자를 따라 쓰고, 빈 칸에 혼자 써 보세요.", foot:"샘플 미리보기"},
+    consonant: {title:"자음 따라 쓰기",          sub:"연한 자음을 따라 쓰고, 빈 칸에 혼자 써 보세요.", foot:"자음 연습"},
+    vowel:     {title:"모음 따라 쓰기",          sub:"연한 모음을 따라 쓰고, 빈 칸에 혼자 써 보세요.", foot:"모음 연습"},
+    word:      {title:"낱말 따라 쓰기",          sub:"낱말을 소리 내어 읽고, 한 글자씩 따라 써 보세요.", foot:"받침 없는 낱말 연습"},
+    number:    {title:"숫자 1~10 따라 쓰기",     sub:"동그라미를 세어 보고, 숫자를 따라 써 보세요.", foot:"숫자 1~10 연습"}
+  };
+
+  var nameInput = document.getElementById("childName");
+  var ageSelect = document.getElementById("childAge");
+  var stageSelect = document.getElementById("stage");
+  var grid = document.getElementById("grid");
+
+  function el(tag, className, text){
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+
+  /* 한 글자 카드: 따라 쓰기 1칸 + 혼자 쓰기 3칸 */
+  function charCard(ch, hint){
+    var card = el("div","card");
+    card.appendChild(el("div","hint",hint));
+    var boxes = el("div","boxes");
+    boxes.appendChild(el("div","box trace",ch));
+    boxes.appendChild(el("span","arrow","→"));
+    for (var i=0;i<3;i++) boxes.appendChild(el("div","box",""));
+    card.appendChild(boxes);
+    return card;
+  }
+
+  /* 낱말 카드: 음절별 따라 쓰기 + 음절별 혼자 쓰기 */
+  function wordCard(word){
+    var card = el("div","card");
+    card.appendChild(el("div","hint","읽고 따라 써요 · " + word));
+    var boxes = el("div","boxes");
+    var syllables = word.split("");
+    syllables.forEach(function(s){ boxes.appendChild(el("div","box word trace",s)); });
+    boxes.appendChild(el("span","arrow","→"));
+    syllables.forEach(function(){ boxes.appendChild(el("div","box word","")); });
+    card.appendChild(boxes);
+    return card;
+  }
+
+  /* 숫자 카드: 개수 세기 + 따라 쓰기 1칸 + 혼자 쓰기 2칸 */
+  function numberCard(n){
+    var card = el("div","card");
+    card.appendChild(el("div","hint","세어 보고 따라 써요"));
+    var boxes = el("div","boxes");
+    var dots = el("div","dots");
+    dots.setAttribute("aria-label", n + "개");
+    for (var i=0;i<n;i++) dots.appendChild(el("i"));
+    boxes.appendChild(dots);
+    boxes.appendChild(el("div","box trace",String(n)));
+    boxes.appendChild(el("span","arrow","→"));
+    boxes.appendChild(el("div","box",""));
+    boxes.appendChild(el("div","box",""));
+    card.appendChild(boxes);
+    return card;
+  }
+
+  function render(){
+    var stage = stageSelect.value;
+    var age = ageSelect.value;
+    var count = COUNT_BY_AGE[age] || 6;
+    var info = STAGES[stage];
+
+    document.getElementById("sheetTitle").textContent = info.title;
+    document.getElementById("sheetSub").textContent = info.sub;
+    document.getElementById("footStage").textContent = info.foot + " · " + age + "세";
+
+    var name = nameInput.value.trim();
+    document.getElementById("metaName").textContent = name || " ";
+
+    grid.textContent = "";
+    var i;
+    if (stage === "sample"){
+      ["가","나","다"].forEach(function(ch){ grid.appendChild(charCard(ch,"따라 써요")); });
+      for (i=1;i<=5;i++) grid.appendChild(numberCard(i));
+    } else if (stage === "consonant"){
+      CONSONANTS.slice(0,count).forEach(function(ch){ grid.appendChild(charCard(ch,"따라 써요")); });
+    } else if (stage === "vowel"){
+      VOWELS.slice(0,count).forEach(function(ch){ grid.appendChild(charCard(ch,"따라 써요")); });
+    } else if (stage === "word"){
+      WORDS.slice(0,count).forEach(function(w){ grid.appendChild(wordCard(w)); });
+    } else if (stage === "number"){
+      for (i=1;i<=10;i++) grid.appendChild(numberCard(i));
+    }
+  }
+
+  /* 오늘 날짜를 워크지에 표시 (브라우저 안에서만 계산) */
+  var today = new Date();
+  document.getElementById("metaDate").textContent =
+    today.getFullYear() + "년 " + (today.getMonth()+1) + "월 " + today.getDate() + "일";
+
+  nameInput.addEventListener("input", render);
+  ageSelect.addEventListener("change", render);
+  stageSelect.addEventListener("change", render);
+  document.getElementById("printBtn").addEventListener("click", function(){ window.print(); });
+
+  render();
+})();
+</script>
+</body>
+</html>
