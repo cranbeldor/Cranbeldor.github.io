@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>2026 생활·세금 무료 계산기 10종 | 연말정산·카드공제·양도세·DSR·단가마진·전성분</title>
 <meta name="description" content="2026년 기준 무료 계산기 10종과 무료 크롬 확장 5종. 연말정산·카드 공제·양도세·종부세·해외주식 양도세·배달마진·중소기업 감면·주담대 DSR·단가마진·화장품 전성분 분석·AI 대화 백업을 설치 없이 바로 씁니다.">
 <meta name="keywords" content="2026 연말정산 계산기, 신용카드 소득공제 계산기, 체크카드 소득공제, 카드 공제 한도 자녀, 주택 양도소득세 계산기, 2026 종부세 계산기, 종합부동산세 분납, 해외주식 양도세 계산기, 배달앱 마진 계산기, 배민 수수료 계산기, 최소판매가 계산, 중소기업 취업자 소득세 감면 계산기, 소득세 감면 소급환급, DSR 계산기, 주택담보대출 월 상환액 계산기, 중도상환수수료 계산기, 단가 비교 계산기, 셀러 마진 계산기, 쿠팡 수수료 계산기, 스마트스토어 수수료 계산기, 화장품 전성분 분석기, INCI 분석, ChatMD, ChatGPT 대화 내보내기, AI 대화 마크다운 저장, JD Lens, 채용공고 요약, 크롬 확장 무료 다운로드">
@@ -191,7 +192,7 @@ input[type=number]::-webkit-outer-spin-button,input[type=number]::-webkit-inner-
 input[type=number]{-moz-appearance:textfield}
 /* chips */
 .quick-btns{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
-.qbtn{padding:3px 8px;font-size:.72rem;font-weight:600;border:1px solid var(--border);border-radius:6px;background:var(--surface-sub);color:var(--text-sub);cursor:pointer;min-height:27px;font-family:inherit}
+.qbtn{padding:5px 10px;font-size:.72rem;font-weight:600;border:1px solid var(--border);border-radius:6px;background:var(--surface-sub);color:var(--text-sub);cursor:pointer;min-height:36px;font-family:inherit}
 .qbtn:hover{background:var(--primary-soft);color:var(--primary);border-color:#bfdbfe}
 .qbtn.reset{color:var(--danger)}
 .check{display:flex;align-items:flex-start;gap:8px;font-size:.82rem;font-weight:600;padding:9px 11px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface-sub);cursor:pointer}
@@ -238,9 +239,9 @@ input[type=number]{-moz-appearance:textfield}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 /* seo guide */
 .seo-guide{margin-top:26px}
-.seo-guide h3{font-size:1rem;margin:0 0 10px;letter-spacing:-.02em}
+.seo-guide h2,.seo-guide h3{font-size:1rem;margin:0 0 10px;letter-spacing:-.02em}
 .seo-guide details{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 15px;margin-bottom:7px}
-.seo-guide summary{font-weight:700;font-size:.9rem;cursor:pointer}
+.seo-guide summary{font-weight:700;font-size:.9rem;cursor:pointer;padding:6px 0}
 .seo-guide p,.seo-guide li{font-size:.82rem;color:var(--text-sub);line-height:1.65}
 .seo-guide p{margin:8px 0 0}
 .seo-guide ul{margin:8px 0 0;padding-left:18px}
@@ -252,7 +253,7 @@ input[type=number]{-moz-appearance:textfield}
 .site-footer a:hover{color:var(--primary);text-decoration:underline}
 /* calculator page links */
 .page-links{margin-top:24px}
-.page-links h3{font-size:1rem;margin:0 0 6px;letter-spacing:-.02em}
+.page-links h2,.page-links h3{font-size:1rem;margin:0 0 6px;letter-spacing:-.02em}
 .page-links>p{margin:0 0 12px;font-size:.82rem;color:var(--text-muted)}
 .link-grid{display:grid;grid-template-columns:1fr;gap:9px}
 @media(min-width:640px){.link-grid{grid-template-columns:1fr 1fr}}
@@ -268,7 +269,7 @@ input[type=number]{-moz-appearance:textfield}
 .af-badges li{font-size:.74rem;font-weight:600;color:var(--primary);background:var(--primary-soft);border:1px solid #dbeafe;border-radius:999px;padding:3px 9px}
 .af-badges a{color:var(--primary);text-decoration:none}
 .af-table-wrap{margin-top:24px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px 14px 8px;overflow-x:auto}
-.af-table-wrap h3{font-size:1rem;margin:0 0 4px;letter-spacing:-.02em}
+.af-table-wrap h2,.af-table-wrap h3{font-size:1rem;margin:0 0 4px;letter-spacing:-.02em}
 .af-table-wrap>p{margin:0 0 10px;font-size:.8rem;color:var(--text-muted)}
 .af-table{width:100%;border-collapse:collapse;font-size:.8rem}
 .af-table caption{text-align:left;font-size:.76rem;color:var(--text-muted);padding-bottom:6px}
@@ -839,7 +840,7 @@ input[type=number]{-moz-appearance:textfield}
   </section>
 
   <section class="af-table-wrap" aria-labelledby="af-table-title">
-    <h3 id="af-table-title">2026 무료 계산기 10종 — 기준·출처 한눈에 보기</h3>
+    <h2 id="af-table-title">2026 무료 계산기 10종 — 기준·출처 한눈에 보기</h2>
     <p>모든 계산기는 브라우저 안에서만 계산하며 입력값을 서버로 전송하지 않습니다. 아래는 참고용 간이 계산이며 실제 금액은 국세청 홈택스·위택스·금융기관 고지서로 확인하세요.</p>
     <table class="af-table">
       <caption>계산해봄 계산기 10종 · 기준일 2026-12-21 (계산기별 기준 법령·갱신일은 각 페이지 표기)</caption>
@@ -862,7 +863,7 @@ input[type=number]{-moz-appearance:textfield}
   </section>
 
   <section class="page-links" aria-labelledby="page-links-title">
-    <h3 id="page-links-title">계산기별 전용 페이지</h3>
+    <h2 id="page-links-title">계산기별 전용 페이지</h2>
     <p>한 가지만 필요할 때는 전용 페이지에서 바로 계산하고, 입력값이 담긴 결과 링크를 그대로 공유할 수 있습니다.</p>
     <div class="link-grid">
       <a class="link-card" href="https://cranbeldor.github.io/yeonmal/"><strong>2026 연말정산 환급액 계산기</strong><span>총급여·부양가족·카드·월세·연금계좌로 환급액과 결정세액 계산</span></a>
@@ -879,7 +880,7 @@ input[type=number]{-moz-appearance:textfield}
   </section>
 
   <section class="page-links" aria-labelledby="ext-links-title">
-    <h3 id="ext-links-title">무료 크롬 확장 5종 — zip 직접 다운로드</h3>
+    <h2 id="ext-links-title">무료 크롬 확장 5종 — zip 직접 다운로드</h2>
     <p>Chrome 웹스토어 없이 zip 파일을 내려받아 개발자 모드로 설치합니다. 다섯 다 100% 로컬 처리, 계정·결제·광고 없음입니다. 설치 방법은 각 zip을 내려받은 페이지의 1분 안내를 보세요.</p>
     <div class="link-grid">
       <a class="link-card" href="https://cranbeldor.github.io/extensions/cleangrid-table-exporter-v1.0.0.zip" download><strong>CleanGrid Table Exporter v1.0.0 (zip)</strong><span>웹 표·병합셀 정규화 → Markdown·TSV·CSV·JSON·XLSX 내보내기</span></a>
@@ -892,7 +893,7 @@ input[type=number]{-moz-appearance:textfield}
   </section>
 
   <section class="page-links af-faq" aria-labelledby="faq-title">
-    <h3 id="faq-title">자주 묻는 질문</h3>
+    <h2 id="faq-title">자주 묻는 질문</h2>
     <div class="faq-list">
       <details><summary>2026년 연말정산은 어느 해 소득인가요?</summary><p>2026년 1~2월에 하는 연말정산은 2025년 귀속 근로소득입니다. 2026년 귀속분은 2027년 초에 정산합니다.</p></details>
       <details><summary>1세대1주택 양도세 비과세 요건은?</summary><p>보유 2년 이상(취득 당시 조정대상지역이면 거주 2년 이상)과 양도가액 12억 원 이하가 요건입니다. 12억 원을 넘으면 초과분만 과세합니다.</p></details>
@@ -905,7 +906,7 @@ input[type=number]{-moz-appearance:textfield}
   </section>
 
   <div class="seo-guide">
-    <h3>2026년 계산 기준 한눈에 보기</h3>
+    <h2>2026년 계산 기준 한눈에 보기</h2>
     <details>
       <summary>2026 연말정산 — 2025년 귀속 핵심 수치</summary>
       <ul>

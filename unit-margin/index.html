@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>단가 비교·셀러 마진 계산기 — 쿠팡·스마트스토어 수수료 | 계산해봄</title>
 <meta name="description" content="500g·2L×6병 용량·묶음 표기를 100g·100ml·개당 단가로 환산해 최저가를 비교하고, 쿠팡·스마트스토어 수수료와 배송비·광고비를 반영한 순이익·손익분기 판매가·본전 ROAS를 계산합니다. 무료 크롬 확장 zip 다운로드 포함.">
 <meta name="theme-color" content="#123a63">
@@ -1645,7 +1646,7 @@
         '<ul class="facts">' +
         '<li>실매출 <b>' + fmtWon(res.revenue) + '</b> · 총비용 <b>' + fmtWon(res.totalCost) + '</b></li>' +
         '<li>손익분기 판매가 <b>' + (res.breakEvenPrice === null ? '계산 불가' : fmtWon(res.breakEvenPrice)) + '</b>' +
-        ' · 목표 마진(' + pct1(res.targetMargin).replace('.0%', '%') + ') 판매가 <b>' + (res.targetPrice === null ? '계산 불가' : fmtWon(res.targetPrice)) + '</b></li>' +
+        (res.targetMargin > 0 ? ' · 목표 마진(' + pct1(res.targetMargin).replace('.0%', '%') + ') 판매가 <b>' + (res.targetPrice === null ? '계산 불가' : fmtWon(res.targetPrice)) + '</b>' : ' · 목표 마진 <b>미입력</b>') + '</li>' +
         '</ul></div>';
     }
 
