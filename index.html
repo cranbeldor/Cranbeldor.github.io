@@ -328,6 +328,27 @@ input[type=number]{-moz-appearance:textfield}
 .faq-list summary::-webkit-details-marker{display:none}
 .faq-list summary::before{content:"Q. ";color:var(--primary)}
 .faq-list details p{margin:0 0 11px;font-size:.8rem;line-height:1.65;color:var(--text-sub)}
+/* 2026-12-26 — 메인 상단 주력 6종 + 자매 사이트 2버튼 스트립 */
+.top-six{margin:14px 0 0;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.top-six-t{font-size:.95rem;margin:0 0 10px;letter-spacing:-.02em}
+.ts-groups{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:720px){.ts-groups{grid-template-columns:1fr 1fr;gap:14px}}
+.ts-gt{font-size:.78rem;font-weight:800;color:var(--primary);margin:0 0 6px;letter-spacing:.01em}
+.ts-grid{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:520px){.ts-grid{grid-template-columns:repeat(3,1fr)}}
+.ts-card{display:flex;flex-direction:column;gap:2px;padding:11px 12px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface-sub);text-decoration:none;color:inherit;min-height:56px}
+.ts-card strong{font-size:.88rem;letter-spacing:-.01em;color:var(--text)}
+.ts-card span{font-size:.74rem;color:var(--text-muted);line-height:1.45;word-break:keep-all}
+a.ts-card:hover{border-color:var(--primary);background:var(--primary-soft)}
+.ts-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:3px}
+.ts-links a{font-size:.76rem;font-weight:700;color:var(--primary);background:var(--surface);border:1px solid #bfdbfe;border-radius:999px;padding:4px 9px;text-decoration:none;white-space:nowrap}
+.ts-links a:hover{background:var(--primary-soft)}
+.trio-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0 0}
+.trio-nav a{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);text-decoration:none;color:var(--text)}
+.trio-nav a:hover{border-color:var(--primary);background:var(--primary-soft)}
+.trio-nav__q{font-size:13.5px;font-weight:700;line-height:1.4;letter-spacing:-.01em;word-break:keep-all}
+.trio-nav__go{font-size:12.5px;font-weight:800;color:var(--primary)}
+@media(max-width:380px){.trio-nav{gap:8px}.trio-nav a{padding:11px 12px}.trio-nav__q{font-size:12.5px}}
 </style>
 </head>
 <body>
@@ -388,13 +409,39 @@ input[type=number]{-moz-appearance:textfield}
       <li>입력값 서버 전송 0</li>
       <li>계산기 17종 + 확장 5종</li>
       <li><a href="https://cranbeldor.github.io/extensions/">확장 zip 받기 →</a></li>
-      <li><a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 37종 →</a></li>
+      <li><a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 41종 →</a></li>
     </ul>
   </section>
   <div class="page-intro">
     <h1 id="page-title">2026 연말정산 환급·절세 간이 계산기</h1>
     <p id="page-sub">총급여와 공제 항목만 넣으면 예상 환급액과 결정세액을 바로 보여 드립니다. 2025년 귀속 기준.</p>
   </div>
+
+  <!-- 2026-12-26 — 메인 상단 주력 6종 (2그룹 고정) -->
+  <section class="top-six" id="top-six" aria-labelledby="top-six-title">
+    <h2 class="top-six-t" id="top-six-title">지금 많이 찾는 계산기 6종</h2>
+    <div class="ts-groups">
+      <div class="ts-group">
+        <h3 class="ts-gt">출산·육아·학부모</h3>
+        <div class="ts-grid">
+          <a class="ts-card" href="https://cranbeldor.github.io/child-benefit-2027/"><strong>아이맞이지원금</strong><span>출생일·순위·지역별 지원금과 아동기본수당</span></a>
+          <a class="ts-card" href="https://cranbeldor.github.io/hangul-worksheet/"><strong>한글·숫자 워크지</strong><span>아이 이름 넣고 A4 한 장 바로 인쇄</span></a>
+          <a class="ts-card" href="https://cranbeldor.github.io/dependents-2027/"><strong>부양가족 공제</strong><span>2027년 귀속 300만·750만 요건과 절세액</span></a>
+        </div>
+      </div>
+      <div class="ts-group">
+        <h3 class="ts-gt">부동산·이사</h3>
+        <div class="ts-grid">
+          <a class="ts-card" href="https://cranbeldor.github.io/mortgage-dsr/"><strong>주담대 DSR</strong><span>스트레스 DSR 한도·월 상환액·중도상환수수료</span></a>
+          <a class="ts-card" href="https://cranbeldor.github.io/housing-deduction-2027/"><strong>주택공제 3종</strong><span>주담대 이자·전세대출·청약저축 2027 개편</span></a>
+          <div class="ts-card ts-card--split">
+            <strong>양도세·종부세</strong>
+            <div class="ts-links"><a href="https://cranbeldor.github.io/yangdo/">양도세 계산 →</a><a href="https://cranbeldor.github.io/jongbu/">종부세 계산 →</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- ============ 연말정산 ============ -->
   <section id="panel-ye" role="tabpanel" aria-labelledby="tab-ye" class="tab-panel">
@@ -965,6 +1012,17 @@ input[type=number]{-moz-appearance:textfield}
     </div>
   </section>
 
+  <nav class="trio-nav" aria-label="함께 보면 좋은 무료 도구">
+    <a href="https://hakgun.net/" target="_blank" rel="noopener">
+      <span class="trio-nav__q">이사 갈 아파트 학군·집값 비교</span>
+      <span class="trio-nav__go">학군 →</span>
+    </a>
+    <a href="https://aptfee.hakgun.net/" target="_blank" rel="noopener">
+      <span class="trio-nav__q">우리 아파트 관리비 비싼지 비교</span>
+      <span class="trio-nav__go">관리비미터 →</span>
+    </a>
+  </nav>
+
   <section class="page-links af-faq" aria-labelledby="faq-title">
     <h2 id="faq-title">자주 묻는 질문</h2>
     <div class="faq-list">
@@ -1182,7 +1240,7 @@ input[type=number]{-moz-appearance:textfield}
       <a href="https://hakgun.net/">학군 — 아파트 단지별 학교·학원 비교</a>
     </div>
     <div class="links">
-      <a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 37종 전체 보기</a>
+      <a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener">실무 엑셀 41종 전체 보기</a>
       <a href="https://cranbeldor.github.io/sitemap.xml">사이트맵</a>
     </div>
     <p>계산해봄은 2026년 세법·플랫폼 요금 기준으로 만든 무료 간이 계산기입니다. 결과는 참고용이며 법적·세무 자문이 아닙니다. 실제 신고·납부 금액은 국세청 홈택스, 위택스, 각 플랫폼 정산서를 확인하세요.</p>

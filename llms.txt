@@ -9,7 +9,7 @@
 ## 핵심 페이지
 - [계산해봄 홈](https://cranbeldor.github.io/): 무료 계산기 17종 통합 화면. 탭에서 바로 계산하고 결과를 URL로 공유.
 - [무료 크롬 확장 5종](https://cranbeldor.github.io/extensions/): zip 다운로드·1분 설치 안내. 100% 로컬 처리 · 로그인 불필요 · 서버 전송 0.
-- [실무 엑셀 템플릿 37종 (리틀리 에일렌)](https://litt.ly/cranbeldor): 계산 결과를 보관·제출하는 유료 엑셀 템플릿 상점.
+- [실무 엑셀 템플릿 41종 (리틀리 에일렌)](https://litt.ly/cranbeldor): 계산 결과를 보관·제출하는 유료 엑셀 템플릿 상점.
 
 ## 무료 계산기 17종
 - [2026 연말정산 환급액 계산기](https://cranbeldor.github.io/yeonmal/): 총급여·부양가족·카드·월세·연금계좌 입력 → 예상 환급액·결정세액 (2025년 귀속).

@@ -266,6 +266,13 @@
   @media (max-width:340px){
     .stats{grid-template-columns:1fr}
   }
+  /* 2026-12-26 — 자매 사이트 2버튼 스트립 */
+  .trio-nav{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:20px 0 0}
+  .trio-nav a{display:flex; flex-direction:column; gap:3px; padding:12px 14px; border:1px solid var(--line); border-radius:12px; background:var(--card); text-decoration:none; color:var(--ink)}
+  .trio-nav a:hover{border-color:var(--brand2); background:var(--soft)}
+  .trio-nav__q{font-size:13.5px; font-weight:700; line-height:1.4; letter-spacing:-.01em; word-break:keep-all}
+  .trio-nav__go{font-size:12.5px; font-weight:800; color:var(--brand2)}
+  @media(max-width:380px){.trio-nav{gap:8px}.trio-nav a{padding:11px 12px}.trio-nav__q{font-size:12.5px}}
 </style>
 </head>
 <body>
@@ -480,6 +487,17 @@
     </ol>
     <p class="mini">최종 갱신일: <b>2026-12-26</b> · 작성: 계산해봄 · 기준: 고용노동부고시 제2026-60호(2027년 최저임금 10,700원) · 국민연금법 부칙(법률 제20903호) · 국민건강보험법 시행령 §44 · 노인장기요양보험법 §9·시행령 §4(공포 전) · 고용산재보험료징수법 시행령 §12(고용보험 1.0% 개정안 미확정)</p>
   </section>
+
+  <nav class="trio-nav" aria-label="함께 보면 좋은 무료 도구">
+    <a href="https://hakgun.net/" target="_blank" rel="noopener">
+      <span class="trio-nav__q">이사 갈 아파트 학군·집값 비교</span>
+      <span class="trio-nav__go">학군 →</span>
+    </a>
+    <a href="https://aptfee.hakgun.net/" target="_blank" rel="noopener">
+      <span class="trio-nav__q">우리 아파트 관리비 비싼지 비교</span>
+      <span class="trio-nav__go">관리비미터 →</span>
+    </a>
+  </nav>
 
   <footer>
     <nav class="footnav" aria-label="계산해봄 다른 계산기">

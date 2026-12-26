@@ -114,7 +114,7 @@
       "name": "2.2%로 바뀌면 세금이 줄어드나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "아닙니다. 2.2%는 1년 치 세금을 미리 나눠 낼 때 떼는 비율일 뿐이고, 최종 세금은 2028년 5월 종합소득세 신고 때 다시 정해집니다. 미리 떼는 금액이 줄어든 만큼 5월에 더 내거나 돌려받을 금액이 줄어듭니다."
+        "text": "아닙니다. 2.2%는 1년 치 세금을 미리 나눠 낼 때 떼는 비율일 뿐이고, 최종 세금은 2028년 5월 종합소득세 신고 때 다시 정해집니다. 미리 떼는 금액이 줄어든 만큼 5월 추가 납부액은 늘어나고, 환급액은 그만큼 줄어듭니다."
       }
     },
     {
@@ -275,6 +275,13 @@
   @media (max-width:340px){
     .stats{grid-template-columns:1fr}
   }
+  /* 2026-12-26 — 자매 사이트 2버튼 스트립 */
+  .trio-nav{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:20px 0 0}
+  .trio-nav a{display:flex; flex-direction:column; gap:3px; padding:12px 14px; border:1px solid var(--line); border-radius:12px; background:var(--card); text-decoration:none; color:var(--ink)}
+  .trio-nav a:hover{border-color:var(--brand2); background:var(--soft)}
+  .trio-nav__q{font-size:13.5px; font-weight:700; line-height:1.4; letter-spacing:-.01em; word-break:keep-all}
+  .trio-nav__go{font-size:12.5px; font-weight:800; color:var(--brand2)}
+  @media(max-width:380px){.trio-nav{gap:8px}.trio-nav a{padding:11px 12px}.trio-nav__q{font-size:12.5px}}
 </style>
 </head>
 <body>
@@ -430,7 +437,7 @@
     <p>원천징수는 소득을 <strong>지급할 때</strong> 하는 것이어서 세율은 일한 날이 아니라 지급일로 갈립니다. 2026년 12월에 일한 대가를 2027년 1월 1일 이후에 지급하면 2.2%, 2026년 12월 31일까지 지급하면 3.3%입니다. 12월 지급분(3.3%)은 원천세 신고·납부 일정이 1월로 넘어가더라도 세율은 지급일 기준 그대로 3.3%입니다.</p>
 
     <h2 class="faqh">2.2%로 덜 떼도 세금이 줄어드는 건 아닙니다</h2>
-    <p>원천징수는 1년 치 세금을 미리 나눠 내는 것입니다. 실제 세금은 2028년 5월 종합소득세 신고에서 다시 계산합니다. 미리 떼는 금액이 줄어든 만큼 통장에 들어오는 돈은 늘지만, 5월에 더 내거나 돌려받을 금액은 그만큼 줄어듭니다. 예를 들어 월 300만 원·경비율 40%·본인 1인 기준이면 2026년 지급(3.3%)은 5월 추가 납부 추정이 742,500원, 2027년 지급(2.2%)은 1,138,500원으로 차이가 납니다.</p>
+    <p>원천징수는 1년 치 세금을 미리 나눠 내는 것입니다. 실제 세금은 2028년 5월 종합소득세 신고에서 다시 계산합니다. 미리 떼는 금액이 줄어든 만큼 통장에 들어오는 돈은 늘지만, 5월 추가 납부액은 늘어나고, 환급액은 그만큼 줄어듭니다. 예를 들어 월 300만 원·경비율 40%·본인 1인 기준이면 2026년 지급(3.3%)은 5월 추가 납부 추정이 742,500원, 2027년 지급(2.2%)은 1,138,500원으로 차이가 납니다.</p>
 
     <h2 class="faqh">종합소득세 기본세율표 (2027년 귀속)</h2>
     <div class="tblscroll">
@@ -485,7 +492,7 @@
     </details>
     <details>
       <summary>2.2%로 바뀌면 세금이 줄어드나요?</summary>
-      <p>아닙니다. 2.2%는 1년 치 세금을 미리 나눠 낼 때 떼는 비율일 뿐이고, 최종 세금은 2028년 5월 종합소득세 신고 때 다시 정해집니다. 미리 떼는 금액이 줄어든 만큼 5월에 더 내거나 돌려받을 금액이 줄어듭니다.</p>
+      <p>아닙니다. 2.2%는 1년 치 세금을 미리 나눠 낼 때 떼는 비율일 뿐이고, 최종 세금은 2028년 5월 종합소득세 신고 때 다시 정해집니다. 미리 떼는 금액이 줄어든 만큼 5월 추가 납부액은 늘어나고, 환급액은 그만큼 줄어듭니다.</p>
     </details>
     <details>
       <summary>종합소득세 간이 추정은 어떻게 계산하나요?</summary>
@@ -520,6 +527,17 @@
   </section>
 
   <p class="softline">아파트 학군·관리비 비교는 <a href="https://hakgun.net/">hakgun.net</a>에서, 프리랜서·라이더 정산 엑셀 모음은 <a href="https://litt.ly/cranbeldor">litt.ly/cranbeldor</a>에서 바로 볼 수 있어요.</p>
+
+  <nav class="trio-nav" aria-label="함께 보면 좋은 무료 도구">
+    <a href="https://hakgun.net/" target="_blank" rel="noopener">
+      <span class="trio-nav__q">이사 갈 아파트 학군·집값 비교</span>
+      <span class="trio-nav__go">학군 →</span>
+    </a>
+    <a href="https://aptfee.hakgun.net/" target="_blank" rel="noopener">
+      <span class="trio-nav__q">우리 아파트 관리비 비싼지 비교</span>
+      <span class="trio-nav__go">관리비미터 →</span>
+    </a>
+  </nav>
 
   <footer>
     <nav class="footnav" aria-label="계산해봄 다른 계산기">
