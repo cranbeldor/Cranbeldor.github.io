@@ -349,6 +349,16 @@ a.ts-card:hover{border-color:var(--primary);background:var(--primary-soft)}
 .trio-nav__q{font-size:13.5px;font-weight:700;line-height:1.4;letter-spacing:-.01em;word-break:keep-all}
 .trio-nav__go{font-size:12.5px;font-weight:800;color:var(--primary)}
 @media(max-width:380px){.trio-nav{gap:8px}.trio-nav a{padding:11px 12px}.trio-nav__q{font-size:12.5px}}
+/* 2026-12-27 — 재미·진단 코너: 오늘의 금전운 타로 × 사주 오행 (/fortune/) */
+.fortune-banner{display:flex;align-items:center;gap:12px;margin:14px 0 0;padding:14px 15px;border-radius:var(--radius);border:1px solid #d8cbf4;background:linear-gradient(135deg,#f2ecff 0%,#fdf4de 100%);text-decoration:none;color:var(--text);box-shadow:var(--shadow)}
+.fortune-banner:hover{border-color:#8b6fbf}
+.fb-ico{flex:0 0 auto;width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#3b2f6b,#5b4aa0);color:#f2c14e;font-size:21px;display:flex;align-items:center;justify-content:center}
+.fb-body{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 auto}
+.fb-tag{align-self:flex-start;font-size:10.5px;font-weight:800;color:#5b4aa0;background:#fff;border:1px solid #d8cbf4;border-radius:999px;padding:1px 8px}
+.fb-body strong{font-size:.98rem;letter-spacing:-.02em;color:var(--text)}
+.fb-sub{font-size:.76rem;color:var(--text-sub);line-height:1.5;word-break:keep-all}
+.fb-go{flex:0 0 auto;font-size:.8rem;font-weight:800;color:#5b4aa0;white-space:nowrap}
+@media(max-width:520px){.fortune-banner{align-items:flex-start;flex-wrap:wrap}.fb-go{margin-left:56px}}
 </style>
 </head>
 <body>
@@ -442,6 +452,17 @@ a.ts-card:hover{border-color:var(--primary);background:var(--primary-soft)}
       </div>
     </div>
   </section>
+
+  <!-- 2026-12-27 — 재미·진단 코너: 오늘의 금전운 타로 × 사주 오행 (/fortune/) -->
+  <a class="fortune-banner" href="https://cranbeldor.github.io/fortune/">
+    <span class="fb-ico" aria-hidden="true">🔮</span>
+    <span class="fb-body">
+      <span class="fb-tag">재미·진단 코너 · 무료</span>
+      <strong>오늘의 금전운 타로 × 사주 오행</strong>
+      <span class="fb-sub">생년월일로 보는 타고난 돈 그릇 + 오늘 뽑는 금전 타로 1장 → 재물 지수·소비 주의보·짠테크·행운템</span>
+    </span>
+    <span class="fb-go">카드 뽑기 →</span>
+  </a>
 
   <!-- ============ 연말정산 ============ -->
   <section id="panel-ye" role="tabpanel" aria-labelledby="tab-ye" class="tab-panel">
@@ -1006,11 +1027,12 @@ a.ts-card:hover{border-color:var(--primary);background:var(--primary-soft)}
 
   <section class="page-links" aria-labelledby="hangul-links-title">
     <h2 id="hangul-links-title">무료 생활 도구</h2>
-    <p>계산기와 별개로 바로 쓸 수 있는 무료 도구·자료입니다. 입력값은 서버로 전송되지 않고 브라우저 안에서만 처리됩니다.</p>
+    <p>계산기와 별개로 바로 쓸 수 있는 무료 도구·자료와 재미·진단 코너입니다. 입력값은 서버로 전송되지 않고 브라우저 안에서만 처리됩니다.</p>
     <div class="link-grid">
       <a class="link-card" href="https://cranbeldor.github.io/hangul-worksheet/"><strong>한글·숫자 워크지 만들기 — 무료 인쇄</strong><span>아이 이름·나이·연습 단계(자음·모음·받침 없는 낱말·숫자 1~10)를 고르면 바로 워크지가 바뀌는 A4 한 장 출력용 따라 쓰기 워크지</span></a>
       <a class="link-card" href="https://cranbeldor.github.io/2027-changes/"><strong>2026 vs 2027 뭐가 바뀌었나 — 한눈에 보기</strong><span>양육지원금·월세 세액공제·전세대출·양도세 중과·부양가족 공제·카드 소득공제·최저시급·원천징수 10가지를 2026년 기준과 나란히 비교</span></a>
       <a class="link-card" href="https://cranbeldor.github.io/free-excel/"><strong>무료 엑셀 4종 자료실 — 회원가입 없이 즉시 다운로드</strong><span>양육지원금·전세대출·월세 세액공제·양도세 엑셀 4종 · 노란 칸만 입력 · 비상업 무료 공유</span></a>
+      <a class="link-card" href="https://cranbeldor.github.io/fortune/"><strong>오늘의 금전운 타로 × 사주 오행 — 재미·진단</strong><span>생년월일 오행으로 보는 타고난 돈 그릇 + 오늘의 금전 타로 1장 · 재물 지수·소비 주의보·짠테크·행운 색/숫자·결과 카드 PNG</span></a>
     </div>
   </section>
 
@@ -1241,6 +1263,7 @@ a.ts-card:hover{border-color:var(--primary);background:var(--primary-soft)}
       <a href="https://cranbeldor.github.io/hangul-worksheet/">한글·숫자 워크지 무료 인쇄</a>
       <a href="https://cranbeldor.github.io/2027-changes/">2026 vs 2027 한눈에 보기</a>
       <a href="https://cranbeldor.github.io/free-excel/">무료 엑셀 4종 자료실</a>
+      <a href="https://cranbeldor.github.io/fortune/">오늘의 금전운 타로 × 사주 (재미·진단)</a>
       <a href="https://hakgun.net/">학군 — 아파트 단지별 학교·학원 비교</a>
     </div>
     <div class="links">
@@ -1248,7 +1271,7 @@ a.ts-card:hover{border-color:var(--primary);background:var(--primary-soft)}
       <a href="https://cranbeldor.github.io/sitemap.xml">사이트맵</a>
     </div>
     <p>계산해봄은 2026년 세법·플랫폼 요금 기준으로 만든 무료 간이 계산기입니다. 결과는 참고용이며 법적·세무 자문이 아닙니다. 실제 신고·납부 금액은 국세청 홈택스, 위택스, 각 플랫폼 정산서를 확인하세요.</p>
-    <p>세율·한도는 법령 개정에 따라 달라질 수 있으며, 변경 시 이 페이지에 반영합니다. 최종 업데이트 2026-12-26.</p>
+    <p>세율·한도는 법령 개정에 따라 달라질 수 있으며, 변경 시 이 페이지에 반영합니다. 최종 업데이트 2026-12-27.</p>
   </div>
 </footer>
 
