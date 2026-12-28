@@ -207,8 +207,8 @@
       </thead>
       <tbody>
         <tr><th scope="row">CleanGrid Table Exporter</th><td>웹 표·병합셀(rowspan·colspan) 정규화 → Markdown·TSV·CSV·JSON·XLSX</td><td>activeTab, scripting, storage</td><td>100% 로컬 · 서버 전송 0</td></tr>
-        <tr><th scope="row">UnitMargin</th><td>쇼핑 페이지 단가(100g·100ml·개당) 비교 · 쿠팡·스마트스토어 등 수수료 반영 마진·손익분기 판매가·본전 ROAS</td><td>activeTab, scripting, storage</td><td>100% 로컬 · 서버 전송 0</td></tr>
         <tr><th scope="row">INCI QuickCheck</th><td>화장품 전성분 탐지·분류 — 오프라인 사전 376종, EU 26종 향료 알레르겐·임산부 주의·모공 막힘·말라세지아</td><td>activeTab, scripting, storage</td><td>100% 로컬 · 서버 전송 0</td></tr>
+        <tr><th scope="row">UnitMargin</th><td>쇼핑 페이지 단가(100g·100ml·개당) 비교 · 쿠팡·스마트스토어 등 수수료 반영 마진·손익분기 판매가·본전 ROAS</td><td>activeTab, scripting, storage</td><td>100% 로컬 · 서버 전송 0</td></tr>
         <tr><th scope="row">ChatMD</th><td>ChatGPT·Claude·Gemini·Perplexity 화면 대화 → Markdown·Obsidian 콜아웃·JSON·TXT 로컬 내보내기</td><td>activeTab, scripting, storage</td><td>100% 로컬 · 현재 화면 읽기 전용 · 서버 전송 0</td></tr>
         <tr><th scope="row">JD Lens</th><td>채용공고 연봉·마감·복리후생(44종)·스킬·주의 신호 로컬 요약 · 최대 4개 비교 표</td><td>activeTab, scripting, storage</td><td>100% 로컬 · 외부 서버·가입 0건</td></tr>
       </tbody>
@@ -239,29 +239,6 @@
   </section>
 
   <section class="card">
-    <span class="tagline">3호 · v1.0.0 · Manifest V3</span>
-    <h2>UnitMargin — 단가 비교·셀러 마진 계산기</h2>
-    <p>보고 있는 쇼핑 상품 페이지의 가격·용량을 읽어 <b>100g·100ml·개당 단가</b>를 비교하고, <b>쿠팡·스마트스토어·11번가·G마켓·옥션 수수료</b>를 반영한 순이익·마진율·손익분기 판매가·본전 ROAS를 팝업에서 계산합니다.</p>
-    <a class="dl" href="https://cranbeldor.github.io/extensions/unitmargin-v1.0.0.zip" download>⬇ UnitMargin zip 다운로드 (무료)</a>
-    <div class="links">
-      <a href="https://cranbeldor.github.io/unit-margin/">웹 버전 계산기 (설치 없이)</a>
-    </div>
-    <p class="mini">파일: unitmargin-v1.0.0.zip · 권한: activeTab, scripting, storage(작업값 로컬 저장뿐)</p>
-    <details>
-      <summary>설치 방법 — zip 다운로드 후 PC Chrome에 올리기</summary>
-      <div class="body">
-        <ol>
-          <li>zip을 내려받아 폴더에 <b>압축 풀기</b>를 합니다.</li>
-          <li>크롬 주소창에 <code>chrome://extensions</code> 입력 → Enter.</li>
-          <li>오른쪽 위 <b>개발자 모드</b>를 켭니다.</li>
-          <li><b>압축해제된 확장 프로그램을 로드합니다</b> → 압축을 푼 폴더(<code>manifest.json</code>이 있는 폴더) 선택.</li>
-          <li>상품 페이지에서 툴바의 UnitMargin 아이콘 클릭 → ‘현재 페이지에서 가져오기’ 또는 직접 입력.</li>
-        </ol>
-      </div>
-    </details>
-  </section>
-
-  <section class="card">
     <span class="tagline">2호 · v1.0.0 · Manifest V3</span>
     <h2>INCI QuickCheck — 화장품 전성분 분석기</h2>
     <p>상품 페이지의 <b>전성분(INCI) 영역을 찾아</b> 오프라인 사전 376종과 패턴 규칙으로 분류합니다. 향료 알레르겐(EU 26종 지정·EU 2023/1545 확장), 임산부·수유부 주의, 모공 막힘(Comedogenic), 말라세지아 주의, 건조 알코올·설페이트·실리콘·파라벤을 표시하고 Markdown·CSV·JSON으로 내보냅니다.</p>
@@ -279,6 +256,29 @@
           <li>오른쪽 위 <b>개발자 모드</b>를 켭니다.</li>
           <li><b>압축해제된 확장 프로그램을 로드합니다</b> → 압축을 푼 폴더(<code>manifest.json</code>이 있는 폴더) 선택.</li>
           <li>상품 페이지에서 툴바의 INCI QuickCheck 아이콘 클릭 → 페이지 탐지 또는 직접 붙여넣기.</li>
+        </ol>
+      </div>
+    </details>
+  </section>
+
+  <section class="card">
+    <span class="tagline">3호 · v1.0.0 · Manifest V3</span>
+    <h2>UnitMargin — 단가 비교·셀러 마진 계산기</h2>
+    <p>보고 있는 쇼핑 상품 페이지의 가격·용량을 읽어 <b>100g·100ml·개당 단가</b>를 비교하고, <b>쿠팡·스마트스토어·11번가·G마켓·옥션 수수료</b>를 반영한 순이익·마진율·손익분기 판매가·본전 ROAS를 팝업에서 계산합니다.</p>
+    <a class="dl" href="https://cranbeldor.github.io/extensions/unitmargin-v1.0.0.zip" download>⬇ UnitMargin zip 다운로드 (무료)</a>
+    <div class="links">
+      <a href="https://cranbeldor.github.io/unit-margin/">웹 버전 계산기 (설치 없이)</a>
+    </div>
+    <p class="mini">파일: unitmargin-v1.0.0.zip · 권한: activeTab, scripting, storage(작업값 로컬 저장뿐)</p>
+    <details>
+      <summary>설치 방법 — zip 다운로드 후 PC Chrome에 올리기</summary>
+      <div class="body">
+        <ol>
+          <li>zip을 내려받아 폴더에 <b>압축 풀기</b>를 합니다.</li>
+          <li>크롬 주소창에 <code>chrome://extensions</code> 입력 → Enter.</li>
+          <li>오른쪽 위 <b>개발자 모드</b>를 켭니다.</li>
+          <li><b>압축해제된 확장 프로그램을 로드합니다</b> → 압축을 푼 폴더(<code>manifest.json</code>이 있는 폴더) 선택.</li>
+          <li>상품 페이지에서 툴바의 UnitMargin 아이콘 클릭 → ‘현재 페이지에서 가져오기’ 또는 직접 입력.</li>
         </ol>
       </div>
     </details>
