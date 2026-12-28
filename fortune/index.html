@@ -494,7 +494,7 @@
           <circle class="track" cx="60" cy="60" r="50"></circle>
           <circle class="val" id="ringVal" cx="60" cy="60" r="50" stroke-dasharray="314.16" stroke-dashoffset="314.16"></circle>
         </svg>
-        <div class="num"><strong id="scoreNum">0</strong><span>/ 100점</span></div>
+        <div class="num"><strong id="scoreNum">0</strong><span>/100점</span></div>
       </div>
       <div class="score-info">
         <p class="sl">오늘의 재물 지수</p>
@@ -520,7 +520,7 @@
     <div class="lucky">
       <h3>🎁 오늘의 행운템 <span class="ad">쿠팡 파트너스</span></h3>
       <div id="luckySlot"></div>
-      <p class="adnote" id="adnote"></p>
+      <p class="adnote" id="adnote">쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다. 가격·옵션은 링크에서 다시 확인하세요.</p>
     </div>
 
     <div class="share">
@@ -1362,7 +1362,7 @@ function drawShareCard(){
   ctx.textAlign = 'center'; ctx.fillStyle = '#ffffff'; ctx.font = '800 96px ' + SANS;
   ctx.fillText(String(r.score), cx, cy + 24);
   ctx.fillStyle = 'rgba(243,238,252,.75)'; ctx.font = '600 26px ' + SANS;
-  ctx.fillText('/ 100점', cx, cy + 64);
+  ctx.fillText('/100점', cx, cy + 64);
   ctx.fillStyle = '#f2c14e'; ctx.font = '800 24px ' + SANS;
   ctx.fillText('오늘의 재물 지수', cx, cy - rad - 30);
 
