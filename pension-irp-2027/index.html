@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>2027 연금저축·IRP 연금수령·연금소득세·중도해지 계산기 | 계산해봄</title>
+<meta name="description" content="2027년 연금저축·IRP 연금수령한도와 나이별 연금소득세(5.5%·4.4%·3.3%), 사적연금 1,500만 원 초과 시 종합과세와 16.5% 분리과세 비교, 중도해지 기타소득세 16.5% 손익, 세액공제 환급액(600만·900만 한도)을 무료로 계산합니다.">
+<meta name="theme-color" content="#123a63">
+<meta name="keywords" content="2027 연금저축 계산기, IRP 연금수령, 연금수령한도, 연금수령한도 계산, 연금소득세, 연금소득세율, 사적연금 1500만원, 사적연금 1500만원 초과, 연금저축 해지 세금, IRP 해지 세금, 연금외수령 16.5%, 중도해지 기타소득세, 연금계좌 세액공제, 연금저축 세액공제 600만, IRP 세액공제 900만, 연금소득공제 900만원, 연금 종합과세 분리과세 비교, 종신연금 3.3%, 70세 연금소득세 4.4%, 80세 연금소득세 3.3%, 소득세법 59조의3">
+<meta name="author" content="계산해봄">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="naver-site-verification" content="a1fa47b4f48c183cfce4399f5d0ff42ca47b0bed" />
+<link rel="canonical" href="https://cranbeldor.github.io/pension-irp-2027/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="계산해봄 - 2027 제도변경 무료 계산기">
+<meta property="og:title" content="2027 연금저축·IRP 연금수령·연금소득세·중도해지 계산기">
+<meta property="og:description" content="나이별 연금소득세 5.5%·4.4%·3.3%, 연금수령한도, 사적연금 1,500만 원 종합과세 vs 16.5% 분리과세, 중도해지 16.5% 손익과 세액공제 환급액까지 무료로 계산합니다.">
+<meta property="og:url" content="https://cranbeldor.github.io/pension-irp-2027/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2027 연금저축·IRP 연금수령·연금소득세·중도해지 계산기">
+<meta name="twitter:description" content="연금수령한도·나이별 연금소득세·1,500만 원 종합과세 비교·중도해지 16.5% 손익·세액공제 환급액을 100% 브라우저에서 무료로 계산합니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23123a63'/%3E%3Cpath d='M9 10h14v4H9zm0 7h4v5H9zm5 0h4v5h-4zm5 0h4v5h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2027 연금저축·IRP 연금수령·연금소득세·중도해지 계산기 (계산해봄)",
+  "url": "https://cranbeldor.github.io/pension-irp-2027/",
+  "description": "2027년 소득세법 기준으로 연금저축·IRP의 세액공제 환급액(연금저축 600만 원·합산 900만 원 한도, 총급여 5,500만 원 이하 16.5%·초과 13.2%), 연금수령한도와 나이별 연금소득세(5.5%·4.4%·3.3%·종신 3.3%), 사적연금 1,500만 원 초과 시 종합과세와 16.5% 분리과세 비교, 중도해지 기타소득세 16.5% 손익을 계산합니다.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "dateModified": "2026-12-31",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "featureList": [
+    "연금저축·IRP 납입 세액공제 환급액 계산 — 총급여 5,500만 원 이하 16.5%·초과 13.2%, 연금저축 600만 원·합산 900만 원 한도, ISA 만기 전환 추가한도",
+    "연금수령 요건(55세 이상·가입 5년 경과·개시 신청) 판정과 연금수령한도(평가액 ÷ (11−연차) × 120%) 계산",
+    "나이별 연금소득세율 5.5%·4.4%·3.3%와 종신계약 3.3%, 소액부징수 반영",
+    "사적연금 1,500만 원 기준 판정과 종합과세 대 16.5% 분리과세 비교, 기납부 원천징수 정산",
+    "중도해지(연금외수령) 기타소득세 16.5%와 연금수령 절세 차이, 손익분기 운용수익 계산",
+    "SVG 막대 차트, 결과 복사 버튼, 근거 법령과 확인 필요 항목 안내"
+  ],
+  "publisher": { "@type": "Organization", "name": "계산해봄", "url": "https://cranbeldor.github.io/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "계산해봄", "item": "https://cranbeldor.github.io/" },
+    { "@type": "ListItem", "position": 2, "name": "2027 연금저축·IRP 연금수령·연금소득세·중도해지 계산기", "item": "https://cranbeldor.github.io/pension-irp-2027/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2027년 연금저축·IRP 세액공제는 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "연금저축은 연 600만 원, 연금저축과 IRP·DC를 합하면 연 900만 원까지 세액공제 대상입니다. 총급여 5,500만 원 이하(종합소득금액 4,500만 원 이하)는 15%(지방소득세 포함 16.5%), 초과는 12%(지방 포함 13.2%)를 돌려받습니다. ISA 만기 전환 추가한도(전환금액의 10%, 최대 300만 원)가 있으면 합산 한도가 늘어납니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "나이별 연금소득세율은 어떻게 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "지방소득세를 포함해 70세 미만은 5.5%, 70~79세는 4.4%, 80세 이상은 3.3%입니다. 종신계약이면 나이와 관계없이 3.3%가 적용되며, 각 세율은 국세 기준 5%·4%·3%에 지방소득세 10%를 더한 값입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "연금수령한도는 어떻게 계산하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "한도 = 연초 계좌 평가액 ÷ (11 − 연금수령연차) × 120%이고 원 단위 미만은 버립니다. 1년차는 평가액의 12%, 5년차는 20%, 10년차는 120%이며 11년차부터는 한도가 없습니다. 한도를 넘겨 인출한 금액은 연금외수령으로 보아 16.5% 기타소득세가 붙습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "연금수령 요건은 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "만 55세 이상이면서 가입일부터 5년이 지났고(이연퇴직소득이 있으면 5년 요건은 적용되지 않음), 연금수령 개시를 신청한 뒤 한도 안에서 인출해야 연금소득세로 과세됩니다. 요건을 갖추지 못하면 인출액 전부가 연금외수령(16.5%)입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "사적연금 1,500만 원을 넘으면 세금이 어떻게 달라지나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "과세대상 연금수령액 합계가 연 1,500만 원을 넘으면 그 전액에 대해 종합과세(다음 해 5월 확정신고)와 16.5% 분리과세 중 유리한 것을 고를 수 있습니다. 1,500만 원 이하이면 나이별 세율로 원천징수된 세금으로 종결됩니다. 공적연금과 이연퇴직소득 연금수령분은 1,500만 원 합계에서 뺍니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "종합과세와 16.5% 분리과세 중 무엇이 유리한가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "연금소득공제(최대 900만 원)를 뺀 연금소득금액에 다른 소득을 합쳐 기본세율(6~45%)로 계산한 증분 세액과 1,500만 원 초과액이 아닌 전액의 16.5%를 비교합니다. 다른 소득이 적으면 종합과세가, 다른 소득이 많아 높은 세율 구간에 걸리면 16.5% 분리과세가 유리한 경우가 많습니다. 이 계산기의 3번 결과에서 기납부 원천징수와 정산할 추가납부·환급액도 확인할 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "연금저축·IRP를 중도해지하면 세금이 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "세액공제받은 납입원금과 운용수익을 합한 금액에 기타소득세 16.5%(국세 15% + 지방소득세 1.5%)가 붙습니다. 세액공제를 16.5% 받은 사람은 운용수익이 0이면 본전이고 수익이 나면 그 수익에 대해 16.5%를 냅니다. 13.2%만 받은 경우 원금의 20% 수익이 있어야 손익분기입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "연금소득공제는 얼마나 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "총연금액 350만 원 이하이면 전액, 700만 원까지는 350만 원 + 초과분의 40%, 1,400만 원까지는 490만 원 + 초과분의 20%, 1,400만 원 초과는 630만 원 + 초과분의 10%이고 최대 900만 원입니다. 종합과세를 선택할 때 연금소득금액을 구하는 데 쓰입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "입원·해외 체류 등 부득이한 사유로 중도 인출하면 세율이 다른가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "천재지변, 3개월 이상 요양, 재난으로 15일 이상 입원, 파산·개인회생, 3개월 이상 국외 체류 같은 부득이한 사유에 해당하면 일부를 나이별 연금소득세율(3.3~5.5%)로 과세합니다. 저율과세 한도는 의료비 + 간병인 비용 + (휴직·휴업 월수 × 150만 원) + 200만 원이고 한도 초과분은 16.5%입니다. 사유 확인일부터 6개월 안에 증빙을 내야 합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년부터 달라지는 점이 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2027년 1월 1일 시행 소득세법(법률 제22151호)으로 청년 퇴직연금계좌 납입액에 대한 세액공제율이 15%로 오르고, ISA 만기 전환 추가한도는 직전 2개 과세기간에 적용한 금액을 뺀 300만 원 한도가 됩니다. 나이별 연금소득세율과 사적연금 1,500만 원 기준, 종합소득세 기본세율 8구간은 그대로입니다. 2026년 12월 29일 정부가 발표한 하위 2개 과표 구간 상향안은 확정 전이라 이 계산기는 현행 세율표만 반영합니다." }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#132340; --sub:#5d6b85; --line:#e2e8f2; --bg:#f3f6fb; --card:#ffffff;
+    --brand:#123a63; --brand2:#1c5c96; --accent:#0f8f7f; --soft:#eef3fa;
+    --ok:#0b7a5c; --okbg:#e8f6f1; --warnbg:#fff8ef; --warnline:#f0dcc4;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  [hidden]{display:none!important}
+  html,body{margin:0; padding:0}
+  body{
+    background:var(--bg); color:var(--ink); line-height:1.55;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:15px; -webkit-text-size-adjust:100%; word-break:keep-all;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 14px 56px}
+  header{padding:26px 0 6px}
+  .kicker{display:inline-block; margin:0 0 10px; padding:4px 10px; border-radius:999px;
+    background:#e3edf9; color:var(--brand2); font-size:12px; font-weight:700; letter-spacing:.02em}
+  h1{font-size:24px; line-height:1.3; margin:0 0 10px; letter-spacing:-.02em}
+  h1 small{display:block; font-size:14px; font-weight:600; color:var(--sub); margin-top:6px; letter-spacing:0}
+  .lead{margin:0 0 12px; color:#3d4a63; font-size:14px}
+  .answer{background:#e8f1fb; border:1px solid #cfe0f5; color:#173b62; border-radius:12px; padding:11px 13px; font-size:13px; line-height:1.6; margin:0 0 12px}
+  .answer b{font-weight:800}
+  .notice{
+    background:var(--warnbg); border:1px solid var(--warnline); color:#7a4a1d;
+    border-radius:12px; padding:11px 13px; font-size:12.5px; line-height:1.5; margin:0 0 14px;
+  }
+  .private{display:flex; gap:8px; align-items:flex-start; font-size:12.5px; color:var(--sub); margin:0 0 18px}
+  .private b{color:var(--ok)}
+  .dot{flex:0 0 auto; width:7px; height:7px; border-radius:50%; background:var(--ok); margin-top:7px}
+  section.card{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:18px 16px; margin:0 0 14px; box-shadow:0 1px 2px rgba(16,24,40,.03);
+  }
+  h2{font-size:17px; line-height:1.35; margin:0 0 4px; letter-spacing:-.01em}
+  .step{display:flex; align-items:center; gap:9px; margin:0 0 2px}
+  .step .n{flex:0 0 auto; width:22px; height:22px; border-radius:50%; background:var(--brand); color:#fff;
+    font-size:12px; font-weight:800; display:inline-flex; align-items:center; justify-content:center}
+  .step-sub{font-size:12.5px; color:var(--sub); margin:4px 0 14px}
+  .grid{display:grid; grid-template-columns:1fr; gap:12px}
+  @media(min-width:620px){ .grid{grid-template-columns:1fr 1fr} .grid .full{grid-column:1/-1} }
+  .field{display:block}
+  .field > span{display:block; font-size:12.5px; font-weight:700; color:#33425c; margin:0 0 5px}
+  .field > span small{display:block; font-weight:500; font-size:11.5px; color:var(--sub); margin-top:2px}
+  input[type=text],input[type=number],input[type=date],select{
+    width:100%; border:1px solid #cdd7e6; border-radius:10px; padding:11px 12px;
+    font-size:16px; background:#fff; color:var(--ink); font-family:inherit;
+  }
+  input:focus,select:focus{outline:2px solid #9cc2ef; outline-offset:1px; border-color:var(--brand2)}
+  .chk{display:flex; align-items:flex-start; gap:8px; font-size:13.5px; padding:8px 0; color:#33425c}
+  .chk input{flex:0 0 auto; width:18px; height:18px; accent-color:var(--brand2); margin-top:2px}
+  .chips{display:flex; gap:6px; flex-wrap:wrap; margin-top:7px}
+  .chip{background:var(--soft); border:1px solid var(--line); border-radius:999px; padding:5px 11px;
+    font-size:12px; color:var(--brand); font-weight:700; cursor:pointer; font-family:inherit}
+  .chip:hover{background:#e3edf9}
+  .actions{display:flex; gap:8px; flex-wrap:wrap; margin-top:16px}
+  button{font-family:inherit; font-size:14px; font-weight:700; border-radius:10px; padding:12px 18px;
+    border:1px solid transparent; cursor:pointer}
+  .btn-main{background:var(--brand); color:#fff; flex:1 1 170px}
+  .btn-main:hover{background:#0e2f52}
+  .btn-ghost{background:#fff; border-color:#cdd7e6; color:var(--brand)}
+  .btn-ghost:hover{background:var(--soft)}
+  .btn-sm{padding:9px 14px; font-size:13px}
+  .badge{display:inline-flex; align-items:center; gap:6px; border-radius:999px; padding:5px 12px;
+    font-size:12.5px; font-weight:800; letter-spacing:-.01em}
+  .badge.gen{background:#e8f1fb; color:#1c5c96}
+  .badge.pref{background:var(--okbg); color:var(--ok)}
+  .badge.local{background:#fff3dc; color:#8a5400}
+  .badge.none{background:#eef0f4; color:#475467}
+  .badge.block{background:#fdeceb; color:#b3261e}
+  .typehead{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin:0 0 6px}
+  .typehead .label{font-size:12px; color:var(--sub); font-weight:700}
+  .typebig{font-size:21px; font-weight:800; letter-spacing:-.02em; margin:2px 0 2px}
+  .typemeta{font-size:12.5px; color:var(--sub); margin:0 0 10px}
+  .kpis{display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin:12px 0}
+  @media(min-width:620px){ .kpis{grid-template-columns:repeat(4,1fr)} }
+  .kpi{background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:11px 12px}
+  .kpi .k{font-size:11.5px; color:var(--sub); font-weight:700; line-height:1.35}
+  .kpi .v{font-size:16px; font-weight:800; letter-spacing:-.02em; margin-top:3px; word-break:keep-all}
+  .kpi.main{background:#0f2d4f; border-color:#0f2d4f; color:#fff}
+  .kpi.main .k{color:#a9c4e2}
+  .kpi.main .v{font-size:18px; color:#fff}
+  .stat{display:flex; justify-content:space-between; align-items:baseline; gap:10px; font-size:13.5px; padding:7px 0; border-bottom:1px dashed var(--line)}
+  .stat:last-of-type{border-bottom:none}
+  .stat b{font-weight:800; white-space:nowrap; flex:0 0 auto}
+  .stat .s{color:var(--sub); flex:1 1 auto; min-width:0}
+  .tablewrap{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:8px 0 0; border:1px solid var(--line); border-radius:12px}
+  table{border-collapse:collapse; width:100%; min-width:540px; font-size:13px}
+  th,td{padding:9px 10px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap}
+  th:first-child,td:first-child{text-align:left}
+  thead th{background:var(--soft); font-size:12px; color:#33425c; font-weight:700}
+  tbody tr:last-child td{border-bottom:none}
+  tr.me td{background:#fff8e6; font-weight:800}
+  table.wrap{min-width:0; white-space:normal}
+  table.wrap th,table.wrap td{white-space:normal; vertical-align:top}
+  table.wrap td:first-child{width:30%}
+  table.fit{min-width:0}
+  table.fit th,table.fit td{white-space:normal; vertical-align:top}
+  .scrollhint{font-size:11.5px; color:var(--sub); margin:6px 0 0}
+  .note{font-size:12px; color:var(--sub); margin:10px 0 0; line-height:1.5}
+  .err{background:#fdeceb; border:1px solid #f5c2bd; color:#b3261e; border-radius:10px; padding:10px 12px; font-size:13px}
+  .okbox{background:var(--okbg); border:1px solid #bfe3d6; color:#0a5c45; border-radius:10px; padding:10px 12px; font-size:13px; margin:8px 0 0}
+  .warnbox{background:var(--warnbg); border:1px solid var(--warnline); color:#7a4a1d; border-radius:10px; padding:10px 12px; font-size:13px; margin:8px 0 0}
+  ul.facts{margin:10px 0 0; padding-left:18px; font-size:13.5px; color:#33425c}
+  ul.facts li{margin:0 0 6px}
+  .srclist{margin:10px 0 0; padding-left:20px; font-size:12.5px; color:#33425c}
+  .srclist li{margin:0 0 6px; word-break:break-all}
+  .srclist a{color:var(--brand2)}
+  details{border:1px solid var(--line); border-radius:12px; padding:0 14px; margin:8px 0; background:#fff}
+  summary{cursor:pointer; font-weight:700; font-size:14px; padding:13px 0; list-style:none;
+    display:flex; justify-content:space-between; gap:10px; align-items:flex-start}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:'+'; color:var(--brand2); font-weight:800; flex:0 0 auto}
+  details[open] summary::after{content:'−'}
+  details p{margin:0; padding:0 0 13px; font-size:13.5px; color:#33425c}
+  .chart{width:100%; height:auto; display:block; margin:12px 0 2px}
+  .ch-t{font-size:12.5px; font-weight:700; fill:#132340}
+  .ch-l{font-size:11px; fill:#5d6b85}
+  .ch-v{font-size:12px; font-weight:800; fill:#132340}
+  .ch-bg{fill:#eef3fa}
+  .copyrow{display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:6px 0 0}
+  .copyok{font-size:12.5px; color:var(--ok); font-weight:700}
+  .summary{background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:11px 12px;
+    font-size:12.5px; line-height:1.65; white-space:pre-wrap; margin:12px 0 0; color:#33425c}
+  footer{margin-top:22px; border-top:1px solid var(--line); padding-top:16px}
+  .footnav{display:flex; flex-wrap:wrap; gap:6px 12px; font-size:12.5px; margin:0 0 12px}
+  .footnav a{color:var(--brand2); text-decoration:none}
+  .footnav a:hover{text-decoration:underline}
+  .partner{font-size:12.5px; color:#33425c; margin:0 0 12px}
+  .partner a{color:var(--brand2); font-weight:700; text-decoration:none}
+  .copy{font-size:11.5px; color:var(--sub); margin:10px 0 0}
+  @media (prefers-reduced-motion:no-preference){ html{scroll-behavior:smooth} }
+  @media (max-width:560px){
+    .stat{font-size:12.5px}
+    .typebig{font-size:19px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="kicker">2027 제도변경 무료 계산기 · 계산해봄</span>
+    <h1>2027 연금저축·IRP 연금수령·연금소득세·중도해지 계산기
+      <small>세액공제 환급액 · 연금수령한도 · 나이별 5.5%·4.4%·3.3% · 1,500만 원 종합과세 비교 · 해지 16.5%</small>
+    </h1>
+    <p class="lead">총급여와 납입액, 나이와 연차, 계좌 평가액과 인출액만 넣으면 <b>세액공제 환급액</b>, <b>연금수령한도</b>와 <b>연금소득세</b>, <b>사적연금 1,500만 원 초과 시 종합과세와 16.5% 분리과세 비교</b>, <b>중도해지 16.5% 손익</b>까지 한 번에 계산합니다.</p>
+    <div class="answer">
+      <b>핵심 결론 요약</b> — ① 납입 때: 연금저축 연 600만 원·합산 900만 원까지 세액공제(총급여 5,500만 원 이하 16.5%, 초과 13.2%) ② 받을 때: 지방세 포함 70세 미만 5.5% · 70~79세 4.4% · 80세 이상 3.3% · 종신계약 3.3% ③ 사적연금 과세대상 연금수령액이 연 1,500만 원을 넘으면 전액에 대해 종합과세 또는 16.5% 분리과세 선택 ④ 연금수령한도(평가액 ÷ (11−연차) × 120%, 11년차부터 한도 없음)를 넘기거나 중도해지하면 16.5% 기타소득세.
+    </div>
+    <div class="notice">※ 참고용 모의계산입니다. <b>2027-01-01 시행</b> 소득세법(법률 제22151호)·소득세법 시행령 기준으로 세액공제 한도·공제율, 나이별 연금소득세율, 사적연금 1,500만 원 기준, 연금수령한도, 기타소득세 16.5%를 반영했습니다. 2026-12-29 정부 발표안(하위 2개 과표 구간 상향)은 법 개정 전이라 반영하지 않았습니다.</div>
+    <p class="private"><span class="dot" aria-hidden="true"></span><span>입력값은 <b>브라우저 안에서만</b> 계산되고 서버로 전송되지 않습니다. 회원가입·로그인·설치 없이 무료입니다.</span></p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="s1-title">
+      <div class="step"><i class="n">1</i><h2 id="s1-title">세액공제 환급액 — 납입하면 얼마 돌려받나</h2></div>
+      <p class="step-sub">총급여와 연간 납입액을 넣으면 공제대상 납입액과 예상 환급액을 계산합니다. 기본값은 가상 예시입니다.</p>
+      <div class="grid">
+        <label class="field"><span>총급여 (연, 원) <small>근로소득만 있으면 총급여 5,500만 원이 16.5%·13.2% 갈림선</small></span>
+          <input type="text" id="salary" value="45000000" inputmode="numeric"></label>
+        <label class="field"><span>연금저축 납입액 (연, 원) <small>연 600만 원까지 공제</small></span>
+          <input type="text" id="penPay" value="4000000" inputmode="numeric"></label>
+        <label class="field"><span>IRP·DC 납입액 (연, 원) <small>연금저축과 합산 900만 원까지</small></span>
+          <input type="text" id="irpPay" value="3000000" inputmode="numeric"></label>
+        <label class="field"><span>ISA 만기 전환금액 (원) <small>없으면 0 · 전환금액의 10%(최대 300만 원) 추가한도</small></span>
+          <input type="text" id="isaAmt" value="0" inputmode="numeric"></label>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn-main" id="btnCalc">계산하기</button>
+        <button type="button" class="btn-ghost" id="btnDemoA">예시 A (연금저축 60세)</button>
+        <button type="button" class="btn-ghost" id="btnDemoB">예시 B (IRP·이연퇴직 58세)</button>
+        <button type="button" class="btn-ghost" id="btnReset">초기화</button>
+      </div>
+      <div id="result1" aria-live="polite" style="margin-top:14px"></div>
+    </section>
+
+    <section class="card" aria-labelledby="s2-title">
+      <div class="step"><i class="n">2</i><h2 id="s2-title">연금수령 한도·연금소득세 — 받으면 세금이 얼마</h2></div>
+      <p class="step-sub">나이·연차·계좌 평가액·인출액을 넣으세요. 기본값은 60세·3년차·평가액 3억 원·연 2,400만 원 인출 예시입니다.</p>
+      <div class="grid">
+        <label class="field"><span>나이 (만, 세) <small>70세 미만 5% · 70~79세 4% · 80세 이상 3%</small></span>
+          <input type="number" id="age" value="60" min="0" max="120" step="1" inputmode="numeric"></label>
+        <label class="field"><span>가입 후 경과 연수 <small>5년 이상이어야 연금수령 요건 충족(이연퇴직 있으면 예외)</small></span>
+          <input type="number" id="years" value="12" min="0" max="80" step="1" inputmode="numeric"></label>
+        <label class="field"><span>연금수령 개시 신청 <small>금융사에 연금수령 개시를 신청했으면 '신청함'</small></span>
+          <select id="opened"><option value="Y" selected>신청함</option><option value="N">신청 안 함</option></select></label>
+        <label class="field"><span>연금수령 연차 <small>1~10년차까지 한도 적용 · 11년차부터 한도 없음</small></span>
+          <input type="number" id="yearNo" value="3" min="0" max="50" step="1" inputmode="numeric"></label>
+        <label class="field"><span>계좌 평가액 (원) <small>연초(1월 1일) 기준 평가액</small></span>
+          <input type="text" id="bal" value="300000000" inputmode="numeric"></label>
+        <label class="field"><span>과세제외 금액 (원) <small>비과세로 넣은 원금 · 없으면 0</small></span>
+          <input type="text" id="exempt" value="0" inputmode="numeric"></label>
+        <label class="field"><span>세액공제 받은 원금 (원) <small>금융사 안내·홈택스 확인서 기준 · 없으면 0</small></span>
+          <input type="text" id="principal" value="200000000" inputmode="numeric"></label>
+        <label class="field"><span>이연퇴직소득 (원) <small>IRP로 옮긴 퇴직금 · 없으면 0</small></span>
+          <input type="text" id="deferred" value="0" inputmode="numeric"></label>
+        <label class="field"><span>이연퇴직소득세율 (%) <small>IRP로 옮길 때 통지받은 세율(지방 포함) · 없으면 0</small></span>
+          <input type="number" id="deferredRate" value="0" min="0" max="50" step="0.1" inputmode="decimal"></label>
+        <label class="field"><span>이연퇴직 연금수령 연차 <small>10년 이하 70% · 20년 이하 60% · 20년 초과 50%</small></span>
+          <input type="number" id="actualYear" value="1" min="1" max="60" step="1" inputmode="numeric"></label>
+        <label class="field full"><span>연간 인출액 (원) <small>올해 연금계좌에서 꺼낼 금액</small></span>
+          <input type="text" id="withdraw" value="24000000" inputmode="numeric"></label>
+        <div class="full">
+          <label class="chk"><input type="checkbox" id="term"> 종신계약 (사망할 때까지 받고 중도해지할 수 없는 계약 → 나이와 무관하게 3%·3.3%)</label>
+        </div>
+      </div>
+      <div id="result2" aria-live="polite" style="margin-top:14px"></div>
+    </section>
+
+    <section class="card" aria-labelledby="s3-title">
+      <div class="step"><i class="n">3</i><h2 id="s3-title">사적연금 1,500만 원 — 종합과세 vs 16.5% 분리과세</h2></div>
+      <p class="step-sub">2번의 과세대상 연금수령액이 기준입니다. 다른 소득·공제·세액공제를 넣으면 두 방법의 세액과 정산액을 비교합니다.</p>
+      <div class="grid">
+        <label class="field"><span>다른 종합소득금액 (연, 원) <small>근로소득금액·사업소득금액 등 연금 외 종합소득 · 없으면 0</small></span>
+          <input type="text" id="otherIncome" value="0" inputmode="numeric"></label>
+        <label class="field"><span>소득공제 합계 (원) <small>기본공제·연금계좌 납입 공제 등 종합소득공제 합계 · 없으면 0</small></span>
+          <input type="text" id="deduction" value="0" inputmode="numeric"></label>
+        <label class="field"><span>세액공제·감면 합계 (원) <small>근로소득세액공제 등 · 없으면 0</small></span>
+          <input type="text" id="taxCredit" value="0" inputmode="numeric"></label>
+      </div>
+      <div id="result3" aria-live="polite" style="margin-top:14px"></div>
+    </section>
+
+    <section class="card" aria-labelledby="s4-title">
+      <div class="step"><i class="n">4</i><h2 id="s4-title">중도해지 16.5% vs 연금수령 — 세금 차이와 손익분기</h2></div>
+      <p class="step-sub">1번의 공제율(15% 또는 12%)과 2번의 나이를 그대로 씁니다. 세액공제 받은 납입원금과 운용수익을 넣으세요.</p>
+      <div class="grid">
+        <label class="field"><span>세액공제 받은 납입원금 (원) <small>해지할 때 과세대상이 되는 원금</small></span>
+          <input type="text" id="exitPrincipal" value="30000000" inputmode="numeric"></label>
+        <label class="field"><span>운용수익 (원) <small>평가액 − 납입원금(과세제외·이연퇴직 제외)</small></span>
+          <input type="text" id="exitGain" value="5000000" inputmode="numeric"></label>
+      </div>
+      <div id="result4" aria-live="polite" style="margin-top:14px"></div>
+    </section>
+
+    <section class="card" aria-labelledby="s5-title">
+      <h2 id="s5-title">결과 요약 · 복사</h2>
+      <p class="step-sub">위 4개 계산 결과를 한 번에 복사해 상담·메모에 붙여 넣을 수 있습니다.</p>
+      <div class="copyrow">
+        <button type="button" class="btn-ghost btn-sm" id="btnCopy">결과 복사</button>
+        <span id="copyStatus" class="copyok" aria-live="polite"></span>
+      </div>
+      <div class="summary" id="summaryBox">계산 중…</div>
+    </section>
+
+    <section class="card" aria-labelledby="struct-title">
+      <h2 id="struct-title">2027 연금저축·IRP 세금 구조 한눈에</h2>
+      <p class="step-sub">소득세법 [시행 2027.1.1.] 법률 제22151호와 국세청 연금소득 안내 기준입니다.</p>
+      <div class="tablewrap">
+        <table class="wrap" id="ex-structure">
+          <thead><tr><th>단계</th><th>과세 방식</th><th>세율·한도</th></tr></thead>
+          <tbody>
+            <tr><td>납입 (세액공제)</td><td>소득공제가 아니라 세액공제</td><td>연금저축 600만 원·합산 900만 원 한도, 총급여 5,500만 원 이하 16.5%·초과 13.2%</td></tr>
+            <tr><td>연금수령</td><td>연금소득세 원천징수</td><td>70세 미만 5.5% · 70~79세 4.4% · 80세 이상 3.3% · 종신계약 3.3% (지방 포함)</td></tr>
+            <tr><td>사적연금 1,500만 원 초과</td><td>종합과세 또는 16.5% 분리과세 선택</td><td>과세대상 연금수령액 전액, 다음 해 5월 확정신고</td></tr>
+            <tr><td>한도 초과 인출·중도해지</td><td>기타소득세 16.5%</td><td>과세대상 = 세액공제 받은 원금 + 운용수익</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="rate-title">
+      <h2 id="rate-title">나이별 연금소득세율 (원천징수, 소득세법 §129①5의2)</h2>
+      <div class="tablewrap">
+        <table class="fit" id="ex-rate">
+          <thead><tr><th>구분</th><th>국세</th><th>지방소득세</th><th>합계(원천징수)</th></tr></thead>
+          <tbody>
+            <tr><td>70세 미만</td><td>5%</td><td>0.5%</td><td>5.5%</td></tr>
+            <tr><td>70~79세</td><td>4%</td><td>0.4%</td><td>4.4%</td></tr>
+            <tr><td>80세 이상</td><td>3%</td><td>0.3%</td><td>3.3%</td></tr>
+            <tr><td>종신계약 (나이 무관)</td><td>3%</td><td>0.3%</td><td>3.3%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 세액공제 받은 납입원금과 운용수익을 연금으로 받을 때 적용합니다. 원천징수세액이 1,000원 미만이면 소액부징수로 징수하지 않습니다(§86①1).</p>
+    </section>
+
+    <section class="card" aria-labelledby="limit-title">
+      <h2 id="limit-title">연금수령한도 — 연차별 한도율 (평가액 3억 원 예시)</h2>
+      <div class="tablewrap">
+        <table class="fit" id="ex-limit">
+          <thead><tr><th>연금수령연차</th><th>한도율 (평가액 대비)</th><th>평가액 3억 원 기준 한도</th></tr></thead>
+          <tbody>
+            <tr><td>1년차</td><td>12.00%</td><td>36,000,000</td></tr>
+            <tr><td>2년차</td><td>13.33%</td><td>40,000,000</td></tr>
+            <tr><td>3년차</td><td>15.00%</td><td>45,000,000</td></tr>
+            <tr><td>4년차</td><td>17.14%</td><td>51,428,571</td></tr>
+            <tr><td>5년차</td><td>20.00%</td><td>60,000,000</td></tr>
+            <tr><td>6년차</td><td>24.00%</td><td>72,000,000</td></tr>
+            <tr><td>7년차</td><td>30.00%</td><td>90,000,000</td></tr>
+            <tr><td>8년차</td><td>40.00%</td><td>120,000,000</td></tr>
+            <tr><td>9년차</td><td>60.00%</td><td>180,000,000</td></tr>
+            <tr><td>10년차</td><td>120.00%</td><td>360,000,000</td></tr>
+            <tr><td>11년차 이상</td><td>한도 없음</td><td>한도 없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 한도 = 연초 평가액 ÷ (11 − 연금수령연차) × 120%, 원 단위 미만은 버림(소득세법 시행령 §40조의2). 한도를 넘겨 인출한 금액은 연금외수령으로 보아 16.5% 기타소득세가 붙습니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="ded-title">
+      <h2 id="ded-title">연금소득공제(§47의2) — 종합과세를 고를 때</h2>
+      <div class="tablewrap">
+        <table class="fit" id="ex-deduction">
+          <thead><tr><th>총연금액</th><th>공제액</th><th>예시</th></tr></thead>
+          <tbody>
+            <tr><td>350만 원 이하</td><td>전액</td><td>300만 원 → 3,000,000원</td></tr>
+            <tr><td>350만 원 초과 ~ 700만 원</td><td>350만 원 + 초과분의 40%</td><td>500만 원 → 4,100,000원</td></tr>
+            <tr><td>700만 원 초과 ~ 1,400만 원</td><td>490만 원 + 초과분의 20%</td><td>1,000만 원 → 5,500,000원</td></tr>
+            <tr><td>1,400만 원 초과</td><td>630만 원 + 초과분의 10% (최대 900만 원)</td><td>2,400만 원 → 7,300,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 공적연금(국민연금)이 함께 있으면 총연금액 합산 기준으로 공제를 다시 계산해야 합니다(확인 필요).</p>
+    </section>
+
+    <section class="card" aria-labelledby="credit-title">
+      <h2 id="credit-title">세액공제 공제율·환급액 예시 (납입 700만 원 기준)</h2>
+      <div class="tablewrap">
+        <table class="fit" id="ex-credit">
+          <thead><tr><th>총급여</th><th>공제율 (국세+지방)</th><th>예상 환급액</th></tr></thead>
+          <tbody>
+            <tr><td>5,500만 원 이하</td><td>16.5% (15% + 1.5%)</td><td>1,155,000원</td></tr>
+            <tr><td>5,500만 원 초과</td><td>13.2% (12% + 1.2%)</td><td>924,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 연금저축 400만 원 + IRP·DC 300만 원 = 700만 원을 납입했을 때 기준입니다. ISA 만기 전환 추가한도는 전환금액의 10%(최대 300만 원)로 합산 한도가 늘어나며, 2027년부터는 직전 2개 과세기간에 적용한 금액의 합계를 뺍니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="exa-title">
+      <h2 id="exa-title">예시 A 계산 결과 (60세·3년차·평가액 3억 원·연 2,400만 원 인출)</h2>
+      <p class="step-sub">위 계산기의 기본값(총급여 4,500만 원·연금저축 400만 원+IRP·DC 300만 원, 60세·가입 12년·3년차·평가액 3억 원·세액공제 원금 2억 원·연 2,400만 원 인출, 해지 원금 3,000만 원+운용수익 500만 원)으로 계산한 값입니다.</p>
+      <div class="tablewrap">
+        <table class="wrap" id="ex-example">
+          <thead><tr><th>구분</th><th>결과</th><th>계산식·근거</th></tr></thead>
+          <tbody>
+            <tr><td>세액공제 환급액</td><td>1,155,000원</td><td>공제대상 7,000,000원 × 16.5%(총급여 5,500만 원 이하)</td></tr>
+            <tr><td>연금수령한도</td><td>45,000,000원</td><td>평가액 3억 원 ÷ (11 − 3) × 120%</td></tr>
+            <tr><td>연금소득세 (원천징수)</td><td>1,320,000원</td><td>과세대상 24,000,000원 × 5.5%(70세 미만) → 실수령 22,680,000원</td></tr>
+            <tr><td>1,500만 원 판정</td><td>초과</td><td>과세대상 연금수령액 24,000,000원</td></tr>
+            <tr><td>종합과세 vs 16.5% 분리과세</td><td>종합과세 유리</td><td>종합과세 1,369,500원 vs 분리과세 3,960,000원 → 절감 2,590,500원</td></tr>
+            <tr><td>기납부 원천징수 정산</td><td>추가납부 49,500원</td><td>종합과세 1,369,500원 − 기납부 1,320,000원</td></tr>
+            <tr><td>중도해지 세금 vs 연금수령 세금</td><td>5,775,000원 vs 1,925,000원</td><td>차이 3,850,000원 · 세액공제 환급 4,950,000원 · 해지 순효과 −825,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 모든 금액은 원 단위 미만을 버린 값이며, 세율·한도는 소득세법 [시행 2027.1.1.] 기준입니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="assume-title">
+      <h2 id="assume-title">계산 가정 · 확인 필요 항목 · 출처</h2>
+      <ul class="facts">
+        <li><b>계산 가정</b>: 인출 순서(과세제외 → 이연퇴직 → 과세대상 원금 → 운용수익)를 그대로 반영하고, 한도 내 금액을 연금수령분으로 먼저 배분합니다. 세액은 원 단위 미만을 버리고, 개인지방소득세는 국세의 10%를 같은 방식으로 계산합니다. 원천징수세액이 1,000원 미만이면 소액부징수로 0원입니다.</li>
+        <li><b>종합과세 비교</b>: 연금소득 증분만 계산합니다(연금 제외 소득의 총세액을 기준값으로 차감). 다른 소득의 원천징수·기납부세액은 반영하지 않으며, 정산은 유리한 세액 − 기납부 원천징수(2번 결과)로 계산합니다.</li>
+        <li><b>확인 필요 ①</b> 2027년 귀속 종합소득세 하위 2개 과표 구간 상향 발표안(2026-12-29)은 법 개정 전이라 현행 8구간 세율표만 반영했습니다.</li>
+        <li><b>확인 필요 ②</b> 청년 퇴직연금계좌 15% 공제의 청년 나이 범위는 시행령 확인이 필요합니다.</li>
+        <li><b>확인 필요 ③</b> 공적연금이 함께 있으면 연금소득공제는 총연금액 합산 기준으로 다시 계산해야 합니다.</li>
+        <li><b>확인 필요 ④</b> 연금수령연차 기산(최초로 연금수령할 수 있는 날이 속하는 과세기간, 2013-03-01 전 가입은 6년차 기산)은 금융사에 확인하세요.</li>
+        <li><b>확인 필요 ⑤</b> 부득이한 인출 한도는 의료비 + 간병인 비용 + (휴직·휴업 월수 × 150만 원) + 200만 원이고, 사유 확인일부터 6개월 안에 증빙을 내야 합니다.</li>
+        <li><b>확인 필요 ⑥</b> 과세제외금액·세액공제 받은 원금은 금융사 안내와 홈택스 연금보험료 등 소득·세액공제 확인서 기준으로 입력하세요. 이연퇴직소득세율은 금융사 통지서 기준입니다.</li>
+        <li><b>확인 필요 ⑦</b> 사적연금의 건강보험료 소득 반영 여부는 공단 확인이 필요하며, 이 계산기는 건강보험료를 계산하지 않습니다. 종신계약 해당 여부는 상품 약관·금융사 확인이 필요합니다.</li>
+        <li><b>확인 필요 ⑧</b> 원천징수 단위·소액부징수 실무 처리는 금융사·국세청 확인이 필요합니다. 참고: 국세청 상담 126 · 금융감독원 통합연금포털.</li>
+      </ul>
+      <h2 id="src-title" style="font-size:15px; margin-top:16px">출처</h2>
+      <ol class="srclist">
+        <li>국가법령정보센터 「소득세법」 제59조의3(연금계좌세액공제) [시행 2027.1.1.] — <a href="https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&amp;joNo=005903&amp;lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&amp;mode=11" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「소득세법」 제129조(원천징수세율) [시행 2027.1.1.] — <a href="https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&amp;joNo=012900&amp;lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&amp;mode=11" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「소득세법」 제14조(과세표준의 계산 — 분리과세연금소득) [시행 2027.1.1.] — <a href="https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20270101&amp;joNo=001400&amp;lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&amp;mode=11" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「소득세법」 제64조의4(연금소득 세액 계산 특례) — <a href="https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20261228&amp;joNo=006404&amp;lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&amp;mode=11" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「소득세법」 제55조(세율) [시행 2027.1.1.] — <a href="https://www.law.go.kr/lsLinkProc.do?efYd=20270101&amp;joNo=005500&amp;lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&amp;mode=11" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「소득세법」 제86조(소액 부징수) — <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1021862057" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「소득세법 시행령」 제40조의2·제40조의3(연금계좌·인출순서) — <a href="https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=126416" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「소득세법 시행규칙」 제11조의2(요양 등에 따른 인출금액) — <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lspttninfSeq=114970" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국세청 — 연금소득 원천징수세율·과세체계 — <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7888&amp;mi=6609" target="_blank" rel="noopener noreferrer">nts.go.kr</a></li>
+        <li>국세청 — 연금소득(연금소득공제표·신고) — <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7889&amp;mi=6609" target="_blank" rel="noopener noreferrer">nts.go.kr</a></li>
+      </ol>
+    </section>
+
+    <section class="card" aria-labelledby="faq-title">
+      <h2 id="faq-title">자주 묻는 질문</h2>
+      <details open>
+        <summary>2027년 연금저축·IRP 세액공제는 얼마인가요?</summary>
+        <p>연금저축은 연 600만 원, 연금저축과 IRP·DC를 합하면 연 900만 원까지 세액공제 대상입니다. 총급여 5,500만 원 이하(종합소득금액 4,500만 원 이하)는 15%(지방소득세 포함 16.5%), 초과는 12%(지방 포함 13.2%)를 돌려받습니다. ISA 만기 전환 추가한도(전환금액의 10%, 최대 300만 원)가 있으면 합산 한도가 늘어납니다.</p>
+      </details>
+      <details>
+        <summary>나이별 연금소득세율은 어떻게 되나요?</summary>
+        <p>지방소득세를 포함해 70세 미만은 5.5%, 70~79세는 4.4%, 80세 이상은 3.3%입니다. 종신계약이면 나이와 관계없이 3.3%가 적용되며, 각 세율은 국세 기준 5%·4%·3%에 지방소득세 10%를 더한 값입니다.</p>
+      </details>
+      <details>
+        <summary>연금수령한도는 어떻게 계산하나요?</summary>
+        <p>한도 = 연초 계좌 평가액 ÷ (11 − 연금수령연차) × 120%이고 원 단위 미만은 버립니다. 1년차는 평가액의 12%, 5년차는 20%, 10년차는 120%이며 11년차부터는 한도가 없습니다. 한도를 넘겨 인출한 금액은 연금외수령으로 보아 16.5% 기타소득세가 붙습니다.</p>
+      </details>
+      <details>
+        <summary>연금수령 요건은 무엇인가요?</summary>
+        <p>만 55세 이상이면서 가입일부터 5년이 지났고(이연퇴직소득이 있으면 5년 요건은 적용되지 않음), 연금수령 개시를 신청한 뒤 한도 안에서 인출해야 연금소득세로 과세됩니다. 요건을 갖추지 못하면 인출액 전부가 연금외수령(16.5%)입니다.</p>
+      </details>
+      <details>
+        <summary>사적연금 1,500만 원을 넘으면 세금이 어떻게 달라지나요?</summary>
+        <p>과세대상 연금수령액 합계가 연 1,500만 원을 넘으면 그 전액에 대해 종합과세(다음 해 5월 확정신고)와 16.5% 분리과세 중 유리한 것을 고를 수 있습니다. 1,500만 원 이하이면 나이별 세율로 원천징수된 세금으로 종결됩니다. 공적연금과 이연퇴직소득 연금수령분은 1,500만 원 합계에서 뺍니다.</p>
+      </details>
+      <details>
+        <summary>종합과세와 16.5% 분리과세 중 무엇이 유리한가요?</summary>
+        <p>연금소득공제(최대 900만 원)를 뺀 연금소득금액에 다른 소득을 합쳐 기본세율(6~45%)로 계산한 증분 세액과 1,500만 원 초과액이 아닌 전액의 16.5%를 비교합니다. 다른 소득이 적으면 종합과세가, 다른 소득이 많아 높은 세율 구간에 걸리면 16.5% 분리과세가 유리한 경우가 많습니다. 이 계산기의 3번 결과에서 기납부 원천징수와 정산할 추가납부·환급액도 확인할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>연금저축·IRP를 중도해지하면 세금이 얼마인가요?</summary>
+        <p>세액공제받은 납입원금과 운용수익을 합한 금액에 기타소득세 16.5%(국세 15% + 지방소득세 1.5%)가 붙습니다. 세액공제를 16.5% 받은 사람은 운용수익이 0이면 본전이고 수익이 나면 그 수익에 대해 16.5%를 냅니다. 13.2%만 받은 경우 원금의 20% 수익이 있어야 손익분기입니다.</p>
+      </details>
+      <details>
+        <summary>연금소득공제는 얼마나 되나요?</summary>
+        <p>총연금액 350만 원 이하이면 전액, 700만 원까지는 350만 원 + 초과분의 40%, 1,400만 원까지는 490만 원 + 초과분의 20%, 1,400만 원 초과는 630만 원 + 초과분의 10%이고 최대 900만 원입니다. 종합과세를 선택할 때 연금소득금액을 구하는 데 쓰입니다.</p>
+      </details>
+      <details>
+        <summary>입원·해외 체류 등 부득이한 사유로 중도 인출하면 세율이 다른가요?</summary>
+        <p>천재지변, 3개월 이상 요양, 재난으로 15일 이상 입원, 파산·개인회생, 3개월 이상 국외 체류 같은 부득이한 사유에 해당하면 일부를 나이별 연금소득세율(3.3~5.5%)로 과세합니다. 저율과세 한도는 의료비 + 간병인 비용 + (휴직·휴업 월수 × 150만 원) + 200만 원이고 한도 초과분은 16.5%입니다. 사유 확인일부터 6개월 안에 증빙을 내야 합니다.</p>
+      </details>
+      <details>
+        <summary>2027년부터 달라지는 점이 있나요?</summary>
+        <p>2027년 1월 1일 시행 소득세법(법률 제22151호)으로 청년 퇴직연금계좌 납입액에 대한 세액공제율이 15%로 오르고, ISA 만기 전환 추가한도는 직전 2개 과세기간에 적용한 금액을 뺀 300만 원 한도가 됩니다. 나이별 연금소득세율과 사적연금 1,500만 원 기준, 종합소득세 기본세율 8구간은 그대로입니다. 2026년 12월 29일 정부가 발표한 하위 2개 과표 구간 상향안은 확정 전이라 이 계산기는 현행 세율표만 반영합니다.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <nav class="footnav" aria-label="계산해봄 다른 계산기">
+      <a href="https://cranbeldor.github.io/">계산해봄 전체 계산기</a>
+      <a href="https://cranbeldor.github.io/youth-savings-2027/">2027 청년미래적금 기여금·만기</a>
+      <a href="https://cranbeldor.github.io/isa-pension-2027/">2027 ISA·연금전환</a>
+      <a href="https://cranbeldor.github.io/child-benefit-2027/">2027 아이맞이지원금</a>
+      <a href="https://cranbeldor.github.io/housing-deduction-2027/">2027 주택 공제 3종</a>
+      <a href="https://cranbeldor.github.io/card-deduction-2027/">2027 카드 소득공제</a>
+      <a href="https://cranbeldor.github.io/dependents-2027/">2027 부양가족 공제</a>
+      <a href="https://cranbeldor.github.io/wage-2027/">2027 최저시급 알바 급여</a>
+      <a href="https://cranbeldor.github.io/withholding-2027/">2027 원천징수 2.2%</a>
+      <a href="https://cranbeldor.github.io/2027-changes/">2026 vs 2027 한눈에</a>
+    </nav>
+    <p class="partner">같이 보면 좋은 무료 도구: <a href="https://hakgun.net/" target="_blank" rel="noopener noreferrer">학군 비교</a> · <a href="https://aptfee.hakgun.net/" target="_blank" rel="noopener noreferrer">관리비미터</a></p>
+    <div class="notice">※ 본 계산기는 참고용 모의계산이며 법률·세무·금융 자문이 아닙니다. 실제 세액은 금융사·국세청 원천징수 내역과 다음 해 5월 확정신고 결과에 따릅니다.</div>
+    <p class="copy">2026.12.31 기준 · 소득세법 §59조의3·§129·§64조의4(법률 제22151호) 반영 · 개인정보 수집·전송 없음</p>
+  </footer>
+</div>
+
+<script>
+/* ==CALC-CORE-START== */
+(function (root) {
+  'use strict';
+  var VERSION = '2026.12.31';
+
+  /* ── 기준 상수 (소득세법 [시행 2027.1.1.] 법률 제22151호) ── */
+  var CAP_1500 = 15000000;          /* 사적연금 분리과세 기준(연, §14③9다) */
+  var PEN_DEDUCT_CAP = 9000000;     /* 연금소득공제 한도(§47의2) */
+  var SEP_RATE = 15;                /* 1,500만 원 초과 선택적 분리과세 국세 15%(§64조의4) */
+  var OTHER_RATE = 15;              /* 연금외수령 기타소득세 국세 15%(§21①21·§129①6나) */
+  var LOCAL_RATE = 10;              /* 개인지방소득세 = 국세의 10% */
+  var TERM_RATE = 3;                /* 종신계약 원천징수세율 국세 3%(§129①5의2다) */
+  var MIN_TAX = 1000;               /* 소액부징수(§86①1) */
+  var CREDIT_RATE_HIGH = 15;        /* 종합소득금액 4,500만 원 이하(근로만: 총급여 5,500만 원 이하) */
+  var CREDIT_RATE_LOW = 12;         /* 그 외 */
+  var CREDIT_CAP_PENSION = 6000000; /* 연금저축 600만 원 */
+  var CREDIT_CAP_TOTAL = 9000000;   /* 연금저축+퇴직연금 900만 원 */
+  var ISA_EXTRA_RATE = 10;          /* ISA 만기 전환 추가한도 = 전환금액의 10% */
+  var ISA_EXTRA_CAP = 3000000;      /* 최대 300만 원(2027년부터 직전 2개 과세기간 적용액 합계 차감) */
+  var ANNUAL_CONTRIB_CAP = 18000000;/* 연금계좌 납입한도 연 1,800만 원(시행령 §40의2②1가) */
+  var SALARY_THRESHOLD = 55000000;  /* 총급여 5,500만 원 */
+
+  /* 종합소득세 기본세율표(§55①) — [과세표준 하한, 세율 %, 누진공제액] */
+  var BRACKETS_CURRENT = [
+    [0, 6, 0], [14000000, 15, 1260000], [50000000, 24, 5760000], [88000000, 35, 15440000],
+    [150000000, 38, 19940000], [300000000, 40, 25940000], [500000000, 42, 35940000], [1000000000, 45, 65940000]
+  ];
+  /* 2026-12-29 정부 발표안(미확정): 하위 2구간 1,500만·5,300만 상향 → 이후 구간 누진공제 재계산 */
+  var BRACKETS_PROPOSED = [
+    [0, 6, 0], [15000000, 15, 1350000], [53000000, 24, 6120000], [88000000, 35, 15800000],
+    [150000000, 38, 20300000], [300000000, 40, 26300000], [500000000, 42, 36300000], [1000000000, 45, 66300000]
+  ];
+
+  function num(v) {
+    if (v === null || v === undefined) return NaN;
+    if (typeof v === 'number') return v;
+    var s = String(v).replace(/[,\s]/g, '');
+    if (s === '') return NaN;
+    var n = Number(s);
+    return isFinite(n) ? n : NaN;
+  }
+  function intOr(v, d) {
+    var n = num(v);
+    if (!isFinite(n)) return d;
+    return Math.floor(n);
+  }
+  function nonNeg(v) {
+    var n = intOr(v, 0);
+    if (n < 0) return 0;
+    if (n > 1000000000000) return 1000000000000;
+    return n;
+  }
+  /* floor(a × b ÷ c) — 정수 연산(부동소수 오차 회피) */
+  function fmul(a, b, c) {
+    if (typeof BigInt === 'function') {
+      return Number((BigInt(Math.round(a)) * BigInt(Math.round(b))) / BigInt(Math.round(c)));
+    }
+    return Math.floor(a * b / c);
+  }
+  /* floor(a × b × c ÷ d) — 이연퇴직 연금수령 세금(세율 × 연차계수) */
+  function fmul3(a, b, c, d) {
+    if (typeof BigInt === 'function') {
+      return Number((BigInt(Math.round(a)) * BigInt(Math.round(b)) * BigInt(Math.round(c))) / BigInt(Math.round(d)));
+    }
+    return Math.floor(a * b * c / d);
+  }
+  function localTax(nat) { return fmul(nat, LOCAL_RATE, 100); }   /* ROUNDDOWN(국세 × 10%) */
+  function withLocal(nat) { return nat + localTax(nat); }
+  /* ROUND_HALF_UP(0.5는 0에서 먼 쪽으로) — 분자/분모 정수 */
+  function xround(num, den) {
+    var s = num < 0 ? -1 : 1;
+    var a = num < 0 ? -num : num;
+    return s * Math.floor((a * 2 + den) / (2 * den));
+  }
+
+  /* ── 1) 나이별 연금소득세율 ── */
+  function ageRate(age, term) {
+    if (term === 'Y' || term === true) return TERM_RATE;
+    var a = intOr(age, 0);
+    if (a < 70) return 5;
+    if (a < 80) return 4;
+    return 3;
+  }
+  function ageRateLabel(rate) {
+    if (rate === 5) return '5%(지방 포함 5.5%)';
+    if (rate === 4) return '4%(지방 포함 4.4%)';
+    return '3%(지방 포함 3.3%)';
+  }
+  function inclLocalTxt(ratePct) { return (ratePct * 11 / 10).toFixed(1) + '%'; }
+
+  /* ── 2) 연금수령 요건·한도 ── */
+  function eligibility(age, years, opened, deferred) {
+    var ok = (intOr(age, 0) >= 55) && ((intOr(years, 0) >= 5) || (intOr(deferred, 0) > 0)) && (opened === 'Y');
+    return ok ? 'Y' : 'N';
+  }
+  function annuityLimit(bal, yearNo, elig) {
+    if (elig !== 'Y') return '-';
+    var y = intOr(yearNo, 0);
+    if (y < 1) return '연차 확인';
+    if (y >= 11) return '한도 없음';
+    var b = nonNeg(bal);
+    return fmul(b, 12, 10 * (11 - y));
+  }
+  function limitRate(yearNo) {
+    var y = intOr(yearNo, 0);
+    if (y < 1 || y >= 11) return null;
+    return 1.2 / (11 - y);
+  }
+  function annuityReceived(withdraw, lim) {
+    if (lim === '-' || lim === '연차 확인') return 0;
+    if (lim === '한도 없음') return intOr(withdraw, 0);
+    return Math.min(intOr(withdraw, 0), intOr(lim, 0));
+  }
+
+  /* ── 3) 인출 배분(§40의3 인출순서 + 한도 내 연금수령 먼저) ── */
+  function withdrawAlloc(withdraw, exempt, deferred, principal, gain, received) {
+    var X = nonNeg(withdraw), E = nonNeg(exempt), R = nonNeg(deferred), M = nonNeg(principal), g = nonNeg(gain);
+    var T = M + g;
+    var use_E = Math.min(X, E);
+    var rem = X - use_E;
+    var use_R = Math.min(rem, R);
+    rem -= use_R;
+    var use_T = Math.min(rem, T);
+    var rcv = intOr(received, 0);
+    var taxable_received = Math.max(0, Math.min(rcv - use_E - use_R, use_T));
+    var taxable_outside = use_T - taxable_received;
+    var def_received = Math.max(0, Math.min(rcv - use_E, use_R));
+    var def_outside = use_R - def_received;
+    var principal_used = Math.min(use_T, M);
+    var gain_used = use_T - principal_used;
+    return {
+      X: X, use_E: use_E, use_R: use_R, use_T: use_T,
+      taxable_received: taxable_received, taxable_outside: taxable_outside,
+      def_received: def_received, def_outside: def_outside,
+      principal_used: principal_used, gain_used: gain_used, gain: g
+    };
+  }
+
+  function accountCalc(a) {
+    a = a || {};
+    var bal = nonNeg(a.bal), exempt = nonNeg(a.exempt), deferred = nonNeg(a.deferred), principal = nonNeg(a.principal);
+    var withdraw = nonNeg(a.withdraw);
+    var gain = Math.max(0, bal - exempt - deferred - principal);
+    var bal_check = (bal >= exempt + deferred + principal) ? 'OK' : '입력 확인';
+    var elig = eligibility(a.age, a.years, a.opened, deferred);
+    var lim = annuityLimit(bal, a.yearNo, elig);
+    var received = annuityReceived(withdraw, lim);
+    var outside = withdraw - received;
+    var al = withdrawAlloc(withdraw, exempt, deferred, principal, gain, received);
+    var rate = ageRate(a.age, a.term);
+    var nat = fmul(al.taxable_received, rate, 100);
+    var loc = localTax(nat);
+    var tot = nat + loc;
+    var withheld = (tot < MIN_TAX) ? 0 : tot;
+    var small_exempt = (tot < MIN_TAX && tot > 0);
+    /* 이연퇴직소득 연금수령(연차별 70/60/50%) — 세율은 지방세 포함 % 입력 */
+    var yr = intOr(a.actualYear, 1);
+    if (yr < 1) yr = 1;
+    var factor = yr <= 10 ? 70 : (yr <= 20 ? 60 : 50);
+    var dr = num(a.deferredRate);
+    var drateBp = isFinite(dr) ? Math.round(dr * 100) : 0;
+    if (drateBp < 0) drateBp = 0;
+    if (drateBp > 10000) drateBp = 10000;
+    var def_tax_received = fmul3(al.def_received, drateBp, factor, 1000000);
+    var def_tax_outside = fmul(al.def_outside, drateBp, 10000);
+    /* 연금외수령 과세대상 → 기타소득세 15% + 지방 1.5% */
+    var out_nat = fmul(al.taxable_outside, OTHER_RATE, 100);
+    var out_loc = localTax(out_nat);
+    var out_tot = out_nat + out_loc;
+    var out_withheld = (out_tot < MIN_TAX) ? 0 : out_tot;
+    var out_small_exempt = (out_tot < MIN_TAX && out_tot > 0);
+    var total_withheld = withheld + def_tax_received + def_tax_outside + out_withheld;
+    var net_received = received - withheld - def_tax_received;
+    var net_outside = outside - def_tax_outside - out_withheld;
+    var warn = [];
+    if (bal_check !== 'OK') warn.push('평가액 < 과세제외+이연퇴직+세액공제원금');
+    if (withdraw > bal) warn.push('인출액 > 평가액');
+    if (lim === '연차 확인') warn.push('연금수령연차 1 미만');
+    if (lim !== '-' && lim !== '한도 없음' && lim !== '연차 확인' && outside > 0) warn.push('한도 초과 인출 → 연금외수령');
+    if (elig === 'N' && withdraw > 0) warn.push('연금수령 요건 미충족 → 전액 연금외수령');
+    return {
+      gain: gain, bal_check: bal_check, elig: elig, limit: lim,
+      limit_rate: elig === 'Y' ? limitRate(a.yearNo) : null,
+      received: received, outside: outside, rate: rate, factor: factor,
+      nat: nat, loc: loc, total_tax: tot, withheld: withheld, small_exempt: small_exempt,
+      alloc: al, def_tax_received: def_tax_received, def_tax_outside: def_tax_outside,
+      out_nat: out_nat, out_loc: out_loc, out_tot: out_tot, out_withheld: out_withheld,
+      out_small_exempt: out_small_exempt, total_withheld: total_withheld,
+      net_received: net_received, net_outside: net_outside, warn: warn
+    };
+  }
+
+  /* ── 4) 1,500만 원 판정 ── */
+  function capVerdict(S) {
+    if (S <= CAP_1500) return '이하 — 분리과세(원천징수로 종결)';
+    return '초과 — 종합과세 원칙 · 16.5% 분리 선택 가능';
+  }
+
+  /* ── 5) 연금소득공제(§47의2) ── */
+  function pensionDeduction(totalPension) {
+    var S = intOr(totalPension, 0);
+    if (S <= 0) return 0;
+    if (S <= 3500000) return S;
+    if (S <= 7000000) return 3500000 + fmul(S - 3500000, 40, 100);
+    if (S <= 14000000) return 4900000 + fmul(S - 7000000, 20, 100);
+    return Math.min(PEN_DEDUCT_CAP, 6300000 + fmul(S - 14000000, 10, 100));
+  }
+
+  /* ── 6) 종합소득세 산출세액(§55①) ── */
+  function bracketOf(taxable, table) {
+    var chosen = table[0];
+    for (var i = 0; i < table.length; i++) {
+      if (taxable >= table[i][0]) chosen = table[i];
+      else break;
+    }
+    return chosen;
+  }
+  function incomeTax(taxable, table) {
+    if (!table) table = BRACKETS_CURRENT;
+    var F = intOr(taxable, 0);
+    if (F <= 0) return 0;
+    var row = bracketOf(F, table);
+    var t = fmul(F, row[1], 100) - row[2];
+    return t > 0 ? t : 0;
+  }
+  function comprehensiveCompare(S, other_income, deduction, tax_credit, withheld, table) {
+    if (!table) table = BRACKETS_CURRENT;
+    S = intOr(S, 0);
+    var O = intOr(other_income, 0), Dd = intOr(deduction, 0), C = intOr(tax_credit, 0), W = intOr(withheld, 0);
+    var pen_ded = pensionDeduction(S);
+    var pen_income = Math.max(0, S - pen_ded);
+    var total_income = pen_income + O;
+    var base_all = Math.max(0, total_income - Dd);
+    var tax_all = incomeTax(base_all, table);
+    var det_all = Math.max(0, tax_all - C);
+    var total_all = withLocal(det_all);
+    var base0 = Math.max(0, O - Dd);
+    var tax0 = incomeTax(base0, table);
+    var det0 = Math.max(0, tax0 - C);
+    var total0 = withLocal(det0);
+    var inc_a = total_all - total0;
+    var b_nat = fmul(S, SEP_RATE, 100);
+    var b_loc = localTax(b_nat);
+    var inc_b = b_nat + b_loc;
+    var better = (inc_a <= inc_b) ? '종합과세' : '16.5% 분리과세';
+    var minimum = Math.min(inc_a, inc_b);
+    var saving = Math.abs(inc_a - inc_b);
+    var settle = minimum - W;
+    return {
+      pen_ded: pen_ded, pen_income: pen_income, base_all: base_all,
+      tax_all: tax_all, det_all: det_all, total_all: total_all,
+      base0: base0, tax0: tax0, det0: det0, total0: total0,
+      inc_a: inc_a, b_nat: b_nat, b_loc: b_loc, inc_b: inc_b,
+      better: better, minimum: minimum, saving: saving, settle: settle
+    };
+  }
+
+  /* ── 7) 중도해지(연금외수령) 손익 ── */
+  function surrenderCalc(principal, gain, credit_ok, age) {
+    var C = nonNeg(principal), G = nonNeg(gain);
+    var base = C + G;
+    var nat = fmul(base, OTHER_RATE, 100);
+    var loc = localTax(nat);
+    var exit_tax = nat + loc;
+    var crate = (credit_ok === 'Y') ? CREDIT_RATE_HIGH : CREDIT_RATE_LOW;
+    var cnat = fmul(C, crate, 100);
+    var cloc = localTax(cnat);
+    var credit = cnat + cloc;
+    var net = credit - exit_tax;
+    var be_gain = xround(C * (crate * 11 - 165), 165);
+    var be_rate = C > 0 ? be_gain / C : null;
+    var rate = ageRate(age, 'N');
+    var pnat = fmul(base, rate, 100);
+    var ploc = localTax(pnat);
+    var pension_tax = pnat + ploc;
+    return {
+      base: base, nat: nat, loc: loc, exit_tax: exit_tax,
+      credit_nat: cnat, credit_loc: cloc, credit: credit,
+      net: net, be_gain: be_gain, be_rate: be_rate,
+      pension_nat: pnat, pension_loc: ploc, pension_tax: pension_tax,
+      pension_diff: exit_tax - pension_tax
+    };
+  }
+
+  /* ── 8) 납입 세액공제(§59조의3) ── */
+  function creditCalc(salary, pension, irp, isa) {
+    var sal = nonNeg(salary), pen = nonNeg(pension), ir = nonNeg(irp), isaAmt = nonNeg(isa);
+    var rate = (sal <= SALARY_THRESHOLD) ? CREDIT_RATE_HIGH : CREDIT_RATE_LOW;
+    var isa_extra = Math.min(fmul(isaAmt, ISA_EXTRA_RATE, 100), ISA_EXTRA_CAP);
+    var total_cap = CREDIT_CAP_TOTAL + isa_extra;
+    var pen_base = Math.min(pen, CREDIT_CAP_PENSION);
+    var irp_base = Math.min(ir, Math.max(0, total_cap - pen_base));
+    var base = pen_base + irp_base;
+    var credit_nat = fmul(base, rate, 100);
+    var credit_loc = localTax(credit_nat);
+    var credit_total = credit_nat + credit_loc;
+    var contrib_total = pen + ir;
+    var over = contrib_total - base;
+    var yield_bp = contrib_total > 0 ? Math.floor((credit_total * 20000 + contrib_total) / (2 * contrib_total)) : 0;
+    return {
+      rate: rate, rate_total_bp10: rate * 11, salary_ok: sal <= SALARY_THRESHOLD,
+      isa_extra: isa_extra, total_cap: total_cap, pen_base: pen_base, irp_base: irp_base,
+      base: base, credit_nat: credit_nat, credit_loc: credit_loc, credit_total: credit_total,
+      contrib_total: contrib_total, over: over, yield_bp: yield_bp,
+      over_contrib_cap: contrib_total > ANNUAL_CONTRIB_CAP, salary: sal, pen: pen, irp: ir
+    };
+  }
+
+  /* ── 9) 전체 계산 ── */
+  function computeAll(inp) {
+    inp = inp || {};
+    var credit = creditCalc(inp.salary, inp.penPay, inp.irpPay, inp.isaAmt);
+    var acct = accountCalc({
+      age: inp.age, years: inp.years, opened: inp.opened, yearNo: inp.yearNo, term: inp.term,
+      bal: inp.bal, exempt: inp.exempt, deferred: inp.deferred, principal: inp.principal,
+      withdraw: inp.withdraw, deferredRate: inp.deferredRate, actualYear: inp.actualYear
+    });
+    var S = acct.alloc.taxable_received;
+    var table = (inp.table === 'proposed') ? BRACKETS_PROPOSED : BRACKETS_CURRENT;
+    var compare = comprehensiveCompare(S, inp.otherIncome, inp.deduction, inp.taxCredit, acct.withheld, table);
+    var exit = surrenderCalc(inp.exitPrincipal, inp.exitGain, credit.rate === CREDIT_RATE_HIGH ? 'Y' : 'N', inp.age);
+    return {
+      ok: true, version: VERSION, credit: credit, acct: acct, S: S,
+      verdict: capVerdict(S), compare: compare, exit: exit,
+      table: (inp.table === 'proposed') ? 'proposed' : 'current'
+    };
+  }
+
+  root.CalcBomPensionCore = {
+    VERSION: VERSION,
+    CAP_1500: CAP_1500, PEN_DEDUCT_CAP: PEN_DEDUCT_CAP, MIN_TAX: MIN_TAX,
+    CREDIT_RATE_HIGH: CREDIT_RATE_HIGH, CREDIT_RATE_LOW: CREDIT_RATE_LOW,
+    CREDIT_CAP_PENSION: CREDIT_CAP_PENSION, CREDIT_CAP_TOTAL: CREDIT_CAP_TOTAL,
+    ISA_EXTRA_RATE: ISA_EXTRA_RATE, ISA_EXTRA_CAP: ISA_EXTRA_CAP,
+    ANNUAL_CONTRIB_CAP: ANNUAL_CONTRIB_CAP, SALARY_THRESHOLD: SALARY_THRESHOLD,
+    BRACKETS_CURRENT: BRACKETS_CURRENT, BRACKETS_PROPOSED: BRACKETS_PROPOSED,
+    intOr: intOr, nonNeg: nonNeg,
+    ageRate: ageRate, ageRateLabel: ageRateLabel, inclLocalTxt: inclLocalTxt,
+    eligibility: eligibility, annuityLimit: annuityLimit, limitRate: limitRate,
+    annuityReceived: annuityReceived, withdrawAlloc: withdrawAlloc, accountCalc: accountCalc,
+    capVerdict: capVerdict, pensionDeduction: pensionDeduction,
+    bracketOf: bracketOf, incomeTax: incomeTax, comprehensiveCompare: comprehensiveCompare,
+    surrenderCalc: surrenderCalc, creditCalc: creditCalc, computeAll: computeAll
+  };
+})(typeof globalThis !== 'undefined' ? globalThis : this);
+/* ==CALC-CORE-END== */
+</script>
+<script>
+(function () {
+  'use strict';
+  var Core = window.CalcBomPensionCore;
+  var $ = function (id) { return document.getElementById(id); };
+
+  function won(n) {
+    var v = Math.round(Number(n) || 0);
+    if (v < 0) return '−' + Math.abs(v).toLocaleString('ko-KR') + '원';
+    return v.toLocaleString('ko-KR') + '원';
+  }
+  function signedWon(n) {
+    var v = Math.round(Number(n) || 0);
+    if (v > 0) return '+' + v.toLocaleString('ko-KR') + '원';
+    if (v < 0) return '−' + Math.abs(v).toLocaleString('ko-KR') + '원';
+    return '0원';
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function stat(s, v) { return '<div class="stat"><span class="s">' + s + '</span><b>' + v + '</b></div>'; }
+  function pct1(ratePct) { return (ratePct * 11 / 10).toFixed(1) + '%'; }
+
+  function svgBars(title, rows) {
+    var W = 360, top = 26, rowH = 44;
+    var H = top + rows.length * rowH + 4;
+    var maxV = 1, i;
+    for (i = 0; i < rows.length; i++) { if (rows[i].value > maxV) maxV = rows[i].value; }
+    var s = '<svg class="chart" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(title) + '" preserveAspectRatio="xMidYMid meet">';
+    s += '<text x="0" y="14" class="ch-t">' + esc(title) + '</text>';
+    for (i = 0; i < rows.length; i++) {
+      var r = rows[i], y = top + i * rowH;
+      var w = r.value > 0 ? Math.max(4, Math.round((W - 2) * r.value / maxV)) : 0;
+      s += '<text x="0" y="' + (y + 11) + '" class="ch-l">' + esc(r.label) + '</text>';
+      s += '<text x="' + W + '" y="' + (y + 11) + '" text-anchor="end" class="ch-v">' + esc(r.valueText) + '</text>';
+      s += '<rect x="0" y="' + (y + 17) + '" width="' + W + '" height="16" rx="4" class="ch-bg"/>';
+      if (w > 0) s += '<rect x="0" y="' + (y + 17) + '" width="' + w + '" height="16" rx="4" fill="' + r.color + '"/>';
+    }
+    s += '</svg>';
+    return s;
+  }
+
+  function readInputs() {
+    return {
+      salary: $('salary').value, penPay: $('penPay').value, irpPay: $('irpPay').value, isaAmt: $('isaAmt').value,
+      age: $('age').value, years: $('years').value, opened: $('opened').value, yearNo: $('yearNo').value,
+      term: $('term').checked ? 'Y' : 'N',
+      bal: $('bal').value, exempt: $('exempt').value, principal: $('principal').value, deferred: $('deferred').value,
+      deferredRate: $('deferredRate').value, actualYear: $('actualYear').value, withdraw: $('withdraw').value,
+      otherIncome: $('otherIncome').value, deduction: $('deduction').value, taxCredit: $('taxCredit').value,
+      exitPrincipal: $('exitPrincipal').value, exitGain: $('exitGain').value
+    };
+  }
+
+  function renderCredit(c) {
+    var el = $('result1');
+    var high = c.rate === Core.CREDIT_RATE_HIGH;
+    var h = '';
+    h += '<div class="typehead"><span class="badge ' + (high ? 'pref' : 'gen') + '">공제율 ' + (c.rate_total_bp10 / 10).toFixed(1) + '%</span>'
+      + '<span class="label">' + (high ? '총급여 5,500만 원 이하 — 국세 15% + 지방 1.5%' : '총급여 5,500만 원 초과 — 국세 12% + 지방 1.2%') + '</span></div>';
+    h += '<div class="typebig">예상 세액공제 환급액 ' + won(c.credit_total) + '</div>';
+    h += '<div class="kpis">'
+      + '<div class="kpi main"><div class="k">예상 환급액 (국세+지방)</div><div class="v">' + won(c.credit_total) + '</div></div>'
+      + '<div class="kpi"><div class="k">공제대상 납입액</div><div class="v">' + won(c.base) + '</div></div>'
+      + '<div class="kpi"><div class="k">합산 공제한도</div><div class="v">' + won(c.total_cap) + '</div></div>'
+      + '<div class="kpi"><div class="k">납입 대비 환급률</div><div class="v">' + (c.yield_bp / 100).toFixed(2) + '%</div></div>'
+      + '</div>';
+    h += stat('총급여 (연)', won(c.salary))
+      + stat('연금저축 공제대상 (납입 ' + won(c.pen) + ')', won(c.pen_base))
+      + stat('IRP·DC 공제대상 (납입 ' + won(c.irp) + ')', won(c.irp_base))
+      + stat('ISA 만기 전환 추가한도', won(c.isa_extra))
+      + stat('국세 세액공제 (' + c.rate + '%)', won(c.credit_nat))
+      + stat('지방소득세 (국세의 10%)', won(c.credit_loc))
+      + stat('한도 초과로 공제 제외된 납입액', won(c.over));
+    if (!c.salary_ok) {
+      h += '<div class="warnbox">총급여가 5,500만 원을 넘어 공제율 13.2%(국세 12% + 지방 1.2%)를 적용했습니다. 종합소득금액이 4,500만 원을 넘는 경우도 같습니다.</div>';
+    }
+    if (c.over > 0) {
+      h += '<div class="warnbox">한도를 넘는 납입액 ' + won(c.over) + '은(는) 세액공제 대상이 아닙니다. 연금저축은 연 600만 원, 연금저축+IRP·DC 합산은 연 900만 원(ISA 만기 전환 시 최대 1,200만 원)까지입니다.</div>';
+    }
+    if (c.over_contrib_cap) {
+      h += '<div class="warnbox">연금계좌 납입한도(연 1,800만 원)를 넘었습니다. 초과 납입분은 세액공제 대상이 아니며 환급·추징될 수 있습니다.</div>';
+    }
+    h += '<p class="note">※ 연금저축 600만 원 · 연금저축+IRP·DC 합산 900만 원 · ISA 만기 전환 추가한도 = 전환금액의 10%(최대 300만 원) · 총급여 5,500만 원 이하 16.5%, 초과 13.2%(지방소득세 포함) · 소득세법 §59조의3. ISA 전환 추가한도는 2027년부터 직전 2개 과세기간에 적용한 금액의 합계를 뺍니다.</p>';
+    el.innerHTML = h;
+  }
+
+  function renderAcct(a) {
+    var el = $('result2');
+    var ok = a.elig === 'Y';
+    var limitTxt = (typeof a.limit === 'number') ? won(a.limit) : a.limit;
+    var rateTxt = pct1(a.rate);
+    var age = Core.intOr($('age').value, 0);
+    var term = $('term').checked;
+    var rateName = term ? '종신계약' : (age < 70 ? '70세 미만' : (age < 80 ? '70~79세' : '80세 이상'));
+    var S = a.alloc.taxable_received;
+    var h = '';
+    h += '<div class="typehead"><span class="badge ' + (ok ? 'pref' : 'block') + '">' + (ok ? '연금수령 요건 충족' : '연금수령 요건 미충족') + '</span>'
+      + '<span class="label">' + (ok ? '55세 이상 · 가입 5년 경과(또는 이연퇴직) · 개시 신청' : '55세 이상·가입 5년 경과·개시 신청 중 미충족 → 전액 연금외수령') + '</span></div>';
+    if (ok) {
+      h += '<div class="kpis">'
+        + '<div class="kpi main"><div class="k">연금수령한도' + (typeof a.limit === 'number' ? ' (' + Core.intOr($('yearNo').value, 0) + '년차)' : '') + '</div><div class="v">' + limitTxt + '</div></div>'
+        + '<div class="kpi"><div class="k">연금소득세 (' + rateTxt + ')</div><div class="v">' + won(a.withheld) + '</div></div>'
+        + '<div class="kpi"><div class="k">연금 실수령액</div><div class="v">' + won(a.net_received) + '</div></div>'
+        + '<div class="kpi"><div class="k">과세대상 연금수령액</div><div class="v">' + won(S) + '</div></div>'
+        + '</div>';
+    } else {
+      h += '<div class="kpis">'
+        + '<div class="kpi main"><div class="k">연금수령 요건</div><div class="v">미충족</div></div>'
+        + '<div class="kpi"><div class="k">연금외 기타소득세 (16.5%)</div><div class="v">' + won(a.out_withheld) + '</div></div>'
+        + '<div class="kpi"><div class="k">연금외 실수령액</div><div class="v">' + won(a.net_outside) + '</div></div>'
+        + '<div class="kpi"><div class="k">과세대상 연금수령액</div><div class="v">' + won(S) + '</div></div>'
+        + '</div>';
+    }
+    h += stat('계좌 평가액', won(Core.nonNeg($('bal').value)))
+      + stat('운용수익 (평가액 − 과세제외 − 이연퇴직 − 세액공제 원금)', won(a.gain))
+      + stat('연금수령한도' + (typeof a.limit === 'number' && a.limit_rate ? ' (평가액의 ' + (a.limit_rate * 100).toFixed(2) + '%)' : ''), limitTxt)
+      + stat('연간 인출액', won(Core.nonNeg($('withdraw').value)))
+      + stat('한도 내 연금수령분', won(a.received))
+      + stat('한도 초과 연금외수령분', won(a.outside))
+      + stat('과세대상 연금수령액 (세액공제 원금·운용수익)', won(S))
+      + stat('적용 연금소득세율', rateTxt + ' — ' + rateName)
+      + stat('국세 (연금소득세)', won(a.nat))
+      + stat('지방소득세', won(a.loc))
+      + stat('원천징수 합계', won(a.withheld));
+    if (a.small_exempt) h += stat('소액부징수 (1,000원 미만)', '적용 — 징수 0원');
+    if (a.outside > 0) {
+      h += stat('연금외수령 과세대상 (세액공제 원금·운용수익)', won(a.alloc.taxable_outside))
+        + stat('연금외 기타소득세 16.5%', won(a.out_withheld));
+      if (a.out_small_exempt) h += stat('연금외 소액부징수', '적용 — 징수 0원');
+    }
+    if (Core.nonNeg($('deferred').value) > 0) {
+      h += stat('이연퇴직 연금수령분 세금 (' + a.factor + '% 계수)', won(a.def_tax_received))
+        + stat('이연퇴직 연금외수령분 세금', won(a.def_tax_outside));
+    }
+    if (S > Core.CAP_1500) {
+      h += '<div class="warnbox"><b>1,500만 원 판정: 초과</b> — 과세대상 연금수령액 ' + won(S) + '. 전액에 대해 종합과세 또는 16.5% 분리과세를 선택합니다(아래 3번에서 비교).</div>';
+    } else if (ok) {
+      h += '<div class="okbox"><b>1,500만 원 판정: 이하</b> — 과세대상 연금수령액 ' + won(S) + '. 분리과세(원천징수로 종결)이며, 원하면 종합과세를 선택할 수 있습니다(아래 3번).</div>';
+    }
+    for (var i = 0; i < a.warn.length; i++) {
+      h += '<div class="warnbox">' + esc(a.warn[i]) + '</div>';
+    }
+    h += '<p class="note">※ 연금수령한도 = 연초 평가액 ÷ (11 − 연금수령연차) × 120%, 원 단위 버림 · 인출 순서: 과세제외 → 이연퇴직 → 과세대상 원금 → 운용수익 · 국세를 원 단위로 버린 뒤 지방소득세 10%를 같은 방식으로 계산합니다.</p>';
+    el.innerHTML = h;
+  }
+
+  function renderCompare(a, cm) {
+    var el = $('result3');
+    var S = a.alloc.taxable_received;
+    if (S <= 0) {
+      el.innerHTML = '<p class="note">과세대상 연금수령액이 0원이면(이연퇴직소득 인출·연금수령 요건 미충족 등) 종합과세·16.5% 분리과세 비교 대상이 없습니다. 2번에서 나이·연차·평가액·인출액을 조정해 보세요.</p>';
+      return;
+    }
+    var better = cm.better;
+    var other = Core.nonNeg($('otherIncome').value);
+    var ded = Core.nonNeg($('deduction').value);
+    var h = '';
+    h += '<div class="typehead"><span class="badge ' + (better === '종합과세' ? 'pref' : 'local') + '">유리한 선택</span>'
+      + '<span class="label">과세대상 연금수령액 ' + won(S) + (S > Core.CAP_1500 ? ' — 1,500만 원 초과' : ' — 1,500만 원 이하') + '</span></div>';
+    h += '<div class="typebig">' + esc(better) + '가 ' + won(cm.saving) + ' 유리</div>';
+    h += '<div class="kpis">'
+      + '<div class="kpi main"><div class="k">종합과세 시 증분 세액</div><div class="v">' + won(cm.inc_a) + '</div></div>'
+      + '<div class="kpi"><div class="k">16.5% 분리과세</div><div class="v">' + won(cm.inc_b) + '</div></div>'
+      + '<div class="kpi"><div class="k">절감액</div><div class="v">' + won(cm.saving) + '</div></div>'
+      + '<div class="kpi"><div class="k">정산 (' + (cm.settle >= 0 ? '추가납부' : '환급') + ')</div><div class="v">' + won(Math.abs(cm.settle)) + '</div></div>'
+      + '</div>';
+    h += svgBars('종합과세 vs 16.5% 분리과세 (지방세 포함)', [
+      { label: '종합과세 증분', value: cm.inc_a, valueText: won(cm.inc_a), color: '#1c5c96' },
+      { label: '16.5% 분리과세', value: cm.inc_b, valueText: won(cm.inc_b), color: '#0f8f7f' }
+    ]);
+    h += stat('연금소득공제 (§47의2)', won(cm.pen_ded))
+      + stat('연금소득금액 (연금수령액 − 연금소득공제)', won(cm.pen_income))
+      + stat('다른 종합소득금액', won(other))
+      + stat('소득공제 합계', won(ded))
+      + stat('과세표준 (연금 합산)', won(cm.base_all))
+      + stat('종합 산출세액', won(cm.tax_all))
+      + stat('세액공제·감면 반영 결정세액', won(cm.det_all))
+      + stat('종합 총세액 (지방 포함)', won(cm.total_all))
+      + stat('연금 제외 기준 총세액', won(cm.total0))
+      + stat('종합과세 증분 (지방 포함)', won(cm.inc_a))
+      + stat('16.5% 분리과세 국세 (15%)', won(cm.b_nat))
+      + stat('16.5% 분리과세 지방세 (1.5%)', won(cm.b_loc))
+      + stat('16.5% 분리과세 합계', won(cm.inc_b))
+      + stat('기납부 원천징수 (2번 결과)', won(a.withheld))
+      + stat('정산 (유리한 세액 − 기납부)', signedWon(cm.settle));
+    if (S > Core.CAP_1500) {
+      h += '<div class="warnbox">1,500만 원을 넘었습니다. 과세대상 연금수령액 전액에 대해 종합과세와 16.5% 분리과세 중 유리한 방법을 고르고 다음 해 5월 확정신고에서 정산합니다. 공적연금과 이연퇴직소득 연금수령분은 1,500만 원 합계에서 뺍니다.</div>';
+    } else {
+      h += '<div class="okbox">1,500만 원 이하입니다. 종합과세를 선택하지 않으면 나이별 세율 원천징수(분리과세)로 종결됩니다. 위 비교는 선택적 종합과세(소득세법 §64조의4)를 골랐을 때의 값입니다.</div>';
+    }
+    h += '<p class="note">※ 종합과세 증분 = (연금소득을 합산한 종합소득세 총세액 − 연금 제외 총세액), 지방소득세 포함 · 정산 = 유리한 세액 − 기납부 원천징수(양수면 추가납부, 음수면 환급) · 다른 소득의 원천징수·기납부세액은 반영하지 않습니다.</p>';
+    el.innerHTML = h;
+  }
+
+  function renderExit(c, a, ex) {
+    var el = $('result4');
+    var rateTxt = pct1(a.rate);
+    var h = '';
+    h += '<div class="typehead"><span class="badge ' + (ex.pension_diff > 0 ? 'pref' : 'none') + '">연금수령이 ' + won(ex.pension_diff) + ' 유리</span>'
+      + '<span class="label">중도해지 16.5% vs 연금수령 ' + rateTxt + ' · 내 세액공제율 ' + (c.rate_total_bp10 / 10).toFixed(1) + '%</span></div>';
+    h += '<div class="kpis">'
+      + '<div class="kpi main"><div class="k">중도해지 세금 (16.5%)</div><div class="v">' + won(ex.exit_tax) + '</div></div>'
+      + '<div class="kpi"><div class="k">연금수령 세금 (' + rateTxt + ')</div><div class="v">' + won(ex.pension_tax) + '</div></div>'
+      + '<div class="kpi"><div class="k">해지 vs 연금수령 차이</div><div class="v">' + won(ex.pension_diff) + '</div></div>'
+      + '<div class="kpi"><div class="k">해지 순효과 (환급 − 세금)</div><div class="v">' + signedWon(ex.net) + '</div></div>'
+      + '</div>';
+    h += svgBars('세액공제 환급액 · 중도해지 세금 · 연금수령 세금', [
+      { label: '세액공제 환급액', value: ex.credit, valueText: won(ex.credit), color: '#1c5c96' },
+      { label: '중도해지 16.5%', value: ex.exit_tax, valueText: won(ex.exit_tax), color: '#c2410c' },
+      { label: '연금수령 ' + rateTxt, value: ex.pension_tax, valueText: won(ex.pension_tax), color: '#0f8f7f' }
+    ]);
+    h += stat('과세대상 (세액공제 받은 원금 + 운용수익)', won(ex.base))
+      + stat('중도해지 국세 (15%)', won(ex.nat))
+      + stat('지방소득세 (1.5%)', won(ex.loc))
+      + stat('중도해지 기타소득세 합계 (16.5%)', won(ex.exit_tax))
+      + stat('누적 세액공제 환급액 (' + (c.rate_total_bp10 / 10).toFixed(1) + '%)', won(ex.credit))
+      + stat('해지 순효과 (환급 − 해지세)', signedWon(ex.net))
+      + stat('손익분기 운용수익', won(ex.be_gain))
+      + stat('손익분기 수익률', ex.be_rate === null ? '—' : (ex.be_rate * 100).toFixed(2) + '%')
+      + stat('연금수령 시 세금 (' + rateTxt + ')', won(ex.pension_tax))
+      + stat('해지 대비 연금수령 절세 차이', won(ex.pension_diff));
+    if (ex.net < 0) {
+      h += '<div class="warnbox">중도해지하면 세액공제로 받은 금액보다 세금이 ' + won(-ex.net) + ' 더 나옵니다(순효과 ' + signedWon(ex.net) + '). 세액공제를 16.5%(지방 포함) 받았다면 운용수익 0원일 때 본전이고, 수익이 나면 그 수익에 16.5%를 냅니다. 13.2%만 받았다면 운용수익이 원금의 20% 이상이어야 본전입니다.</div>';
+    } else if (ex.base > 0) {
+      h += '<div class="okbox">해지해도 세액공제로 받은 금액 이상을 돌려받는 경우입니다(순효과 ' + signedWon(ex.net) + '). 다만 연금수령하면 세금이 ' + won(ex.pension_tax) + '로 더 적습니다.</div>';
+    }
+    h += '<p class="note">※ 중도해지·연금외수령 과세대상 = 세액공제 받은 납입원금 + 운용수익 · 기타소득세 16.5%(국세 15% + 지방 1.5%) · 연금수령 세금은 나이별 연금소득세율(지방 포함)로 전액 연금수령한다고 가정한 단순 비교입니다 · 소액부징수(1,000원 미만)는 반영하지 않았습니다.</p>';
+    el.innerHTML = h;
+  }
+
+  function buildSummary(r) {
+    var c = r.credit, a = r.acct, cm = r.compare, ex = r.exit;
+    var lines = [];
+    lines.push('[2027 연금저축·IRP 계산 결과 — 계산해봄]');
+    lines.push('· 세액공제: 공제대상 ' + won(c.base) + ' → 예상 환급액 ' + won(c.credit_total) + ' (' + (c.rate_total_bp10 / 10).toFixed(1) + '%)');
+    lines.push('· 연금수령한도: ' + ((typeof a.limit === 'number') ? won(a.limit) : a.limit) + ' · 연금수령분 ' + won(a.received) + ' · 연금소득세 ' + won(a.withheld) + ' · 실수령 ' + won(a.net_received));
+    if (a.outside > 0) lines.push('· 연금외수령 ' + won(a.outside) + ' · 기타소득세 16.5% ' + won(a.out_withheld));
+    lines.push('· 1,500만 원 판정: ' + (r.S > Core.CAP_1500 ? '초과 — 종합과세 원칙 · 16.5% 분리 선택 가능' : '이하 — 분리과세(원천징수 종결)'));
+    if (r.S > 0) {
+      lines.push('· 종합과세 ' + won(cm.inc_a) + ' vs 16.5% 분리 ' + won(cm.inc_b) + ' → ' + cm.better + ' 유리 (절감 ' + won(cm.saving) + ', 정산 ' + (cm.settle >= 0 ? '추가납부 ' : '환급 ') + won(Math.abs(cm.settle)) + ')');
+    }
+    lines.push('· 중도해지 세금 ' + won(ex.exit_tax) + ' vs 연금수령 세금 ' + won(ex.pension_tax) + ' → 차이 ' + won(ex.pension_diff) + ' (해지 순효과 ' + signedWon(ex.net) + ')');
+    lines.push('※ 참고용 모의계산 · 2026.12.31 기준 · https://cranbeldor.github.io/pension-irp-2027/');
+    return lines.join('\n');
+  }
+
+  var lastRes = null;
+  function calc() {
+    var res = Core.computeAll(readInputs());
+    lastRes = res;
+    renderCredit(res.credit);
+    renderAcct(res.acct);
+    renderCompare(res.acct, res.compare);
+    renderExit(res.credit, res.acct, res.exit);
+    $('summaryBox').textContent = buildSummary(res);
+  }
+
+  function copySummary() {
+    var txt = buildSummary(lastRes || Core.computeAll(readInputs()));
+    var st = $('copyStatus');
+    var ok = false;
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = txt;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, txt.length);
+      ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (e) { ok = false; }
+    if (ok) { st.textContent = '복사됨 ✓'; return; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () {
+        st.textContent = '복사됨 ✓';
+      }, function () {
+        st.textContent = '복사하지 못했습니다. 결과 요약을 직접 선택해 복사해 주세요.';
+      });
+      return;
+    }
+    st.textContent = '복사하지 못했습니다. 결과 요약을 직접 선택해 복사해 주세요.';
+  }
+
+  function setVal(id, v) { $(id).value = v; }
+  function setChk(id, b) { $(id).checked = !!b; }
+
+  function demoA() {
+    setVal('salary', '45000000'); setVal('penPay', '4000000'); setVal('irpPay', '3000000'); setVal('isaAmt', '0');
+    setVal('age', '60'); setVal('years', '12'); setVal('opened', 'Y'); setVal('yearNo', '3'); setChk('term', false);
+    setVal('bal', '300000000'); setVal('exempt', '0'); setVal('principal', '200000000'); setVal('deferred', '0');
+    setVal('deferredRate', '0'); setVal('actualYear', '1'); setVal('withdraw', '24000000');
+    setVal('otherIncome', '0'); setVal('deduction', '0'); setVal('taxCredit', '0');
+    setVal('exitPrincipal', '30000000'); setVal('exitGain', '5000000');
+    calc();
+  }
+  function demoB() {
+    setVal('salary', '40000000'); setVal('penPay', '6000000'); setVal('irpPay', '4000000'); setVal('isaAmt', '0');
+    setVal('age', '58'); setVal('years', '6'); setVal('opened', 'Y'); setVal('yearNo', '1'); setChk('term', false);
+    setVal('bal', '65000000'); setVal('exempt', '0'); setVal('principal', '10000000'); setVal('deferred', '50000000');
+    setVal('deferredRate', '6.6'); setVal('actualYear', '1'); setVal('withdraw', '20000000');
+    setVal('otherIncome', '30000000'); setVal('deduction', '5000000'); setVal('taxCredit', '0');
+    setVal('exitPrincipal', '10000000'); setVal('exitGain', '1000000');
+    calc();
+  }
+
+  $('btnCalc').addEventListener('click', calc);
+  $('btnDemoA').addEventListener('click', demoA);
+  $('btnDemoB').addEventListener('click', demoB);
+  $('btnReset').addEventListener('click', demoA);
+  $('btnCopy').addEventListener('click', copySummary);
+  var inputs = document.querySelectorAll('input, select');
+  for (var k = 0; k < inputs.length; k++) {
+    inputs[k].addEventListener('change', calc);
+  }
+
+  calc();
+})();
+</script>
+</body>
+</html>
