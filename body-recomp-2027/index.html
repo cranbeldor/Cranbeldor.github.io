@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>체지방률·목표 기간별 다이어트 칼로리 & 홈트 루틴 계산기 (100일·180일 플랜) | 계산해봄</title>
+<meta name="description" content="키·체중·체지방률·나이·성별·활동량·목표 체지방률·남은 기간을 넣으면 Katch-McArdle·Mifflin-St Jeor BMR과 TDEE, 지방량·제지방량, 목표까지 빼야 할 지방과 하루 필요 적자, 현실 달성 가능 신호등, 단백질 권장량, 주 3회 맨몸 홈트 5동작 루틴·걷기·결손 대비 10분 미니 루틴, 90초/5초 휴식 타이머까지 무료로 계산합니다.">
+<meta name="theme-color" content="#123a63">
+<meta name="keywords" content="다이어트 칼로리 계산기, 체지방률 계산기, 목표 체지방률 계산기, 100일 다이어트, 180일 다이어트, 홈트 루틴 계산기, 기초대사량 계산기, Katch-McArdle, Mifflin-St Jeor, TDEE 계산기, 하루 적자 칼로리, 단백질 권장량 계산기, 체지방 감량 기간, 맨몸 운동 루틴, 90초 타이머, 10분 미니 루틴, 걷기 칼로리, 2027 다이어트 계산기">
+<meta name="author" content="계산해봄">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="naver-site-verification" content="a1fa47b4f48c183cfce4399f5d0ff42ca47b0bed" />
+<link rel="canonical" href="https://cranbeldor.github.io/body-recomp-2027/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="계산해봄 - 2027 제도변경 무료 계산기">
+<meta property="og:title" content="체지방률·목표 기간별 다이어트 칼로리 & 홈트 루틴 계산기">
+<meta property="og:description" content="182cm·83kg·체지방 35%·34세 남성이 100일 동안 27%까지 가려면 하루 약 700kcal 적자 — BMR·TDEE·단백질·주 3회 홈트·걷기·10분 미니 루틴·90초 타이머를 무료로 계산합니다.">
+<meta property="og:url" content="https://cranbeldor.github.io/body-recomp-2027/">
+<meta property="og:image" content="https://cranbeldor.github.io/og/og-body-recomp-2027.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="계산해봄 — 체지방률·목표 기간별 다이어트 칼로리 &amp; 홈트 루틴 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="체지방률·목표 기간별 다이어트 칼로리 & 홈트 루틴 계산기">
+<meta name="twitter:description" content="182cm·83kg·체지방 35%·34세 남성이 100일 동안 27%까지 가려면 하루 약 700kcal 적자 — BMR·TDEE·단백질·주 3회 홈트·걷기·10분 미니 루틴·90초 타이머를 무료로 계산합니다.">
+<meta name="twitter:image" content="https://cranbeldor.github.io/og/og-body-recomp-2027.png">
+<meta name="twitter:image:alt" content="계산해봄 — 체지방률·목표 기간별 다이어트 칼로리 &amp; 홈트 루틴 계산기">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23123a63'/%3E%3Cpath d='M9 10h14v4H9zm0 7h4v5H9zm5 0h4v5h-4zm5 0h4v5h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "체지방률·목표 기간별 다이어트 칼로리 & 홈트 루틴 계산기 (계산해봄)",
+  "url": "https://cranbeldor.github.io/body-recomp-2027/",
+  "description": "키·체중·체지방률·나이·성별·활동량·목표 체지방률·남은 기간을 넣으면 Katch-McArdle·Mifflin-St Jeor BMR과 TDEE, 지방량·제지방량, 필요 일일 적자, 현실 달성 가능 신호등, 단백질 권장량, 주 3회 맨몸 홈트 5동작 루틴·걷기·결손 대비 10분 미니 루틴, 90초/5초 타이머까지 계산합니다.",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "datePublished": "2027-01-02",
+  "dateModified": "2027-01-02",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "featureList": [
+    "입력: 성별·나이·키·체중·체지방률·목표 체지방률·남은 기간(7~730일)·활동량·BMR 공식·걷기 횟수·시간·홈트 수준",
+    "BMR: Mifflin-St Jeor(1990) · Katch-McArdle(제지방량) · 두 공식 평균, TDEE = BMR × 활동계수(1.2~1.9)",
+    "체성분: 지방량·제지방량·BMI, 제지방량 유지 가정 목표 체중·목표 지방량, 감량 필요 지방 kg·kcal(1kg=7,700kcal)",
+    "필요 일일 적자와 주당 페이스(kg/주·체중 %/주), 🟢🟡🔴 신호등, 권장 최소·표준 기간, 기간 내 도달 가능 체지방률 범위",
+    "운동·걷기 분담: 홈트(입문 2바퀴·기본 3바퀴·고급 4바퀴)와 빠른 걷기(MET 4.3) 소모 칼로리 → 식사로 채울 적자·권장 섭취·단백질 1.6~2.2g/kg",
+    "기간별 4단계 홈트 플랜(적응→기본→루틴 완성→심화·재측정), 주간 스케줄, 결손 대비 10분 미니 루틴, 90초/5초 타이머(알림음)"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "계산해봄",
+    "url": "https://cranbeldor.github.io/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "계산해봄",
+      "item": "https://cranbeldor.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "체지방률·목표 기간별 다이어트 칼로리 & 홈트 루틴 계산기",
+      "item": "https://cranbeldor.github.io/body-recomp-2027/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "체지방률로 다이어트 칼로리는 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "체중과 체지방률로 지방량(체중×체지방률)과 제지방량(체중−지방량)을 먼저 구합니다. 기초대사량(BMR)은 Mifflin-St Jeor(10×체중+6.25×키−5×나이+남 5·여 −161) 또는 Katch-McArdle(370+21.6×제지방량)로 계산하고 여기에 활동계수(1.2~1.9)를 곱해 하루 소비 칼로리(TDEE)를 구합니다. 목표 체지방률까지 빼야 할 지방량은 제지방량이 그대로 유지된다고 가정해 ‘현재 체중 − 제지방량÷(1−목표 체지방률)’로 계산하고, 1kg 지방≈7,700kcal로 환산해 남은 기간으로 나눈 값이 하루 필요 적자입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Katch-McArdle과 Mifflin-St Jeor BMR은 어떻게 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mifflin-St Jeor는 체중·키·나이·성별로 기초대사량을 추정하는 공식으로 일반 성인과 체지방이 많은 사람에게 널리 쓰이며, Katch-McArdle은 제지방량을 알 때 쓰는 공식으로 근육량이 많거나 체지방률이 낮은 사람에게서 상대적으로 유용합니다. 두 값이 다르면 범위로 보고, 체지방률 측정 오차(가정용 체성분계 ±3~5%p)를 감안하세요. 이 계산기는 두 BMR을 모두 보여주고 TDEE 계산에 쓸 공식을 고를 수 있습니다(기본 Mifflin-St Jeor)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "TDEE(하루 소비 칼로리)는 어떻게 구하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TDEE = BMR × 활동계수입니다. 계수는 좌식 1.2, 가벼운 활동(주 1~3회 운동) 1.375, 중간 활동(주 3~5회) 1.55, 활발한 활동(주 6~7회) 1.725, 매우 활발(육체 노동·하루 2회 훈련) 1.9입니다. 예를 들어 182cm·83kg·체지방률 35%·만 34세 남성의 Mifflin BMR 1,803kcal에 1.375를 곱하면 TDEE는 약 2,478kcal입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "182cm·83kg·체지방 35% 남성이 100일 동안 27%까지 가려면 하루 얼마를 적자로 만들어야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "제지방량 53.95kg을 유지한다고 볼 때 27% 목표 체중은 73.90kg이고, 빼야 할 지방은 9.10kg(약 70,038kcal)입니다. 100일이면 하루 약 700kcal 적자로, 주당 0.64kg(체중의 0.77%/주) 페이스입니다. 이는 표준(0.5~0.75%/주)보다 약간 빠른 🟡 ‘빠듯’ 구간이며, 권장 최소 기간 77일·표준 기간 154일입니다. 홈트 주 3회(2바퀴 145kcal)와 걷기 주 5회 30분(187kcal)으로 하루 평균 약 196kcal를 채우면 식사 적자는 약 505kcal, 권장 섭취는 약 1,974kcal·단백질 133~183g입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "신호등(🟢🟡🔴)은 어떤 기준인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "주당 감량 속도와 하루 필요 적자로 판정합니다. 🟢 여유는 주 0.25% 미만, 🟢 가능은 주 0.25~0.75%·적자 750kcal 이하, 🟡 빠듯은 주 0.75~1.0% 또는 적자 750~1,000kcal, 🔴 비현실은 주 1.0% 초과 또는 적자 1,000kcal 초과입니다. 목표 체지방률이 남성 5%·여성 13% 미만이면 🔴 위험으로 표시하고, 운동·걷기로 채운 뒤 식사 섭취가 권장 하한(남 1,500·여 1,200kcal 및 BMR)보다 낮아도 🟡로 내립니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "하루 적자를 전부 식단으로 줄여야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 필요 적자는 식사와 운동·걷기로 나눠 채우는 것이 유지에 유리합니다. 이 계산기는 홈트(주 3회)와 걷기(입력한 주 횟수·시간)의 MET 기반 소모 칼로리를 빼서 ‘식사로 채울 적자’와 ‘권장 섭취 칼로리’를 보여줍니다. 운동 칼로리 소모는 기기·강도에 따라 ±20% 차이가 나므로 참고값으로 보고, 식사는 권장 하한 아래로 내리지 마세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "단백질은 하루 얼마나 먹어야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "체중 1kg당 1.6~2.2g을 권장합니다(근력운동 병행·칼로리 적자 상황에서 제지방량 보존). 83kg이면 하루 133~183g, 532~732kcal입니다. 국제스포츠영양학회(ISSN) 입장문은 운동하는 사람에게 1.6g/kg 이상을 권고하고, 적자 중 근력 운동을 병행한 연구는 2.4g/kg 수준에서 제지방량 증가·지방 감소가 더 컸습니다. 신장질환이 있으면 전문의와 상의하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "홈트는 어떤 동작을 며칠에 몇 번 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "월·수·금 주 3회(최소 주 2회), 5동작을 쉬지 않고 이어서 1바퀴 → 90초 휴식 → 3바퀴(약 25분)입니다. ① 턱걸이(안 되면 의자 딛고 5초 네거티브 3~5회) ② 푸시업(무릎·인클라인 → 20개가 넘으면 발을 의자에) ③ 불가리안 스플릿 스쿼트(한쪽 10개) ④ 한 다리 브릿지(한쪽 12개) ⑤ 행잉 레그레이즈(10개). 시작 1~3주는 2바퀴·변형 동작으로 적응하고, 세트는 ‘한두 개만 더 하면 자세가 무너지겠다’는 지점에서 끝냅니다. 20개가 넘어가면 개수 대신 난이도를 올립니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "90초·5초 타이머는 어떻게 쓰나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "‘90초 라운드 휴식’은 1바퀴(5동작)를 마친 뒤 다음 바퀴 전에 누르는 타이머이고 0초가 되면 알림음이 납니다. ‘5초 카운트다운’은 다음 동작 시작 전 준비 신호용입니다. 정지 버튼으로 언제든 멈출 수 있으며, 입력값과 타이머는 브라우저 안에서만 동작하고 서버로 전송되지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "운동을 1~2회 빠졌을 때는 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "주 2회를 합격선으로 봅니다. 주 3회 중 1~2회를 놓쳤으면 남은 날에 몰아넣지 말고 48시간 간격을 지켜 주 2회(예: 월·금)를 채우세요. 주 1회만 했으면 주말에 10분 미니 루틴(푸시업 2세트·스플릿 스쿼트 2세트·글루트 브릿지 2세트·데드버그 2세트, 휴식 60초)을 하세요. 2주 연속 1회 이하면 계획을 주 2회로 낮춰서라도 계속하는 것이 0회보다 낫습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "100일·180일 플랜은 어떻게 달라지나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "같은 4단계(적응 → 기본 진입 → 루틴 완성 → 심화·재측정)를 남은 기간 주 수에 맞춰 배분합니다. 100일(약 15주)은 3·3·5·4주, 180일(약 26주)은 4·5·8·9주로 나뉘고, 기간이 길수록 적응·기본 구간이 길어져 주당 필요 적자와 감량 속도가 낮아집니다. 기간을 바꾸면 계산 결과의 신호등·필요 적자와 기간별 단계표가 바로 다시 계산됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "체중이 안 빠지거나 정체기가 오면요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2~3주 이상 체중·허리둘레 변화가 없으면 실제 섭취량(음료·간식 포함)을 1주일 기록해 보고, 걷기 횟수·시간을 늘리거나 식사 적자를 100~200kcal만 조정하세요. 생리 주기·수분·염분으로 며칠간 1~2kg 출렁일 수 있으니 주 평균으로 비교합니다. 수면 부족·스트레스는 식욕과 수분 저류에 영향을 줍니다. 체중이 급격히 빠지거나 어지럼·생리 중단 등이 있으면 즉시 멈추고 진료를 받으세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "여성·저체지방 경계는 어떻게 계산되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "여성의 필수 지방은 남성보다 높아, 목표 체지방률이 13% 미만이면 🔴 위험으로 표시합니다. 13~20%는 운동선수급 저체지방 범위로 ‘유지가 어려울 수 있음’ 주의 문구를 함께 보여줍니다. 남성도 목표가 5% 미만이면 🔴, 5~13%면 주의입니다. 저체지방 목표는 식단·운동 계획을 세우기 전에 전문가 상담을 권합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "이 계산기 결과만으로 실제 감량이 보장되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. BMR·MET 공식과 1kg 지방=7,700kcal 환산은 표준 추정치이며, 실제 소비 칼로리와 감량은 개인차·측정 오차·대사 적응에 따라 달라집니다. 이 계산기는 참고용 모의계산이고 의학적 진단·치료 조언이 아니며, 질환이나 복용 약이 있으면 의사·영양사와 상의하세요."
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#132340; --sub:#5d6b85; --line:#e2e8f2; --bg:#f3f6fb; --card:#ffffff;
+    --brand:#123a63; --brand2:#1c5c96; --accent:#0f8f7f; --soft:#eef3fa;
+    --ok:#0b7a5c; --okbg:#e8f6f1; --warnbg:#fff8ef; --warnline:#f0dcc4;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  [hidden]{display:none!important}
+  html,body{margin:0; padding:0}
+  body{
+    background:var(--bg); color:var(--ink); line-height:1.55;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:15px; -webkit-text-size-adjust:100%; word-break:keep-all;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 14px 56px}
+  header{padding:26px 0 6px}
+  .kicker{display:inline-block; margin:0 0 10px; padding:4px 10px; border-radius:999px;
+    background:#e3edf9; color:var(--brand2); font-size:12px; font-weight:700; letter-spacing:.02em}
+  h1{font-size:24px; line-height:1.3; margin:0 0 10px; letter-spacing:-.02em}
+  h1 small{display:block; font-size:14px; font-weight:600; color:var(--sub); margin-top:6px; letter-spacing:0}
+  .lead{margin:0 0 12px; color:#3d4a63; font-size:14px}
+  .answer{background:#e8f1fb; border:1px solid #cfe0f5; color:#173b62; border-radius:12px; padding:11px 13px; font-size:13px; line-height:1.6; margin:0 0 12px}
+  .answer b{font-weight:800}
+  .notice{
+    background:var(--warnbg); border:1px solid var(--warnline); color:#7a4a1d;
+    border-radius:12px; padding:11px 13px; font-size:12.5px; line-height:1.5; margin:0 0 14px;
+  }
+  .private{display:flex; gap:8px; align-items:flex-start; font-size:12.5px; color:var(--sub); margin:0 0 18px}
+  .private b{color:var(--ok)}
+  .dot{flex:0 0 auto; width:7px; height:7px; border-radius:50%; background:var(--ok); margin-top:7px}
+  section.card{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:18px 16px; margin:0 0 14px; box-shadow:0 1px 2px rgba(16,24,40,.03);
+  }
+  h2{font-size:17px; line-height:1.35; margin:0 0 4px; letter-spacing:-.01em}
+  .subh{font-size:13.5px; margin:16px 0 4px; color:var(--brand2); font-weight:800}
+  .step{display:flex; align-items:center; gap:9px; margin:0 0 2px}
+  .step .n{flex:0 0 auto; width:22px; height:22px; border-radius:50%; background:var(--brand); color:#fff;
+    font-size:12px; font-weight:800; display:inline-flex; align-items:center; justify-content:center}
+  .step-sub{font-size:12.5px; color:var(--sub); margin:4px 0 14px}
+  .grid{display:grid; grid-template-columns:1fr; gap:12px}
+  @media(min-width:620px){ .grid{grid-template-columns:1fr 1fr} .grid .full{grid-column:1/-1} }
+  .chkgrid{display:grid; grid-template-columns:1fr; gap:0; margin:2px 0 0}
+  @media(min-width:620px){ .chkgrid{grid-template-columns:1fr 1fr; column-gap:16px} }
+  .field{display:block}
+  .field > span{display:block; font-size:12.5px; font-weight:700; color:#33425c; margin:0 0 5px}
+  .field > span small{display:block; font-weight:500; font-size:11.5px; color:var(--sub); margin-top:2px}
+  input[type=text],input[type=number],input[type=date],select{
+    width:100%; border:1px solid #cdd7e6; border-radius:10px; padding:11px 12px;
+    font-size:16px; background:#fff; color:var(--ink); font-family:inherit;
+  }
+  input:focus,select:focus{outline:2px solid #9cc2ef; outline-offset:1px; border-color:var(--brand2)}
+  .chk{display:flex; align-items:flex-start; gap:8px; font-size:13px; padding:6px 0; color:#33425c}
+  .chk input{flex:0 0 auto; width:18px; height:18px; accent-color:var(--brand2); margin-top:2px}
+  .actions{display:flex; gap:8px; flex-wrap:wrap; margin-top:16px}
+  button{font-family:inherit; font-size:14px; font-weight:700; border-radius:10px; padding:12px 18px;
+    border:1px solid transparent; cursor:pointer}
+  .btn-main{background:var(--brand); color:#fff; flex:1 1 170px}
+  .btn-main:hover{background:#0e2f52}
+  .btn-ghost{background:#fff; border-color:#cdd7e6; color:var(--brand)}
+  .btn-ghost:hover{background:var(--soft)}
+  .btn-sm{padding:9px 14px; font-size:13px}
+  .badge{display:inline-flex; align-items:center; gap:6px; border-radius:999px; padding:5px 12px;
+    font-size:12.5px; font-weight:800; letter-spacing:-.01em}
+  .sig{padding:12px 14px; border-radius:12px; font-size:13.5px; line-height:1.55; margin:0 0 12px; font-weight:600}
+  .sig b{font-weight:800}
+  .sig.ok{background:var(--okbg); border:1px solid #bfe3d6; color:#0a5c45}
+  .sig.warn{background:var(--warnbg); border:1px solid var(--warnline); color:#7a4a1d}
+  .sig.bad{background:#fdeceb; border:1px solid #f5c2bd; color:#b3261e}
+  .sig.info{background:var(--soft); border:1px solid var(--line); color:#33425c}
+  .kpis{display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin:12px 0}
+  @media(min-width:620px){ .kpis{grid-template-columns:repeat(4,1fr)} }
+  .kpi{background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:11px 12px}
+  .kpi .k{font-size:11.5px; color:var(--sub); font-weight:700; line-height:1.35}
+  .kpi .v{font-size:16px; font-weight:800; letter-spacing:-.02em; margin-top:3px; word-break:keep-all}
+  .kpi.main{background:#0f2d4f; border-color:#0f2d4f; color:#fff}
+  .kpi.main .k{color:#a9c4e2}
+  .kpi.main .v{font-size:18px; color:#fff}
+  .stat{display:flex; justify-content:space-between; align-items:baseline; gap:10px; font-size:13.5px; padding:7px 0; border-bottom:1px dashed var(--line)}
+  .stat:last-of-type{border-bottom:none}
+  .stat b{font-weight:800; white-space:nowrap; flex:0 0 auto}
+  .stat .s{color:var(--sub); flex:1 1 auto; min-width:0}
+  .stat b.wrapv{white-space:normal; text-align:right}
+  .okt{color:var(--ok)} .ngt{color:#b3261e}
+  .tablewrap{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:8px 0 0; border:1px solid var(--line); border-radius:12px}
+  table{border-collapse:collapse; width:100%; min-width:540px; font-size:13px}
+  th,td{padding:9px 10px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap}
+  th:first-child,td:first-child{text-align:left}
+  thead th{background:var(--soft); font-size:12px; color:#33425c; font-weight:700}
+  tbody tr:last-child td{border-bottom:none}
+  tr.me td{background:#fff8e6; font-weight:800}
+  table.wrap{min-width:0; white-space:normal}
+  table.wrap th,table.wrap td{white-space:normal; vertical-align:top}
+  table.wrap td:first-child{width:26%}
+  table.fit{min-width:0}
+  table.fit th,table.fit td{white-space:normal; vertical-align:top}
+  #ex-phases td:first-child{width:20%}
+  #ex-schedule td:first-child{width:14%}
+  #ex-session th:last-child,#ex-session td:last-child{white-space:nowrap}
+  #ex-scenario{font-size:12.5px}
+  #ex-scenario td,#ex-scenario th{text-align:right; padding:8px 6px}
+  #ex-scenario td:first-child,#ex-scenario th:first-child{text-align:left}
+  .phasebox{background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:11px 13px; margin:8px 0 0; font-size:13px; color:#33425c}
+  .phasebox b.pn{color:var(--ink); font-size:13.5px}
+  .phasebox .pr{font-size:12px; color:var(--sub); margin:2px 0 4px}
+  .phasebox .ps{font-weight:800; color:var(--brand2)}
+  .scrollhint{font-size:11.5px; color:var(--sub); margin:6px 0 0}
+  @media (min-width:768px){ .scrollhint{display:none} }
+  .note{font-size:12px; color:var(--sub); margin:10px 0 0; line-height:1.5}
+  .err{background:#fdeceb; border:1px solid #f5c2bd; color:#b3261e; border-radius:10px; padding:10px 12px; font-size:13px}
+  .okbox{background:var(--okbg); border:1px solid #bfe3d6; color:#0a5c45; border-radius:10px; padding:10px 12px; font-size:13px; margin:8px 0 0}
+  .warnbox{background:var(--warnbg); border:1px solid var(--warnline); color:#7a4a1d; border-radius:10px; padding:10px 12px; font-size:13px; margin:8px 0 0}
+  ul.facts{margin:10px 0 0; padding-left:18px; font-size:13.5px; color:#33425c}
+  ul.facts li{margin:0 0 6px}
+  .srclist{margin:10px 0 0; padding-left:20px; font-size:12.5px; color:#33425c}
+  .srclist li{margin:0 0 6px; word-break:break-all}
+  .srclist a{color:var(--brand2)}
+  details{border:1px solid var(--line); border-radius:12px; padding:0 14px; margin:8px 0; background:#fff}
+  summary{cursor:pointer; font-weight:700; font-size:14px; padding:13px 0; list-style:none;
+    display:flex; justify-content:space-between; gap:10px; align-items:flex-start}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:'+'; color:var(--brand2); font-weight:800; flex:0 0 auto}
+  details[open] summary::after{content:'−'}
+  details p{margin:0; padding:0 0 13px; font-size:13.5px; color:#33425c}
+  .copyrow{display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:6px 0 0}
+  .copyok{font-size:12.5px; color:var(--ok); font-weight:700}
+  .summary{background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:11px 12px;
+    font-size:12.5px; line-height:1.65; white-space:pre-wrap; margin:12px 0 0; color:#33425c}
+  .timerbox{background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:16px 14px; text-align:center; margin:12px 0 0}
+  .timer-num{font-size:44px; font-weight:800; letter-spacing:-.02em; font-variant-numeric:tabular-nums; line-height:1.1}
+  .timerbar{height:8px; border-radius:999px; background:#dce6f3; overflow:hidden; margin:10px 0 12px}
+  .timerbar span{display:block; height:100%; width:0%; background:var(--accent); transition:width .2s linear}
+  .timerbtns{display:flex; gap:8px; flex-wrap:wrap; justify-content:center}
+  .timerbtns button{flex:0 1 auto}
+  .minibox{background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:12px 13px; font-size:13px; color:#33425c; margin:8px 0 0}
+  .minibox b{color:var(--ink)}
+  footer{margin-top:22px; border-top:1px solid var(--line); padding-top:16px}
+  .footnav{display:flex; flex-wrap:wrap; gap:6px 12px; font-size:12.5px; margin:0 0 12px}
+  .footnav a{color:var(--brand2); text-decoration:none}
+  .footnav a:hover{text-decoration:underline}
+  .partner{font-size:12.5px; color:#33425c; margin:0 0 12px; line-height:1.7}
+  .partner a{color:var(--brand2); font-weight:700; text-decoration:none}
+  .copy{font-size:11.5px; color:var(--sub); margin:10px 0 0}
+  @media (prefers-reduced-motion:no-preference){ html{scroll-behavior:smooth} }
+  @media (max-width:560px){
+    .stat{font-size:12.5px}
+    .timer-num{font-size:40px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="kicker">2027 다이어트·홈트 무료 계산기 · 계산해봄</span>
+    <h1>체지방률·목표 기간별 다이어트 칼로리 &amp; 홈트 루틴 계산기
+      <small>100일·180일 플랜 · Katch-McArdle/Mifflin BMR · TDEE · 단백질 · 주 3회 맨몸 홈트 · 90초 타이머</small>
+    </h1>
+    <p class="lead">키·체중·체지방률·나이·성별·활동량·목표 체지방률·남은 기간만 넣으면 <b>BMR(Katch-McArdle·Mifflin-St Jeor)</b>, <b>TDEE</b>, <b>지방량·제지방량</b>, <b>목표까지 빼야 할 지방과 하루 필요 적자</b>, <b>현실 달성 가능 신호등</b>, <b>단백질 권장량</b>, <b>주 3회 홈트 5동작 루틴·걷기·결손 대비 10분 미니 루틴</b>을 한 번에 계산합니다. 90초·5초 타이머가 내장되어 있습니다.</p>
+    <div class="answer">
+      <b>핵심 결론 요약</b> — ① 182cm·83kg·체지방률 35%·만 34세 남성은 제지방량 <b>53.95kg</b>, BMR <b>1,803kcal</b>(Mifflin) / <b>1,535kcal</b>(Katch-McArdle), 활동계수 1.375면 TDEE <b>2,478kcal</b> ② 목표 27%까지는 지방 <b>9.10kg</b>을 빼야 하고 100일이면 하루 약 <b>700kcal</b> 적자(주 0.64kg·<b>0.77%/주</b>) — <b>🟡 빠듯, 적극적으로 병행하면 가능</b>(권장 최소 77일·표준 154일) ③ 홈트 주 3회(2바퀴 145kcal) + 걷기 주 5회 30분(187kcal)이면 하루 평균 <b>196kcal</b>를 운동으로 채우고, 식사 적자 505kcal → <b>권장 섭취 1,974kcal·단백질 133~183g</b> ④ 100일 안에 현실적으로 도달 가능한 체지방률은 <b>24.2~30.0%</b>.
+    </div>
+    <div class="notice">※ 참고용 모의계산입니다. BMR 공식(Mifflin-St Jeor 1990·Katch-McArdle)과 MET 공식(2011 Compendium), 1kg 지방≈7,700kcal 환산에 따른 <b>표준 추정치</b>이며 개인차·측정 오차(가정용 체성분계 ±3~5%p)·대사 적응에 따라 달라집니다. 의학적 진단·치료 조언이 아닙니다.</div>
+    <p class="private"><span class="dot" aria-hidden="true"></span><span>입력값은 <b>브라우저 안에서만</b> 계산되고 서버로 전송되지 않습니다. 회원가입·로그인·설치 없이 무료입니다.</span></p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="s1-title">
+      <div class="step"><i class="n">1</i><h2 id="s1-title">내 몸 상태 · 목표</h2></div>
+      <p class="step-sub">기본값은 예시 A(182cm·83kg·체지방률 35%·만 34세 남성·목표 27%·100일)입니다. 값을 바꾸면 결과가 바로 다시 계산됩니다.</p>
+      <div class="grid">
+        <label class="field"><span>성별</span><select id="sex"><option value="M" selected>남성</option><option value="F">여성</option></select></label>
+        <label class="field"><span>나이 (만 나이)</span><input type="number" id="age" value="34" min="10" max="100" inputmode="numeric"></label>
+        <label class="field"><span>키 (cm)</span><input type="number" id="height" value="182" min="120" max="230" inputmode="decimal"></label>
+        <label class="field"><span>체중 (kg)</span><input type="number" id="weight" value="83" min="30" max="250" step="0.1" inputmode="decimal"></label>
+        <label class="field"><span>체지방률 (%) <small>체성분계·인바디 등 측정값 · 오차 ±3~5%p</small></span><input type="number" id="bodyfat" value="35" min="3" max="65" step="0.1" inputmode="decimal"></label>
+        <label class="field"><span>목표 체지방률 (%) <small>남 5%·여 13% 미만은 위험 경고</small></span><input type="number" id="targetbf" value="27" min="2" max="60" step="0.1" inputmode="decimal"></label>
+        <label class="field"><span>남은 기간 (일) <small>100일·180일 플랜 · 7~730일</small></span><input type="number" id="days" value="100" min="7" max="730" inputmode="numeric"></label>
+        <label class="field"><span>활동량 (운동 제외 일상 활동) <small>TDEE = BMR × 활동계수</small></span><select id="activity">
+          <option value="sedentary">좌식 — 운동 거의 없음, 사무·재택 (1.2)</option>
+          <option value="light" selected>가벼운 활동 — 주 1~3회 운동·가벼운 걷기 (1.375)</option>
+          <option value="moderate">중간 활동 — 주 3~5회 운동 (1.55)</option>
+          <option value="active">활발한 활동 — 주 6~7회 운동 (1.725)</option>
+          <option value="very">매우 활발 — 육체 노동·하루 2회 훈련 (1.9)</option>
+        </select></label>
+        <label class="field"><span>BMR 공식 <small>두 공식을 모두 보여주고 TDEE 계산에 쓸 공식만 고릅니다</small></span><select id="formula">
+          <option value="mifflin" selected>Mifflin-St Jeor (체중·키·나이·성별)</option>
+          <option value="katch">Katch-McArdle (제지방량 기반)</option>
+          <option value="avg">두 공식 평균</option>
+        </select></label>
+        <label class="field"><span>걷기 — 주 횟수 (회) <small>0~7회 · 빠른 걷기 MET 4.3</small></span><input type="number" id="walkCount" value="5" min="0" max="7" inputmode="numeric"></label>
+        <label class="field"><span>걷기 — 1회 시간 (분) <small>대화는 되지만 노래는 못 부를 속도</small></span><input type="number" id="walkMin" value="30" min="0" max="180" step="5" inputmode="numeric"></label>
+        <label class="field full"><span>홈트 수준 <small>자동 = 비만 체지방률(남 25%·여 32% 이상) 또는 BMI 30 이상이면 입문(2바퀴), 아니면 기본(3바퀴)</small></span><select id="level">
+          <option value="auto" selected>자동 (체지방률·BMI 기준)</option>
+          <option value="beginner">입문 — 2바퀴 (25분)</option>
+          <option value="basic">기본 — 3바퀴 (35분)</option>
+          <option value="advanced">고급 — 4바퀴 (43분)</option>
+        </select></label>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="s2-title">
+      <div class="step"><i class="n">2</i><h2 id="s2-title">계산 결과 — BMR·TDEE·필요 적자·신호등</h2></div>
+      <p class="step-sub">제지방량 유지 가정으로 목표 체지방률까지 빼야 할 지방량과 하루 적자를 계산하고, 주당 감량 속도로 현실 달성 가능 여부를 신호등으로 보여줍니다.</p>
+      <div id="result1" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-labelledby="s3-title">
+      <div class="step"><i class="n">3</i><h2 id="s3-title">기간별 홈트 루틴 · 걷기 · 결손 대비 미니 루틴</h2></div>
+      <p class="step-sub">남은 기간을 4단계(적응 → 기본 진입 → 루틴 완성 → 심화·재측정)로 나눠 오늘부터 바로 할 수 있는 맨몸 5동작 루틴과 주간 스케줄을 만듭니다. 5동작: 턱걸이 → 푸시업 → 불가리안 스플릿 스쿼트 → 한 다리 브릿지 → 행잉 레그레이즈.</p>
+      <div id="result2" aria-live="polite"></div>
+
+      <h3 class="subh">90초 라운드 휴식 · 5초 카운트다운 타이머</h3>
+      <div class="timerbox">
+        <div id="timerDisplay" class="timer-num" aria-live="polite">01:30</div>
+        <div class="timerbar" aria-hidden="true"><span id="timerFill"></span></div>
+        <div class="timerbtns">
+          <button type="button" class="btn-main btn-sm" id="btnTimer90" style="flex:0 1 auto">90초 라운드 휴식</button>
+          <button type="button" class="btn-ghost btn-sm" id="btnTimer5">5초 카운트다운</button>
+          <button type="button" class="btn-ghost btn-sm" id="btnTimerStop">정지</button>
+        </div>
+        <p class="note" id="timerNote">동작 5개를 쉬지 않고 1바퀴 → 90초 휴식 → 3바퀴. 5초 버튼은 다음 동작 시작 전 카운트다운용입니다.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="s4-title">
+      <div class="step"><i class="n">4</i><h2 id="s4-title">감량 페이스별 시나리오 — 같은 기간, 속도 비교</h2></div>
+      <p class="step-sub">주당 체중의 0.5%·0.75%·1.0% 페이스로 남은 기간 동안 빠졌을 때 예상 체중과 체지방률입니다. 목표에 가장 가까운 행을 강조합니다.</p>
+      <div id="result3" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-labelledby="s5-title">
+      <h2 id="s5-title">결과 요약 · 복사</h2>
+      <p class="step-sub">입력값·BMR·TDEE·필요 적자·신호등·운동·식사·단백질·미니 루틴을 한 번에 복사해 메모·상담에 붙여 넣을 수 있습니다.</p>
+      <div class="copyrow">
+        <button type="button" class="btn-ghost btn-sm" id="btnCopy">결과 복사</button>
+        <span id="copyStatus" class="copyok" aria-live="polite"></span>
+      </div>
+      <div class="summary" id="summaryBox">계산 중…</div>
+      <div class="actions">
+        <button type="button" class="btn-main" id="btnCalc">계산하기</button>
+        <button type="button" class="btn-ghost" id="btnDemoA">예시 A (182cm·83kg·35%·34세 남·27%·100일)</button>
+        <button type="button" class="btn-ghost" id="btnDemoB">예시 B (여성 초보·160cm·62kg·32%·29세·26%·180일)</button>
+        <button type="button" class="btn-ghost" id="btnDemoC">예시 C (저체지방 경계·175cm·68kg·12%·30세 남·8%·60일)</button>
+        <button type="button" class="btn-ghost" id="btnDemoD">예시 D (목표가 현재보다 높음·여성·28%→30%)</button>
+        <button type="button" class="btn-ghost" id="btnReset">초기화 (예시 A)</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="formula-title">
+      <h2 id="formula-title">계산 공식 · 기준 한눈에</h2>
+      <h3 class="subh">BMR · TDEE 공식</h3>
+      <div class="tablewrap">
+        <table class="wrap" id="ex-formula">
+          <thead><tr><th>구분</th><th>공식</th><th>비고</th></tr></thead>
+          <tbody>
+            <tr><td>Mifflin-St Jeor (남)</td><td>10×체중 + 6.25×키 − 5×나이 + 5</td><td rowspan="2">일반 성인·체지방이 많은 사람에서 비교적 정확(기본 선택)</td></tr>
+            <tr><td>Mifflin-St Jeor (여)</td><td>10×체중 + 6.25×키 − 5×나이 − 161</td></tr>
+            <tr><td>Katch-McArdle</td><td>370 + 21.6 × 제지방량(체중 − 지방량)</td><td>제지방량을 알 때 쓰는 공식 · 근육량이 많으면 유리</td></tr>
+            <tr><td>TDEE</td><td>BMR × 활동계수</td><td>활동계수 1.2 / 1.375 / 1.55 / 1.725 / 1.9</td></tr>
+            <tr><td>목표 체중</td><td>제지방량 ÷ (1 − 목표 체지방률)</td><td>제지방량(근육·뼈·수분)이 그대로 유지된다고 가정</td></tr>
+            <tr><td>감량 필요 지방</td><td>현재 체중 − 목표 체중</td><td>× 7,700 kcal = 총 필요 적자(1kg 지방≈7,700kcal)</td></tr>
+            <tr><td>하루 필요 적자</td><td>총 필요 적자 ÷ 남은 일수</td><td>식사 적자 + 운동·걷기 소모로 나눠 충당</td></tr>
+            <tr><td>운동 칼로리</td><td>kcal/분 = MET × 3.5 × 체중(kg) ÷ 200</td><td>2011 Compendium of Physical Activities(ACSM 표준식)</td></tr>
+            <tr><td>단백질</td><td>체중 × 1.6~2.2 g/kg/일</td><td>근력운동 병행·칼로리 적자에서 제지방량 보존</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="act-title">
+      <h2 id="act-title">활동계수 · 체지방률 참고 범위 · 신호등 기준</h2>
+      <div class="tablewrap">
+        <table class="fit" id="ex-act">
+          <thead><tr><th>활동 수준</th><th>계수</th><th>기준</th></tr></thead>
+          <tbody>
+            <tr><td>좌식</td><td>1.2</td><td>운동 거의 없음 — 사무직·재택</td></tr>
+            <tr><td>가벼운 활동</td><td>1.375</td><td>주 1~3회 운동·가벼운 걷기</td></tr>
+            <tr><td>중간 활동</td><td>1.55</td><td>주 3~5회 운동</td></tr>
+            <tr><td>활발한 활동</td><td>1.725</td><td>주 6~7회 운동</td></tr>
+            <tr><td>매우 활발</td><td>1.9</td><td>육체 노동·하루 2회 훈련</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tablewrap">
+        <table class="fit" id="ex-bf">
+          <thead><tr><th>체지방률 구분 (참고)</th><th>남성</th><th>여성</th></tr></thead>
+          <tbody>
+            <tr><td>필수 지방 미만 — 위험</td><td>5% 미만</td><td>13% 미만</td></tr>
+            <tr><td>운동선수급 — 낮음</td><td>5~13%</td><td>13~20%</td></tr>
+            <tr><td>건강(피트니스)</td><td>14~17%</td><td>21~24%</td></tr>
+            <tr><td>평균(허용)</td><td>18~24%</td><td>25~31%</td></tr>
+            <tr><td>비만</td><td>25% 이상</td><td>32% 이상</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 체지방률 구분은 미국운동위원회(ACE) 등에서 널리 인용하는 참고 구분과 Gallagher 등(2000)의 건강 체지방률 연구를 참고했으며 기관·측정기기에 따라 다릅니다. 자동 홈트 수준은 비만 체지방률(남 25%·여 32% 이상) 또는 BMI 30 이상이면 입문(2바퀴)으로 정합니다.</p>
+      <div class="tablewrap">
+        <table class="fit" id="ex-signal">
+          <thead><tr><th>신호</th><th>조건</th><th>의미</th></tr></thead>
+          <tbody>
+            <tr><td>🟢 여유</td><td>주 0.25% 미만</td><td>천천히 도달 — 기간을 줄여도 됨</td></tr>
+            <tr><td>🟢 가능</td><td>주 0.25~0.75% · 적자 750kcal 이하</td><td>표준 페이스 — 무리 없이 도달</td></tr>
+            <tr><td>🟡 빠듯</td><td>주 0.75~1.0% 또는 적자 750~1,000kcal</td><td>적극적 병행 필요 — 기간 연장 권장</td></tr>
+            <tr><td>🔴 비현실</td><td>주 1.0% 초과 또는 적자 1,000kcal 초과</td><td>기간 연장·목표 조정</td></tr>
+            <tr><td>🔴 위험</td><td>목표 체지방률이 남 5%·여 13% 미만</td><td>목표 재설정</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="routine-title">
+      <h2 id="routine-title">홈트 5동작 — 입문·기본·고급 변형과 회로 구성</h2>
+      <div class="tablewrap">
+        <table class="wrap" id="ex-moves">
+          <thead><tr><th>순서 · 동작</th><th>입문 (1~3주)</th><th>기본 (영상 루틴)</th><th>고급 변형</th><th>안전 포인트</th></tr></thead>
+          <tbody>
+            <tr><td><b>1. 턱걸이</b> (등·팔)</td><td>의자 딛고 5초 네거티브 3~5회 + 철봉 데드행 20초</td><td>네거티브 5회 → 턱걸이 5회부터 증량</td><td>8~12회 또는 백팩 추가, 5초 네거티브</td><td>어깨가 으쓱되지 않게 견갑 내리기 · 반동(키핑) 금지 · 철봉 없으면 식탁 아래 인버티드 로우</td></tr>
+            <tr><td><b>2. 푸시업</b> (가슴·삼두·코어)</td><td>벽 → 조리대·의자 인클라인 8~12회 → 무릎 대고 8~12회</td><td>무릎 → 풀 푸시업 10~20회 · 20개 넘으면 발을 의자에</td><td>디클라인 15회·아처 푸시업·백팩 가중</td><td>머리~발끝 일직선, 허리 처짐 금지(배에 힘) · 손목 아프면 주먹·핸들</td></tr>
+            <tr><td><b>3. 불가리안 스플릿 스쿼트</b> (하체·둔근)</td><td>의자 앉았다 일어나기 10회 또는 의자 잡고 스플릿 스쿼트 8/쪽</td><td>뒷발을 의자에, 한쪽 10회</td><td>백팩·덤벨 추가 12/쪽, 하강 2초</td><td>무릎이 발끝 방향 · 깊이 욕심내지 않기 · 무릎 통증 시 일반 맨몸 스쿼트</td></tr>
+            <tr><td><b>4. 한 다리 브릿지</b> (힙·뒤허벅지)</td><td>양발 글루트 브릿지 12~15회 → 적응 후 한 다리 8/쪽</td><td>한 다리 12/쪽</td><td>한 다리 15/쪽, 의자 짚고 힙 쓰러스트</td><td>허리 대신 둔근에 힘 · 정점 1~2초 · 허리 아프면 양발로</td></tr>
+            <tr><td><b>5. 행잉 레그레이즈</b> (복부·악력)</td><td>누워서 무릎 굽힌 레그레이즈 10회 또는 데드버그 8/쪽</td><td>행잉 니레이즈 8~10 → 행잉 레그레이즈 10</td><td>스트레이트 레그레이즈 10, 토스업</td><td>그립 실패 전에 내려오기 · 반동 금지 · 윗몸일으키기(싯업)는 목·허리 부담으로 안 함</td></tr>
+            <tr><td colspan="5"><b>회로</b>: 5동작을 쉬지 않고 이어서 1바퀴 → <b>90초 휴식</b> → 3바퀴(약 25분) · 빈도 <b>월·수·금 주 3회</b>(최소 주 2회) · 워밍업 5분 + 쿨다운 3~5분 · 세트는 ‘한두 개만 더 하면 자세가 무너지겠다’는 지점에서 종료 · <b>20개를 넘기면 개수 대신 난이도↑</b> · 같은 근육 이틀 연속 금지(48시간 회복).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="scrollhint">← 좌우로 밀어서 입문·기본·고급 변형과 안전 포인트를 볼 수 있습니다.</p>
+      <p class="note">※ 83kg·체지방률 35%처럼 체중 부담이 큰 상태에서는 버피·점프 스쿼트·줄넘기 같은 점프 동작을 초기엔 넣지 않습니다. 어깨·허리·무릎 통증이 있으면 해당 동작을 중단하고 변형으로 바꾸거나 전문가 상담을 받으세요. 장비는 문틀 철봉(또는 치닝디핑) 하나면 충분하며, 허용 하중이 체중보다 넉넉한지·문틀 폭과 두께에 맞는지 확인하세요.</p>
+    </section>
+
+    <section class="card" aria-labelledby="example-title">
+      <h2 id="example-title">예시 A 계산 결과 (182cm · 83kg · 체지방률 35% · 만 34세 남성 · 목표 27% · 100일)</h2>
+      <p class="step-sub">위 계산기의 기본값(활동량 가벼운 활동 1.375 · BMR 공식 Mifflin-St Jeor · 걷기 주 5회 30분 · 홈트 수준 자동 → 입문 2바퀴)으로 계산한 값입니다. 100% 가상의 예시입니다.</p>
+      <div class="tablewrap">
+        <table class="wrap" id="ex-example">
+          <thead><tr><th>구분</th><th>결과</th><th>계산식·근거</th></tr></thead>
+          <tbody>
+            <tr><td>지방량 · 제지방량</td><td>29.05 kg · 53.95 kg</td><td>83 × 35% = 29.05 kg · 83 − 29.05 = 53.95 kg (BMI 25.1)</td></tr>
+            <tr><td>BMR</td><td>Mifflin 1,803 · Katch 1,535 kcal</td><td>10×83 + 6.25×182 − 5×34 + 5 = 1,802.5 / 370 + 21.6×53.95 = 1,535.3</td></tr>
+            <tr><td>TDEE (하루 소비)</td><td>2,478 kcal</td><td>1,802.5 × 1.375 (가벼운 활동)</td></tr>
+            <tr><td>목표 체중 · 목표 지방량</td><td>73.90 kg · 19.95 kg</td><td>53.95 ÷ (1−0.27) = 73.90 kg · 73.90 − 53.95 = 19.95 kg</td></tr>
+            <tr><td>감량 필요 지방</td><td>9.10 kg = 약 70,038 kcal</td><td>29.05 − 19.95 = 9.10 kg × 7,700 kcal</td></tr>
+            <tr><td>필요 일일 적자</td><td>700 kcal/일</td><td>70,038 ÷ 100일 = 700.4 kcal</td></tr>
+            <tr><td>감량 페이스</td><td>주 0.64 kg · 0.77%/주</td><td>9.10 ÷ (100÷7) = 0.637 kg/주 ÷ 83 kg</td></tr>
+            <tr class="me"><td>신호등</td><td>🟡 빠듯 — 적극적으로 병행하면 가능</td><td>0.75~1.0%/주 구간 · 권장 최소 77일 · 표준 154일</td></tr>
+            <tr><td>홈트 (입문 2바퀴)</td><td>1회 145 kcal · 주 3회</td><td>(5분×3.0 + 15분×4.8 + 5분×2.5) = 99.5 MET·분 × 3.5×83÷200</td></tr>
+            <tr><td>걷기</td><td>1회 187 kcal · 주 5회 30분</td><td>4.3 × 3.5 × 83 ÷ 200 × 30분</td></tr>
+            <tr><td>운동·걷기로 채우는 적자</td><td>하루 평균 196 kcal</td><td>(3×144.5 + 5×187.4) ÷ 7 = 195.8 kcal</td></tr>
+            <tr><td>식사로 채울 적자</td><td>505 kcal/일</td><td>700.4 − 195.8 = 504.6 kcal</td></tr>
+            <tr><td>권장 섭취 칼로리</td><td>1,974 kcal/일</td><td>2,478 − 505 = 1,974 kcal (하한 1,803 kcal 이상)</td></tr>
+            <tr><td>단백질</td><td>133~183 g/일 (532~732 kcal)</td><td>83 kg × 1.6 ~ 2.2 g/kg</td></tr>
+            <tr><td>100일 도달 가능 체지방률</td><td>24.2% (최대) ~ 30.0% (표준)</td><td>주 1.0% ~ 0.5% 페이스 · 목표 27%는 0.75%/주(약 27.2%) 근처</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 다른 검산 예시 — <b>예시 B</b>(여성 초보 · 160cm·62kg·32%·29세 · 좌식 1.2 · 목표 26% · 180일): BMR 1,314 · TDEE 1,577 kcal, 감량 5.03kg → 적자 215 kcal/일 · 0.32%/주 🟢 가능 · 입문 2바퀴 108 kcal. <b>예시 C</b>(저체지방 경계 · 175cm·68kg·12%·30세 남 · 중간 활동 · 목표 8% · 60일): 감량 2.96kg → 적자 379 kcal/일 · 0.51%/주 🟢 가능이지만 목표 8%가 남성 운동선수급(5~13%) 저체지방이라 ⚠ 주의 표시. <b>예시 D</b>(여성 · 160cm·55kg·28%·40세 · 목표 30%): 목표가 현재보다 높아 ⚪ 감량 적자 없음. <b>예시 E</b>(여성 · 165cm·58kg·25%·32세 · 중간 활동 · 목표 22% · 120일): 감량 2.23kg → 적자 143 kcal/일 · 0.22%/주 🟢 여유. <b>예시 F</b>(남성 · 180cm·75kg·18%·25세 · Katch · 목표 4% · 100일): 목표 4%가 필수 지방(5%) 미만 → 🔴 위험. 버튼으로 바로 확인할 수 있습니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="assume-title">
+      <h2 id="assume-title">계산 가정 · 확인 필요 항목 · 출처</h2>
+      <ul class="facts">
+        <li><b>계산 가정 ①</b>: BMR은 선택한 공식(Mifflin-St Jeor 기본/ Katch-McArdle / 평균)으로, TDEE는 BMR × 활동계수로 계산합니다. 두 BMR을 모두 표시해 범위로 볼 수 있습니다.</li>
+        <li><b>계산 가정 ②</b>: 목표 체지방률까지의 감량은 <b>제지방량(근육·뼈·수분)이 그대로 유지된다</b>는 가정으로 계산합니다(목표 체중 = 제지방량 ÷ (1−목표 체지방률)). 실제 감량에서는 제지방량이 일부 줄 수 있어 단백질·근력운동이 중요합니다.</li>
+        <li><b>계산 가정 ③</b>: 지방 1kg = 7,700kcal(1파운드 3,500kcal)의 정적 환산입니다. 실제로는 체중이 줄수록 소비 칼로리도 줄어 감량이 후반에 둔해집니다(Hall 2008).</li>
+        <li><b>계산 가정 ④</b>: 운동 칼로리는 MET 공식(kcal/분 = MET × 3.5 × 체중 ÷ 200)으로, 워밍업 3.0·쿨다운 2.5·빠른 걷기 4.3·10분 미니 루틴 4.5, 본운동은 동작별 추정 MET(턱걸이 7.0·푸시업 6.5·불가리안 7.5·브릿지 5.0·레그레이즈 5.5·전환 2.0)의 시간가중 평균으로 2바퀴 4.8·3바퀴 5.7·4바퀴 6.2를 적용했습니다. 강도·휴식·자세·체성분에 따라 ±20% 차이가 납니다.</li>
+        <li><b>계산 가정 ⑤</b>: 신호등은 주당 감량률(체중 %/주)과 하루 적자(750·1,000kcal)로 판정하고, 운동·걷기로 채운 뒤 남은 식사 섭취가 권장 하한(남 1,500·여 1,200kcal와 BMR 중 큰 값)보다 낮으면 한 단계 내립니다.</li>
+        <li><b>확인 필요 ①</b>: 체지방률 측정 오차 — 가정용 체성분계는 수분·식사·측정 시간에 따라 ±3~5%p 달라집니다. 같은 조건(아침 공복·화장실 후)에서 재측정하세요.</li>
+        <li><b>확인 필요 ②</b>: BMR 공식 선택 — 체지방이 많은 경우 Mifflin-St Jeor가 실제 휴식대사량과 가까운 경우가 많고(Frankenfield 2005 비교), 근육량이 많은 경우 Katch-McArdle이 더 맞을 수 있습니다. 두 값의 중간을 쓰려면 ‘두 공식 평균’을 고르세요.</li>
+        <li><b>확인 필요 ③</b>: 활동계수·운동 칼로리는 개인차가 큽니다(±10~15%). 스마트워치·체성분계 수치와 2~4주 실제 체중 변화로 보정하세요.</li>
+        <li><b>확인 필요 ④</b>: 단백질 1.6~2.2g/kg은 운동하는 일반 성인 기준입니다. 신장질환·임신·수유·섭식장애 경험·성장기 청소년은 전문의·영양사와 상의하세요.</li>
+        <li><b>확인 필요 ⑤</b>: 체지방률 구분(ACE 등 참고)과 필수 지방(남 5%·여 13%) 기준은 기관별로 다릅니다. 저체지방 목표는 전문가 상담을 권합니다.</li>
+        <li><b>확인 필요 ⑥</b>: 이 계산기는 참고용 모의계산이며 의학적 진단·치료 조언이 아닙니다. 어지럼·실신·생리 중단·심계항진 등이 있으면 즉시 감량을 멈추고 진료를 받으세요.</li>
+      </ul>
+      <h2 id="src-title" style="font-size:15px; margin-top:16px">출처</h2>
+      <ol class="srclist">
+        <li>Mifflin MD, St Jeor ST, et al. 「A new predictive equation for resting energy expenditure in healthy individuals」 Am J Clin Nutr 1990;51(2):241-247 — <a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov/2305711</a></li>
+        <li>Frankenfield D, Roth-Yousey L, Compher C. 「Comparison of predictive equations for resting metabolic rate in healthy nonobese and obese adults: a systematic review」 J Am Diet Assoc 2005;105(5):775-789 — <a href="https://pubmed.ncbi.nlm.nih.gov/15883556/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov/15883556</a></li>
+        <li>Ainsworth BE, et al. 「2011 Compendium of Physical Activities: a second update of codes and MET values」 Med Sci Sports Exerc 2011;43(8):1575-1581 — <a href="https://pubmed.ncbi.nlm.nih.gov/21681120/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov/21681120</a></li>
+        <li>Jäger R, et al. 「International Society of Sports Nutrition Position Stand: protein and exercise」 J Int Soc Sports Nutr 2017;14:20 — <a href="https://pubmed.ncbi.nlm.nih.gov/28642676/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov/28642676</a></li>
+        <li>Longland TM, et al. 「Higher compared with lower dietary protein during an energy deficit combined with intense exercise promotes greater lean mass gain and fat mass loss: a randomized trial」 Am J Clin Nutr 2016;103(3):738-746 — <a href="https://pubmed.ncbi.nlm.nih.gov/26817506/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov/26817506</a></li>
+        <li>Helms ER, et al. 「A systematic review of dietary protein during caloric restriction in resistance trained lean athletes: a case for higher intakes」 Int J Sport Nutr Exerc Metab 2014;24(2):127-138 — <a href="https://pubmed.ncbi.nlm.nih.gov/24092765/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov/24092765</a></li>
+        <li>Hall KD. 「What is the required energy deficit per unit weight loss?」 Int J Obes (Lond) 2008;32(3):573-576 — <a href="https://pubmed.ncbi.nlm.nih.gov/17848938/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov/17848938</a></li>
+        <li>Gallagher D, et al. 「Healthy percentage body fat ranges: an approach for developing guidelines based on body mass index」 Am J Clin Nutr 2000;72(3):694-701 — <a href="https://pubmed.ncbi.nlm.nih.gov/10966886/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov/10966886</a></li>
+        <li>Donnelly JE, et al. 「American College of Sports Medicine Position Stand. Appropriate physical activity intervention strategies for weight loss and prevention of weight regain for adults」 Med Sci Sports Exerc 2009;41(2):459-471 — <a href="https://pubmed.ncbi.nlm.nih.gov/19127177/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov/19127177</a></li>
+        <li>American College of Sports Medicine. 「Position Stand. Progression models in resistance training for healthy adults」 Med Sci Sports Exerc 2009;41(3):687-708 — <a href="https://pubmed.ncbi.nlm.nih.gov/19204579/" target="_blank" rel="noopener noreferrer">pubmed.ncbi.nlm.nih.gov/19204579</a></li>
+        <li>세계보건기구(WHO) 「Physical activity」 팩트시트 — <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer">who.int</a></li>
+        <li>Katch FI, McArdle WD, Katch VL. 『Exercise Physiology: Nutrition, Energy, and Human Performance』 — Katch-McArdle 공식(370 + 21.6 × 제지방량) 교재</li>
+      </ol>
+    </section>
+
+    <section class="card" aria-labelledby="faq-title">
+      <h2 id="faq-title">자주 묻는 질문</h2>
+      <details open>
+        <summary>체지방률로 다이어트 칼로리는 어떻게 계산하나요?</summary>
+        <p>체중과 체지방률로 지방량(체중×체지방률)과 제지방량(체중−지방량)을 먼저 구합니다. 기초대사량(BMR)은 Mifflin-St Jeor(10×체중+6.25×키−5×나이+남 5·여 −161) 또는 Katch-McArdle(370+21.6×제지방량)로 계산하고 여기에 활동계수(1.2~1.9)를 곱해 하루 소비 칼로리(TDEE)를 구합니다. 목표 체지방률까지 빼야 할 지방량은 제지방량이 그대로 유지된다고 가정해 ‘현재 체중 − 제지방량÷(1−목표 체지방률)’로 계산하고, 1kg 지방≈7,700kcal로 환산해 남은 기간으로 나눈 값이 하루 필요 적자입니다.</p>
+      </details>
+      <details>
+        <summary>Katch-McArdle과 Mifflin-St Jeor BMR은 어떻게 다른가요?</summary>
+        <p>Mifflin-St Jeor는 체중·키·나이·성별로 기초대사량을 추정하는 공식으로 일반 성인과 체지방이 많은 사람에게 널리 쓰이며, Katch-McArdle은 제지방량을 알 때 쓰는 공식으로 근육량이 많거나 체지방률이 낮은 사람에게서 상대적으로 유용합니다. 두 값이 다르면 범위로 보고, 체지방률 측정 오차(가정용 체성분계 ±3~5%p)를 감안하세요. 이 계산기는 두 BMR을 모두 보여주고 TDEE 계산에 쓸 공식을 고를 수 있습니다(기본 Mifflin-St Jeor).</p>
+      </details>
+      <details>
+        <summary>TDEE(하루 소비 칼로리)는 어떻게 구하나요?</summary>
+        <p>TDEE = BMR × 활동계수입니다. 계수는 좌식 1.2, 가벼운 활동(주 1~3회 운동) 1.375, 중간 활동(주 3~5회) 1.55, 활발한 활동(주 6~7회) 1.725, 매우 활발(육체 노동·하루 2회 훈련) 1.9입니다. 예를 들어 182cm·83kg·체지방률 35%·만 34세 남성의 Mifflin BMR 1,803kcal에 1.375를 곱하면 TDEE는 약 2,478kcal입니다.</p>
+      </details>
+      <details>
+        <summary>182cm·83kg·체지방 35% 남성이 100일 동안 27%까지 가려면 하루 얼마를 적자로 만들어야 하나요?</summary>
+        <p>제지방량 53.95kg을 유지한다고 볼 때 27% 목표 체중은 73.90kg이고, 빼야 할 지방은 9.10kg(약 70,038kcal)입니다. 100일이면 하루 약 700kcal 적자로, 주당 0.64kg(체중의 0.77%/주) 페이스입니다. 이는 표준(0.5~0.75%/주)보다 약간 빠른 🟡 ‘빠듯’ 구간이며, 권장 최소 기간 77일·표준 기간 154일입니다. 홈트 주 3회(2바퀴 145kcal)와 걷기 주 5회 30분(187kcal)으로 하루 평균 약 196kcal를 채우면 식사 적자는 약 505kcal, 권장 섭취는 약 1,974kcal·단백질 133~183g입니다.</p>
+      </details>
+      <details>
+        <summary>신호등(🟢🟡🔴)은 어떤 기준인가요?</summary>
+        <p>주당 감량 속도와 하루 필요 적자로 판정합니다. 🟢 여유는 주 0.25% 미만, 🟢 가능은 주 0.25~0.75%·적자 750kcal 이하, 🟡 빠듯은 주 0.75~1.0% 또는 적자 750~1,000kcal, 🔴 비현실은 주 1.0% 초과 또는 적자 1,000kcal 초과입니다. 목표 체지방률이 남성 5%·여성 13% 미만이면 🔴 위험으로 표시하고, 운동·걷기로 채운 뒤 식사 섭취가 권장 하한(남 1,500·여 1,200kcal 및 BMR)보다 낮아도 🟡로 내립니다.</p>
+      </details>
+      <details>
+        <summary>하루 적자를 전부 식단으로 줄여야 하나요?</summary>
+        <p>아니요. 필요 적자는 식사와 운동·걷기로 나눠 채우는 것이 유지에 유리합니다. 이 계산기는 홈트(주 3회)와 걷기(입력한 주 횟수·시간)의 MET 기반 소모 칼로리를 빼서 ‘식사로 채울 적자’와 ‘권장 섭취 칼로리’를 보여줍니다. 운동 칼로리 소모는 기기·강도에 따라 ±20% 차이가 나므로 참고값으로 보고, 식사는 권장 하한 아래로 내리지 마세요.</p>
+      </details>
+      <details>
+        <summary>단백질은 하루 얼마나 먹어야 하나요?</summary>
+        <p>체중 1kg당 1.6~2.2g을 권장합니다(근력운동 병행·칼로리 적자 상황에서 제지방량 보존). 83kg이면 하루 133~183g, 532~732kcal입니다. 국제스포츠영양학회(ISSN) 입장문은 운동하는 사람에게 1.6g/kg 이상을 권고하고, 적자 중 근력 운동을 병행한 연구는 2.4g/kg 수준에서 제지방량 증가·지방 감소가 더 컸습니다. 신장질환이 있으면 전문의와 상의하세요.</p>
+      </details>
+      <details>
+        <summary>홈트는 어떤 동작을 며칠에 몇 번 하나요?</summary>
+        <p>월·수·금 주 3회(최소 주 2회), 5동작을 쉬지 않고 이어서 1바퀴 → 90초 휴식 → 3바퀴(약 25분)입니다. ① 턱걸이(안 되면 의자 딛고 5초 네거티브 3~5회) ② 푸시업(무릎·인클라인 → 20개가 넘으면 발을 의자에) ③ 불가리안 스플릿 스쿼트(한쪽 10개) ④ 한 다리 브릿지(한쪽 12개) ⑤ 행잉 레그레이즈(10개). 시작 1~3주는 2바퀴·변형 동작으로 적응하고, 세트는 ‘한두 개만 더 하면 자세가 무너지겠다’는 지점에서 끝냅니다. 20개가 넘어가면 개수 대신 난이도를 올립니다.</p>
+      </details>
+      <details>
+        <summary>90초·5초 타이머는 어떻게 쓰나요?</summary>
+        <p>‘90초 라운드 휴식’은 1바퀴(5동작)를 마친 뒤 다음 바퀴 전에 누르는 타이머이고 0초가 되면 알림음이 납니다. ‘5초 카운트다운’은 다음 동작 시작 전 준비 신호용입니다. 정지 버튼으로 언제든 멈출 수 있으며, 입력값과 타이머는 브라우저 안에서만 동작하고 서버로 전송되지 않습니다.</p>
+      </details>
+      <details>
+        <summary>운동을 1~2회 빠졌을 때는 어떻게 하나요?</summary>
+        <p>주 2회를 합격선으로 봅니다. 주 3회 중 1~2회를 놓쳤으면 남은 날에 몰아넣지 말고 48시간 간격을 지켜 주 2회(예: 월·금)를 채우세요. 주 1회만 했으면 주말에 10분 미니 루틴(푸시업 2세트·스플릿 스쿼트 2세트·글루트 브릿지 2세트·데드버그 2세트, 휴식 60초)을 하세요. 2주 연속 1회 이하면 계획을 주 2회로 낮춰서라도 계속하는 것이 0회보다 낫습니다.</p>
+      </details>
+      <details>
+        <summary>100일·180일 플랜은 어떻게 달라지나요?</summary>
+        <p>같은 4단계(적응 → 기본 진입 → 루틴 완성 → 심화·재측정)를 남은 기간 주 수에 맞춰 배분합니다. 100일(약 15주)은 3·3·5·4주, 180일(약 26주)은 4·5·8·9주로 나뉘고, 기간이 길수록 적응·기본 구간이 길어져 주당 필요 적자와 감량 속도가 낮아집니다. 기간을 바꾸면 계산 결과의 신호등·필요 적자와 기간별 단계표가 바로 다시 계산됩니다.</p>
+      </details>
+      <details>
+        <summary>체중이 안 빠지거나 정체기가 오면요?</summary>
+        <p>2~3주 이상 체중·허리둘레 변화가 없으면 실제 섭취량(음료·간식 포함)을 1주일 기록해 보고, 걷기 횟수·시간을 늘리거나 식사 적자를 100~200kcal만 조정하세요. 생리 주기·수분·염분으로 며칠간 1~2kg 출렁일 수 있으니 주 평균으로 비교합니다. 수면 부족·스트레스는 식욕과 수분 저류에 영향을 줍니다. 체중이 급격히 빠지거나 어지럼·생리 중단 등이 있으면 즉시 멈추고 진료를 받으세요.</p>
+      </details>
+      <details>
+        <summary>여성·저체지방 경계는 어떻게 계산되나요?</summary>
+        <p>여성의 필수 지방은 남성보다 높아, 목표 체지방률이 13% 미만이면 🔴 위험으로 표시합니다. 13~20%는 운동선수급 저체지방 범위로 ‘유지가 어려울 수 있음’ 주의 문구를 함께 보여줍니다. 남성도 목표가 5% 미만이면 🔴, 5~13%면 주의입니다. 저체지방 목표는 식단·운동 계획을 세우기 전에 전문가 상담을 권합니다.</p>
+      </details>
+      <details>
+        <summary>이 계산기 결과만으로 실제 감량이 보장되나요?</summary>
+        <p>아닙니다. BMR·MET 공식과 1kg 지방=7,700kcal 환산은 표준 추정치이며, 실제 소비 칼로리와 감량은 개인차·측정 오차·대사 적응에 따라 달라집니다. 이 계산기는 참고용 모의계산이고 의학적 진단·치료 조언이 아니며, 질환이나 복용 약이 있으면 의사·영양사와 상의하세요.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <nav class="footnav" aria-label="계산해봄 다른 계산기">
+      <a href="https://cranbeldor.github.io/">계산해봄 전체 계산기</a>
+      <a href="https://cranbeldor.github.io/naeil-baeum-2027/">2027 국민내일배움카드</a>
+      <a href="https://cranbeldor.github.io/maternal-care-2027/">2027 산모·신생아 건강관리</a>
+      <a href="https://cranbeldor.github.io/pension-irp-2027/">2027 연금저축·IRP 연금수령</a>
+      <a href="https://cranbeldor.github.io/youth-savings-2027/">2027 청년미래적금 기여금·만기</a>
+      <a href="https://cranbeldor.github.io/isa-pension-2027/">2027 ISA·연금전환</a>
+      <a href="https://cranbeldor.github.io/child-benefit-2027/">2027 아이맞이지원금</a>
+      <a href="https://cranbeldor.github.io/housing-deduction-2027/">2027 주택 공제 3종</a>
+      <a href="https://cranbeldor.github.io/card-deduction-2027/">2027 카드 소득공제</a>
+      <a href="https://cranbeldor.github.io/dependents-2027/">2027 부양가족 공제</a>
+      <a href="https://cranbeldor.github.io/wage-2027/">2027 최저시급 알바 급여</a>
+      <a href="https://cranbeldor.github.io/withholding-2027/">2027 원천징수 2.2%</a>
+      <a href="https://cranbeldor.github.io/2027-changes/">2026 vs 2027 한눈에</a>
+    </nav>
+    <p class="partner">같이 보면 좋은 무료 도구: <a href="https://hakgun.net/" target="_blank" rel="noopener noreferrer">학군 비교</a> · <a href="https://aptfee.hakgun.net/" target="_blank" rel="noopener noreferrer">관리비미터</a> · <a href="https://loveconnect.hakgun.net/" target="_blank" rel="noopener noreferrer">러브커넥트</a> · <a href="https://nunchigame.hakgun.net/" target="_blank" rel="noopener noreferrer">놀이공원 눈치게임</a> · <a href="https://litt.ly/cranbeldor" target="_blank" rel="noopener noreferrer">실무 엑셀 66종</a></p>
+    <div class="notice">※ 본 계산기는 참고용 모의계산이며 의학적 진단·치료 조언이 아닙니다. 실제 감량과 건강 상태는 개인차가 있으니 질환이 있거나 약을 복용 중이면 의사·영양사와 상의하세요.</div>
+    <p class="copy">2027.01.02 기준 · Mifflin-St Jeor(1990)·Katch-McArdle·2011 Compendium of Physical Activities MET · 1kg 지방≈7,700kcal · 개인정보 수집·전송 없음</p>
+  </footer>
+</div>
+<script>
+(function () {
+  'use strict';
+  var KCAL_PER_KG = 7700;
+  var ACT = {
+    sedentary: { f: 1.2, label: '좌식 (운동 거의 없음)' },
+    light: { f: 1.375, label: '가벼운 활동 (주 1~3회 운동)' },
+    moderate: { f: 1.55, label: '중간 활동 (주 3~5회 운동)' },
+    active: { f: 1.725, label: '활발한 활동 (주 6~7회 운동)' },
+    very: { f: 1.9, label: '매우 활발 (육체 노동·하루 2회 훈련)' }
+  };
+  var LEVEL_ROUNDS = { beginner: 2, basic: 3, advanced: 4 };
+  var LEVEL_LABEL = { beginner: '입문 · 2바퀴', basic: '기본 · 3바퀴', advanced: '고급 · 4바퀴' };
+  var MAIN = { 2: { min: 15, met: 4.8 }, 3: { min: 25, met: 5.7 }, 4: { min: 33, met: 6.2 } };
+  var WARM_MET = 3.0, COOL_MET = 2.5, WALK_MET = 4.3, MINI_MET = 4.5;
+  var SESSIONS_PER_WEEK = 3;
+
+  var SIGNAL = {
+    none: { cls: 'sig info', icon: '⚪', title: '감량 적자 없음', desc: '목표 체지방률이 현재 체지방률보다 높거나 같아 지방 감량 적자가 필요하지 않습니다. 목표를 현재보다 낮게 바꾸면 적자·기간·루틴을 다시 계산합니다.' },
+    easy: { cls: 'sig ok', icon: '🟢', title: '여유 — 천천히 도달 가능', desc: '주 0.25% 미만 페이스로 여유가 충분합니다. 기간을 줄이거나 목표를 조금 더 낮춰도 됩니다.' },
+    ok: { cls: 'sig ok', icon: '🟢', title: '가능 — 표준 페이스', desc: '주 0.25~0.75% 페이스로 권장 범위 안입니다. 홈트 주 3회와 걷기, 단백질 위주 식단으로 무리 없이 도달할 수 있습니다.' },
+    tight: { cls: 'sig warn', icon: '🟡', title: '빠듯 — 적극적으로 병행하면 가능', desc: '주 0.75~1.0% 페이스(또는 적자 750~1,000kcal/일)입니다. 식단·걷기·홈트를 꾸준히 병행해야 하며, 아래 권장 최소·표준 기간을 참고해 기간을 늘리면 더 수월합니다.' },
+    unreal: { cls: 'sig bad', icon: '🔴', title: '비현실 — 기간 연장 또는 목표 조정', desc: '주 1.0%를 넘거나 하루 적자가 1,000kcal를 넘습니다. 권장 최소 기간 이상으로 늘리거나 목표 체지방률을 올려 다시 계산하세요.' },
+    danger: { cls: 'sig bad', icon: '🔴', title: '위험 — 목표 체지방률 재설정', desc: '목표 체지방률이 필수 지방 범위(남 5%·여 13% 미만)입니다. 건강에 위험하므로 목표를 올리세요.' }
+  };
+
+  var PHASES = [
+    { name: '1단계 · 적응', goal: '자세·습관 만들기', freq: '주 2~3회', sets: '2바퀴 (라운드 90초) · 20~22분', details: '네거티브 3~5 · 인클라인/무릎 푸시업 8~12 · 박스/스플릿 스쿼트 8·8 · 양발 브릿지 12~15 · 데드버그/누운 레그레이즈 10' },
+    { name: '2단계 · 기본 진입', goal: '3바퀴 완주', freq: '주 3회 (최소 2회)', sets: '2바퀴 → 3바퀴', details: '네거티브 5 · 무릎→풀 푸시업 8~10 · 불가리안 스플릿 스쿼트 8·8 · 한 다리 브릿지 8·8 · 행잉 니레이즈 6~8' },
+    { name: '3단계 · 루틴 완성', goal: '5동작 3바퀴 25분', freq: '주 3회', sets: '3바퀴 (라운드 90초)', details: '턱걸이 5↑ · 푸시업 10~20 · 불가리안 스플릿 스쿼트 10·10 · 한 다리 브릿지 12·12 · 행잉 레그레이즈 10 + 걷기 20~30분 주 2~3회' },
+    { name: '4단계 · 심화·재측정', goal: '과부하·점검', freq: '주 3회 (+여유 시 1회)', sets: '고급 변형 또는 4바퀴 (라운드 75초)', details: '디클라인 푸시업 · 가방 멘 불가리안 스쿼트 · 스트레이트 레그레이즈 / 마지막 주에 체중·허리둘레·체지방 재측정' }
+  ];
+
+  function $(id) { return document.getElementById(id); }
+  function parseNum(id) {
+    var raw = String($(id).value).replace(/,/g, '').trim();
+    if (raw === '') return NaN;
+    return parseFloat(raw);
+  }
+  function comma(n) {
+    n = Math.round(n);
+    var s = String(Math.abs(n)), out = '';
+    while (s.length > 3) { out = ',' + s.slice(-3) + out; s = s.slice(0, -3); }
+    return (n < 0 ? '-' : '') + s + out;
+  }
+  function r0(x) { return Math.round(x); }
+  function r1(x) { return (Math.round(x * 10) / 10).toFixed(1); }
+  function r2(x) { return (Math.round(x * 100) / 100).toFixed(2); }
+
+  function readInput() {
+    return {
+      sex: $('sex').value,
+      age: parseNum('age'),
+      height: parseNum('height'),
+      weight: parseNum('weight'),
+      bf: parseNum('bodyfat'),
+      target: parseNum('targetbf'),
+      days: parseNum('days'),
+      activity: $('activity').value,
+      formula: $('formula').value,
+      walks: parseNum('walkCount'),
+      walkMin: parseNum('walkMin'),
+      level: $('level').value
+    };
+  }
+
+  function validate(inp) {
+    var errs = [];
+    if (!(inp.age >= 10 && inp.age <= 100)) errs.push('나이(만 10~100세)');
+    if (!(inp.height >= 120 && inp.height <= 230)) errs.push('키(120~230cm)');
+    if (!(inp.weight >= 30 && inp.weight <= 250)) errs.push('체중(30~250kg)');
+    var bfMin = inp.sex === 'M' ? 3 : 8, bfMax = inp.sex === 'M' ? 60 : 65;
+    if (!(inp.bf >= bfMin && inp.bf <= bfMax)) errs.push('체지방률(남 3~60%, 여 8~65%)');
+    if (!(inp.target >= 2 && inp.target <= 60)) errs.push('목표 체지방률(2~60%)');
+    if (!(inp.days >= 7 && inp.days <= 730)) errs.push('남은 기간(7~730일)');
+    if (!(inp.walks >= 0 && inp.walks <= 7)) errs.push('걷기 횟수(주 0~7회)');
+    if (!(inp.walkMin >= 0 && inp.walkMin <= 180)) errs.push('걷기 1회 시간(0~180분)');
+    if (!ACT[inp.activity]) errs.push('활동량');
+    if (['mifflin', 'katch', 'avg'].indexOf(inp.formula) < 0) errs.push('BMR 공식');
+    if (['auto', 'beginner', 'basic', 'advanced'].indexOf(inp.level) < 0) errs.push('홈트 수준');
+    return errs;
+  }
+
+  function simulate(inp) {
+    var sex = inp.sex, age = inp.age, h = inp.height, w = inp.weight, bf = inp.bf, target = inp.target, days = inp.days;
+    var act = ACT[inp.activity], af = act.f;
+    var fat = w * bf / 100, lbm = w - fat;
+    var bmi = w / Math.pow(h / 100, 2);
+    var mifflin = 10 * w + 6.25 * h - 5 * age + (sex === 'M' ? 5 : -161);
+    var katch = 370 + 21.6 * lbm;
+    var bmr = inp.formula === 'katch' ? katch : (inp.formula === 'avg' ? (mifflin + katch) / 2 : mifflin);
+    var tdee = bmr * af;
+    var essential = sex === 'M' ? 5 : 13;
+    var lowBound = sex === 'M' ? 14 : 21;
+
+    var lv;
+    if (inp.level === 'auto') lv = ((sex === 'M' ? bf >= 25 : bf >= 32) || bmi >= 30) ? 'beginner' : 'basic';
+    else lv = inp.level;
+    var rounds = LEVEL_ROUNDS[lv];
+    var m = MAIN[rounds];
+    var kcalPerMetMin = 3.5 * w / 200;
+    var warmKcal = 5 * WARM_MET * kcalPerMetMin;
+    var mainKcal = m.min * m.met * kcalPerMetMin;
+    var coolKcal = 5 * COOL_MET * kcalPerMetMin;
+    var sessionMin = 5 + m.min + 5;
+    var sessionKcal = warmKcal + mainKcal + coolKcal;
+    var walkKcal = inp.walkMin * WALK_MET * kcalPerMetMin;
+    var miniKcal = 10 * MINI_MET * kcalPerMetMin;
+    var weeklyExercise = SESSIONS_PER_WEEK * sessionKcal + inp.walks * walkKcal;
+    var dailyExercise = weeklyExercise / 7;
+
+    var out = {
+      sex: sex, age: age, height: h, weight: w, bf: bf, target: target, days: days,
+      actLabel: act.label, af: af, formula: inp.formula,
+      fat: fat, lbm: lbm, bmi: bmi, mifflin: mifflin, katch: katch, bmr: bmr, tdee: tdee,
+      essential: essential, lowBound: lowBound, lv: lv, rounds: rounds,
+      mainMin: m.min, mainMet: m.met,
+      warmKcal: warmKcal, mainKcal: mainKcal, coolKcal: coolKcal,
+      sessionKcal: sessionKcal, sessionMin: sessionMin,
+      walkKcal: walkKcal, walkMin: inp.walkMin, walks: inp.walks,
+      miniKcal: miniKcal,
+      weeklyExercise: weeklyExercise, dailyExercise: dailyExercise,
+      notes: []
+    };
+
+    if (target >= bf) {
+      out.status = 'none';
+      out.loss = 0;
+      out.goalW = w; out.targetFat = fat; out.total = 0; out.deficit = 0;
+      out.paceKg = 0; out.pacePct = 0;
+      out.dietDef = 0; out.intake = tdee; out.floor = Math.max(sex === 'M' ? 1500 : 1200, bmr);
+      out.stdDays = 0; out.minDays = 0; out.bfStd = bf; out.bfMax = bf; out.capMax = false;
+      return out;
+    }
+
+    var goalW = lbm / (1 - target / 100);
+    var targetFat = goalW - lbm;
+    var loss = w - goalW;
+    var total = loss * KCAL_PER_KG;
+    var deficit = total / days;
+    var paceKg = loss / (days / 7);
+    var pacePct = paceKg / w * 100;
+    var dietDef = Math.max(0, deficit - dailyExercise);
+    var intake = tdee - dietDef;
+    var floor = Math.max(sex === 'M' ? 1500 : 1200, bmr);
+
+    var status;
+    if (target < essential) status = 'danger';
+    else if (pacePct > 1.0 || deficit > 1000) status = 'unreal';
+    else if (pacePct > 0.75 || deficit > 750) status = 'tight';
+    else if (pacePct >= 0.25) status = 'ok';
+    else status = 'easy';
+    out.floorDown = false;
+    if ((status === 'ok' || status === 'easy') && intake < floor) { status = 'tight'; out.floorDown = true; }
+
+    out.status = status;
+    out.goalW = goalW; out.targetFat = targetFat; out.loss = loss; out.total = total;
+    out.deficit = deficit; out.paceKg = paceKg; out.pacePct = pacePct;
+    out.dietDef = dietDef; out.intake = intake; out.floor = floor;
+    out.stdDays = Math.ceil(loss / (w * 0.005 / 7));
+    out.minDays = Math.ceil(loss / (w * 0.01 / 7));
+    var lossStd = w * 0.005 / 7 * days;
+    var lossMax = w * 0.01 / 7 * days;
+    out.bfStd = (fat - lossStd) / (w - lossStd) * 100;
+    out.bfMax = (fat - lossMax) / (w - lossMax) * 100;
+    out.capMax = out.bfMax < essential;
+    if (out.capMax) out.bfMax = essential;
+    if (out.bfStd < essential) out.bfStd = essential;
+
+    if (target < lowBound && target >= essential) out.notes.push('lowbf');
+    if (bf < lowBound) out.notes.push('curlow');
+    if (out.floorDown) out.notes.push('floor');
+    if (status === 'danger') out.notes.push('danger');
+    return out;
+  }
+
+  function stat(label, value, strong) {
+    return '<div class="stat"><span class="s">' + label + '</span><b' + (strong ? ' class="wrapv"' : '') + '>' + value + '</b></div>';
+  }
+
+  function renderResult1(r) {
+    var box = $('result1');
+    var sig = SIGNAL[r.status];
+    var html = '';
+    html += '<div class="' + sig.cls + '"><b>' + sig.icon + ' ' + sig.title + '</b> — ' + sig.desc + '</div>';
+
+    if (r.notes.indexOf('lowbf') >= 0) {
+      html += '<div class="warnbox">⚠ 목표 체지방률 ' + r1(r.target) + '%는 ' + (r.sex === 'M' ? '남성 운동선수급 저체지방(5~13%)' : '여성 운동선수급 저체지방(13~20%)') + ' 범위입니다 — 일반 식단으로 유지하기 어렵고 건강에 무리가 갈 수 있어 목표 재설정을 권합니다.</div>';
+    }
+    if (r.notes.indexOf('curlow') >= 0) {
+      html += '<div class="warnbox">⚠ 현재 체지방률 ' + r1(r.bf) + '%는 낮은 편(' + (r.sex === 'M' ? '남 5~13%' : '여 13~20%') + ')입니다. 추가 감량보다 근육량 유지·균형 식단을 우선하세요.</div>';
+    }
+    if (r.notes.indexOf('floor') >= 0) {
+      html += '<div class="warnbox">⚠ 운동·걷기로 채우고 남은 식사 섭취(' + comma(r.intake) + ' kcal)가 권장 하한(' + comma(r.floor) + ' kcal)보다 낮습니다. 걷기 횟수·시간을 늘리거나 기간을 연장하세요.</div>';
+    }
+    if (r.status === 'none') {
+      html += '<div class="minibox">현재 체지방률 <b>' + r1(r.bf) + '%</b> → 목표 <b>' + r1(r.target) + '%</b>. 목표가 현재보다 높거나 같아 감량 적자·기간 계산은 생략합니다. 루틴과 단백질·유지 칼로리(TDEE ' + comma(r.tdee) + ' kcal)는 아래에서 그대로 확인할 수 있습니다.</div>';
+    }
+
+    html += '<div class="kpis">' +
+      '<div class="kpi main"><div class="k">BMR (기초대사량)</div><div class="v">' + comma(r.bmr) + ' kcal</div></div>' +
+      '<div class="kpi main"><div class="k">TDEE (하루 소비)</div><div class="v">' + comma(r.tdee) + ' kcal</div></div>' +
+      '<div class="kpi"><div class="k">제지방량</div><div class="v">' + r2(r.lbm) + ' kg</div></div>' +
+      '<div class="kpi"><div class="k">감량 필요 지방</div><div class="v">' + r2(r.loss) + ' kg</div></div>' +
+      '</div>';
+
+    html += '<div style="margin-top:8px">';
+    var formulaLabel = r.formula === 'katch' ? 'Katch-McArdle 선택' : (r.formula === 'avg' ? '두 공식 평균 선택' : 'Mifflin-St Jeor 선택');
+    html += stat('BMR 비교 (' + formulaLabel + ')', 'Mifflin ' + comma(r.mifflin) + ' · Katch ' + comma(r.katch) + ' kcal', true);
+    html += stat('활동계수', r.af.toFixed(3).replace(/0+$/, '').replace(/\.$/, '') + ' — ' + r.actLabel, true);
+    html += stat('체성분', '지방량 ' + r2(r.fat) + ' kg · 제지방량 ' + r2(r.lbm) + ' kg · BMI ' + r1(r.bmi), true);
+    if (r.status !== 'none') {
+    html += stat('목표 ' + r1(r.target) + '%', '목표 체중 ' + r2(r.goalW) + ' kg · 목표 지방량 ' + r2(r.targetFat) + ' kg', true);
+      html += stat('감량 필요 지방', r2(r.loss) + ' kg = 약 ' + comma(r.total) + ' kcal', true);
+      html += stat('필요 일일 적자', comma(r.deficit) + ' kcal/일 (주 ' + r2(r.paceKg) + ' kg · 체중의 ' + r2(r.pacePct) + '%/주)', true);
+      html += stat('필요 기간', '최소 ' + r.minDays + '일 · 표준 ' + r.stdDays + '일 (입력 ' + comma(r.days) + '일)', true);
+      var reach = '최대 감량 ' + r1(r.bfMax) + '% ~ 표준 ' + r1(r.bfStd) + '%' + (r.capMax ? ' (건강 하한 ' + r1(r.essential) + '% 적용)' : '');
+      html += stat('도달 가능 체지방률', r.days + '일 · 최대 감량 ' + r1(r.bfMax) + '% ~ 표준 ' + r1(r.bfStd) + '%' + (r.capMax ? ' (건강 하한 ' + r1(r.essential) + '% 적용)' : ''), true);
+    }
+    html += stat('홈트 (' + LEVEL_LABEL[r.lv] + ')', '1회 ' + comma(r.sessionKcal) + ' kcal · 주 3회', true);
+    html += stat('걷기', r.walks > 0 ? ('빠른 걷기 ' + r.walkMin + '분 · 1회 ' + comma(r.walkKcal) + ' kcal · 주 ' + r.walks + '회') : '0회 (홈트만 반영)', true);
+    html += stat('운동·걷기 합계', '하루 평균 ' + comma(r.dailyExercise) + ' kcal (주 ' + comma(r.weeklyExercise) + ' kcal)', true);
+    if (r.status !== 'none') {
+      html += stat('식사로 채울 적자', comma(r.dietDef) + ' kcal/일', true);
+      html += stat('권장 섭취 칼로리', comma(r.intake) + ' kcal/일 (하한 ' + comma(r.floor) + ' kcal)', true);
+    } else {
+      html += stat('유지 칼로리', comma(r.intake) + ' kcal/일', true);
+    }
+    html += stat('단백질 권장량', Math.round(r.weight * 1.6) + '~' + Math.round(r.weight * 2.2) + ' g/일 (' + comma(Math.round(r.weight * 1.6) * 4) + '~' + comma(Math.round(r.weight * 2.2) * 4) + ' kcal)', true);
+    html += '</div>';
+
+    box.innerHTML = html;
+  }
+
+  function buildPhases(weeks) {
+    var p1 = Math.min(weeks, Math.max(1, Math.min(4, Math.round(weeks * 0.2))));
+    var p2 = Math.min(weeks, p1 + Math.max(1, Math.round(weeks * 0.2)));
+    var p3 = Math.min(weeks, p2 + Math.max(1, Math.round(weeks * 0.3)));
+    var p4 = weeks;
+    var ranges = [[1, p1], [p1 + 1, p2], [p2 + 1, p3], [p3 + 1, p4]];
+    var out = [];
+    for (var i = 0; i < 4; i++) {
+      if (ranges[i][0] <= ranges[i][1]) out.push({ idx: i, from: ranges[i][0], to: ranges[i][1] });
+    }
+    return out;
+  }
+
+  function renderResult2(r) {
+    var box = $('result2');
+    var weeks = Math.max(1, Math.ceil(r.days / 7));
+    var html = '';
+    html += '<h3 class="subh">기간별 4단계 플랜 — ' + comma(r.days) + '일 (' + weeks + '주)</h3>';
+    html += '<div id="ex-phases">';
+    var phases = buildPhases(weeks);
+    for (var i = 0; i < phases.length; i++) {
+      var p = PHASES[phases[i].idx];
+      html += '<div class="phasebox"><b class="pn">' + p.name + '</b> · ' + phases[i].from + '~' + phases[i].to + '주' +
+        '<div class="pr">목표: ' + p.goal + ' · 빈도: ' + p.freq + '</div>' +
+        '<div class="ps">' + p.sets + '</div>' +
+        '<div>' + p.details + '</div></div>';
+    }
+    html += '</div>';
+    html += '<p class="note">※ 단계는 남은 기간 주 수에 비례해 자동 배분합니다(100일≈15주 → 3·3·5·4주, 180일≈26주 → 4·5·8·9주). 모든 단계 공통: 세트는 ‘한두 개만 더 하면 자세가 무너지겠다’는 지점에서 끝, 20개가 넘으면 개수 대신 난이도↑, 같은 근육 이틀 연속 금지(48시간 회복).</p>';
+
+    html += '<h3 class="subh">주간 스케줄 (기본형 · 주 3회)</h3>';
+    html += '<div class="tablewrap"><table class="fit" id="ex-schedule"><thead><tr><th>요일</th><th>내용</th><th>시간</th></tr></thead><tbody>';
+    var walkText = r.walks > 0 ? ('빠른 걷기 ' + r.walkMin + '분 — 대화는 되지만 노래는 못 부를 정도') : '휴식 (걷기 0회 설정)';
+    var walkTime = r.walks > 0 ? (r.walkMin + '분') : '—';
+    html += '<tr><td>월</td><td>홈트 1회 — 워밍업 5분 + 5동작 × ' + r.rounds + '바퀴 + 쿨다운 3~5분</td><td>' + r.sessionMin + '분 내외</td></tr>';
+    html += '<tr><td>화</td><td>' + walkText + '</td><td>' + walkTime + '</td></tr>';
+    html += '<tr><td>수</td><td>홈트 1회</td><td>' + r.sessionMin + '분 내외</td></tr>';
+    html += '<tr><td>목</td><td>' + walkText + '</td><td>' + walkTime + '</td></tr>';
+    html += '<tr><td>금</td><td>홈트 1회</td><td>' + r.sessionMin + '분 내외</td></tr>';
+    html += '<tr><td>토</td><td>' + (r.walks > 0 ? '걷기 (여유 시 가벼운 2바퀴)' : '완전 휴식 또는 가벼운 2바퀴') + '</td><td>' + (r.walks > 0 ? walkTime : '—') + '</td></tr>';
+    html += '<tr><td>일</td><td>완전 휴식</td><td>—</td></tr>';
+    html += '</tbody></table></div>';
+    html += '<p class="note">※ 걷기는 입력한 주 ' + r.walks + '회 × ' + r.walkMin + '분 기준으로 계산했습니다. 어깨·허리·무릎 통증이 있으면 그 동작을 중단하고 변형(인클라인·무릎·박스 스쿼트)으로 바꾸세요. 점프 동작(버피·점프 스쿼트·줄넘기)은 체중 부담이 커서 초기엔 넣지 않습니다.</p>';
+
+    html += '<h3 class="subh">1회 세션 구성과 소모 칼로리 (' + r.weight + 'kg · ' + LEVEL_LABEL[r.lv] + ' 기준)</h3>';
+    html += '<div class="tablewrap"><table class="fit" id="ex-session"><thead><tr><th>구간</th><th>시간</th><th>MET</th><th>소모 kcal</th></tr></thead><tbody>';
+    html += '<tr><td>워밍업 (제자리 걷기·어깨·고관절·데드행)</td><td>5분</td><td>3.0</td><td>' + comma(r.warmKcal) + '</td></tr>';
+    html += '<tr><td>본운동 5동작 × ' + r.rounds + '바퀴 (라운드 휴식 90초)</td><td>' + r.mainMin + '분</td><td>' + r.mainMet.toFixed(1) + '</td><td>' + comma(r.mainKcal) + '</td></tr>';
+    html += '<tr><td>쿨다운 (매달리기·스트레치·호흡)</td><td>5분</td><td>2.5</td><td>' + comma(r.coolKcal) + '</td></tr>';
+    html += '<tr class="me"><td>홈트 1회 합계</td><td>' + r.sessionMin + '분</td><td>—</td><td>' + comma(r.sessionKcal) + ' kcal</td></tr>';
+    html += '</tbody></table></div>';
+    html += '<p class="note">계산식: kcal/분 = MET × 3.5 × 체중(kg) ÷ 200. 본운동 MET는 동작별 추정(턱걸이 7.0·푸시업 6.5·불가리안 7.5·브릿지 5.0·레그레이즈 5.5·전환 2.0)의 시간가중 평균으로 3바퀴 5.7, 2바퀴 4.8, 4바퀴 6.2를 적용했습니다. 강도·휴식·자세에 따라 ±20% 차이가 납니다.</p>';
+
+    // 내 체중 기준 한눈에 표
+    var kpm = 3.5 * r.weight / 200;
+    var s2 = (5 * WARM_MET + MAIN[2].min * MAIN[2].met + 5 * COOL_MET) * kpm;
+    var s3 = (5 * WARM_MET + MAIN[3].min * MAIN[3].met + 5 * COOL_MET) * kpm;
+    var s4 = (5 * WARM_MET + MAIN[4].min * MAIN[4].met + 5 * COOL_MET) * kpm;
+    html += '<h3 class="subh">' + r.weight + 'kg 기준 추정 소모 칼로리</h3>';
+    html += '<div class="tablewrap"><table class="fit" id="ex-kcal"><thead><tr><th>구분</th><th>1회 시간</th><th>1회 kcal</th></tr></thead><tbody>';
+    html += '<tr><td>홈트 입문 2바퀴 (본운동 15분)</td><td>25분</td><td>' + comma(s2) + '</td></tr>';
+    html += '<tr><td>홈트 기본 3바퀴 (본운동 25분)</td><td>35분</td><td>' + comma(s3) + '</td></tr>';
+    html += '<tr><td>홈트 고급 4바퀴 (본운동 33분)</td><td>43분</td><td>' + comma(s4) + '</td></tr>';
+    html += '<tr><td>빠른 걷기 (MET 4.3) 15분 / 30분 / 45분 / 60분</td><td>—</td><td>' + comma(15 * WALK_MET * kpm) + ' / ' + comma(30 * WALK_MET * kpm) + ' / ' + comma(45 * WALK_MET * kpm) + ' / ' + comma(60 * WALK_MET * kpm) + '</td></tr>';
+    html += '<tr><td>10분 미니 루틴 (MET 4.5)</td><td>10분</td><td>' + comma(r.miniKcal) + '</td></tr>';
+    html += '</tbody></table></div>';
+    html += '<p class="scrollhint">← 좌우로 밀어서 시간·칼로리를 볼 수 있습니다.</p>';
+
+    html += '<h3 class="subh">결손 대비 10분 미니 루틴 (주 1회만 했을 때)</h3>';
+    html += '<div class="minibox"><b>푸시업 2세트 · 스플릿 스쿼트 2세트(각 8/쪽) · 글루트 브릿지 2세트 · 데드버그 2세트</b> — 세트 사이 휴식 60초, 약 10분 · 체중 ' + r.weight + 'kg 기준 약 <b>' + comma(r.miniKcal) + ' kcal</b>.<br>주 3회 중 1~2회를 놓쳐도 <b>주 2회</b>는 채웁니다(48시간 간격, 예: 월·금). 2주 연속 1회 이하면 계획을 주 2회로 낮춰서 지속하세요.</div>';
+    html += '<ul class="facts"><li><b>주 2회 = 합격선</b>: 최소 유효량. 주 3회 중 1~2회를 놓쳐도 남은 날에 몰아넣지 말고 간격을 지켜 2회를 채웁니다.</li><li><b>주 1회만</b>: 주말에 위 10분 미니 루틴 1~2회.</li><li><b>주 4회로 늘리기</b>: 토요일에 가벼운 2바퀴 또는 걷기 30분 추가(고강도 4회는 회복 부담).</li><li><b>기록</b>: 매주 같은 조건(아침 공복·화장실 후)에 체중·허리둘레(배꼽 높이), 4주마다 체성분 측정.</li></ul>';
+
+    box.innerHTML = html;
+  }
+
+  function renderResult3(r) {
+    var box = $('result3');
+    if (r.status === 'none') {
+      box.innerHTML = '<p class="note">목표 체지방률이 현재보다 낮지 않아 감량 페이스 시나리오를 계산하지 않습니다. 현재 체지방률 ' + r1(r.bf) + '%, 유지 칼로리 약 ' + comma(r.tdee) + ' kcal.</p>';
+      return;
+    }
+    var rates = [0.005, 0.0075, 0.01];
+    var labels = ['0.5%/주 (표준)', '0.75%/주', '1.0%/주 (최대)'];
+    var rows = [];
+    var best = 0, bestDiff = 1e9;
+    for (var i = 0; i < rates.length; i++) {
+      var lossKg = r.weight * rates[i] * (r.days / 7);
+      var newW = r.weight - lossKg;
+      var newFat = r.fat - lossKg;
+      var newBf = newFat / newW * 100;
+      rows.push({ lossKg: lossKg, newW: newW, newBf: newBf });
+      var diff = Math.abs(newBf - r.target);
+      if (diff < bestDiff) { bestDiff = diff; best = i; }
+    }
+    var html = '<div class="tablewrap"><table class="fit" id="ex-scenario"><thead><tr><th>주당 페이스</th><th>감량 지방</th><th>예상 체중</th><th>예상 체지방률</th></tr></thead><tbody>';
+    for (var j = 0; j < rows.length; j++) {
+      var bf = rows[j].newBf;
+      var bfText = r1(bf) + '%' + (bf < r.essential ? ' ⚠ 하한 미만' : '');
+      html += '<tr' + (j === best ? ' class="me"' : '') + '><td>' + labels[j] + (j === best ? ' ← 목표 근접' : '') + '</td><td>' + r2(rows[j].lossKg) + ' kg</td><td>' + r2(rows[j].newW) + ' kg</td><td>' + bfText + '</td></tr>';
+    }
+    html += '</tbody></table></div>';
+    html += '<p class="note">※ ' + comma(r.days) + '일 동안의 감량 지방·예상 체중·예상 체지방률입니다. 제지방량(근육·뼈·수분)은 그대로 유지된다고 가정한 단순 환산입니다(1kg 지방 = 7,700kcal). 실제로는 대사 적응으로 감량이 점점 둔해지고(Hall 2008), 초기 수분 감소로 첫 1~2주가 더 빠르게 보일 수 있습니다. ⚠ 하한 미만 = 필수 지방(남 5%·여 13%) 아래로 계산되는 페이스로 권장하지 않습니다.</p>';
+    box.innerHTML = html;
+  }
+
+  function buildSummary(r) {
+    var L = [];
+    L.push('[계산해봄 · 다이어트 칼로리 & 홈트 루틴 계산기]');
+    L.push((r.sex === 'M' ? '남성' : '여성') + ' 만 ' + r.age + '세 · ' + r.height + 'cm · ' + r.weight + 'kg · 체지방률 ' + r1(r.bf) + '% (지방 ' + r2(r.fat) + 'kg · 제지방 ' + r2(r.lbm) + 'kg · BMI ' + r1(r.bmi) + ')');
+    L.push('BMR: Mifflin ' + comma(r.mifflin) + ' · Katch-McArdle ' + comma(r.katch) + ' kcal → 적용 ' + comma(r.bmr) + ' kcal');
+    L.push('TDEE: ' + comma(r.tdee) + ' kcal (활동계수 ' + r.af + ' · ' + r.actLabel + ')');
+    if (r.status === 'none') {
+      L.push('목표 체지방률 ' + r1(r.target) + '% — 현재 이하라 감량 적자 없음 · 유지 칼로리 ' + comma(r.tdee) + ' kcal');
+    } else {
+      L.push('목표 체지방률 ' + r1(r.target) + '% → 목표 체중 ' + r2(r.goalW) + 'kg · 감량 필요 지방 ' + r2(r.loss) + 'kg(약 ' + comma(r.total) + ' kcal)');
+      L.push('남은 기간 ' + comma(r.days) + '일 → 하루 적자 ' + comma(r.deficit) + ' kcal · 주 ' + r2(r.paceKg) + 'kg(' + r2(r.pacePct) + '%/주) · ' + SIGNAL[r.status].icon + ' ' + SIGNAL[r.status].title);
+      L.push('권장 기간: 최소 ' + r.minDays + '일 · 표준 ' + r.stdDays + '일 · ' + r.days + '일 도달 가능 체지방률 최대 감량 ' + r1(r.bfMax) + '%~표준 ' + r1(r.bfStd) + '%' + (r.capMax ? ' (건강 하한 적용)' : ''));
+      L.push('운동: 홈트 주 3회 ' + LEVEL_LABEL[r.lv] + '(1회 ' + comma(r.sessionKcal) + ' kcal) + 걷기 주 ' + r.walks + '회 ' + r.walkMin + '분(1회 ' + comma(r.walkKcal) + ' kcal) → 하루 평균 ' + comma(r.dailyExercise) + ' kcal');
+      L.push('식사로 채울 적자 ' + comma(r.dietDef) + ' kcal → 권장 섭취 ' + comma(r.intake) + ' kcal/일 (하한 ' + comma(r.floor) + ' kcal)');
+      L.push('단백질 ' + Math.round(r.weight * 1.6) + '~' + Math.round(r.weight * 2.2) + ' g/일');
+    }
+    L.push('홈트: 5동작(턱걸이·푸시업·불가리안 스플릿 스쿼트·한 다리 브릿지·행잉 레그레이즈) × ' + r.rounds + '바퀴 · 라운드 휴식 90초 · 주 3회(최소 2회)');
+    L.push('결손 시 10분 미니 루틴: 푸시업 2 · 스플릿 스쿼트 2 · 글루트 브릿지 2 · 데드버그 2세트(휴식 60초, 약 ' + comma(r.miniKcal) + ' kcal)');
+    L.push('※ 표준 공식 기반 참고용 모의계산 · 의학적 조언 아님 · 입력값 서버 전송 없음');
+    L.push('https://cranbeldor.github.io/body-recomp-2027/');
+    return L.join('\n');
+  }
+
+  function calc() {
+    var inp = readInput();
+    var errs = validate(inp);
+    if (errs.length) {
+      $('result1').innerHTML = '<div class="err"><b>입력값을 확인해 주세요.</b> ' + errs.join(', ') + '</div>';
+      $('result2').innerHTML = '<p class="note">입력값을 고치면 루틴이 바로 계산됩니다.</p>';
+      $('result3').innerHTML = '';
+      $('summaryBox').textContent = '입력값을 확인해 주세요: ' + errs.join(', ');
+      return;
+    }
+    var r = simulate(inp);
+    renderResult1(r);
+    renderResult2(r);
+    renderResult3(r);
+    $('summaryBox').textContent = buildSummary(r);
+  }
+
+  function setV(id, v) { $(id).value = v; }
+
+  function demoA() {
+    setV('sex', 'M'); setV('age', '34'); setV('height', '182'); setV('weight', '83'); setV('bodyfat', '35');
+    setV('targetbf', '27'); setV('days', '100'); setV('activity', 'light'); setV('formula', 'mifflin');
+    setV('walkCount', '5'); setV('walkMin', '30'); setV('level', 'auto');
+    calc();
+  }
+  function demoB() {
+    setV('sex', 'F'); setV('age', '29'); setV('height', '160'); setV('weight', '62'); setV('bodyfat', '32');
+    setV('targetbf', '26'); setV('days', '180'); setV('activity', 'sedentary'); setV('formula', 'mifflin');
+    setV('walkCount', '5'); setV('walkMin', '30'); setV('level', 'auto');
+    calc();
+  }
+  function demoC() {
+    setV('sex', 'M'); setV('age', '30'); setV('height', '175'); setV('weight', '68'); setV('bodyfat', '12');
+    setV('targetbf', '8'); setV('days', '60'); setV('activity', 'moderate'); setV('formula', 'mifflin');
+    setV('walkCount', '5'); setV('walkMin', '30'); setV('level', 'auto');
+    calc();
+  }
+  function demoD() {
+    setV('sex', 'F'); setV('age', '40'); setV('height', '160'); setV('weight', '55'); setV('bodyfat', '28');
+    setV('targetbf', '30'); setV('days', '100'); setV('activity', 'sedentary'); setV('formula', 'mifflin');
+    setV('walkCount', '5'); setV('walkMin', '30'); setV('level', 'auto');
+    calc();
+  }
+
+  function copySummary() {
+    var txt = $('summaryBox').textContent;
+    var st = $('copyStatus');
+    var ok = false;
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = txt;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, txt.length);
+      ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (e) { ok = false; }
+    if (ok) { st.textContent = '복사됨 ✓'; return; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () { st.textContent = '복사됨 ✓'; }, function () {
+        st.textContent = '복사하지 못했습니다. 결과 요약을 직접 선택해 복사해 주세요.';
+      });
+      return;
+    }
+    st.textContent = '복사하지 못했습니다. 결과 요약을 직접 선택해 복사해 주세요.';
+  }
+
+  /* ── 90초 / 5초 타이머 ── */
+  var timerId = null, timerEnd = 0, timerTotal = 0;
+  function fmtSec(s) {
+    var m = Math.floor(s / 60), ss = s % 60;
+    return (m < 10 ? '0' : '') + m + ':' + (ss < 10 ? '0' : '') + ss;
+  }
+  function beep() {
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!window.__brAudio) window.__brAudio = new AC();
+      var ac = window.__brAudio;
+      if (ac.state === 'suspended' && ac.resume) ac.resume();
+      var o = ac.createOscillator();
+      var g = ac.createGain();
+      o.type = 'sine';
+      o.frequency.value = 880;
+      g.gain.value = 0.08;
+      o.connect(g);
+      g.connect(ac.destination);
+      o.start();
+      o.stop(ac.currentTime + 0.2);
+    } catch (e) { /* 무음 실패 허용 */ }
+  }
+  function stopTimer() {
+    if (timerId !== null) { clearInterval(timerId); timerId = null; }
+  }
+  function timerTick() {
+    var leftMs = timerEnd - Date.now();
+    var left = Math.max(0, Math.ceil(leftMs / 1000));
+    $('timerDisplay').textContent = fmtSec(left);
+    var pct = timerTotal > 0 ? Math.max(0, Math.min(100, (1 - leftMs / (timerTotal * 1000)) * 100)) : 0;
+    $('timerFill').style.width = pct.toFixed(1) + '%';
+    if (leftMs <= 0) {
+      stopTimer();
+      $('timerDisplay').textContent = '00:00';
+      $('timerFill').style.width = '100%';
+      $('timerNote').textContent = timerTotal === 90 ? '90초 휴식 완료! 다음 바퀴를 시작하세요.' : '카운트다운 완료! 다음 동작을 시작하세요.';
+      beep();
+    }
+  }
+  function startTimer(sec) {
+    stopTimer();
+    timerTotal = sec;
+    timerEnd = Date.now() + sec * 1000;
+    $('timerNote').textContent = sec === 90 ? '90초 라운드 휴식 중 — 0초가 되면 알림음이 납니다.' : '5초 카운트다운 중 — 다음 동작 준비.';
+    timerTick();
+    timerId = setInterval(timerTick, 200);
+  }
+  function resetTimer() {
+    stopTimer();
+    timerTotal = 90;
+    $('timerDisplay').textContent = '01:30';
+    $('timerFill').style.width = '0%';
+    $('timerNote').textContent = '동작 5개를 쉬지 않고 1바퀴 → 90초 휴식 → 3바퀴. 5초 버튼은 다음 동작 시작 전 카운트다운용입니다.';
+  }
+
+  $('btnCalc').addEventListener('click', calc);
+  $('btnDemoA').addEventListener('click', demoA);
+  $('btnDemoB').addEventListener('click', demoB);
+  $('btnDemoC').addEventListener('click', demoC);
+  $('btnDemoD').addEventListener('click', demoD);
+  $('btnReset').addEventListener('click', demoA);
+  $('btnCopy').addEventListener('click', copySummary);
+  $('btnTimer90').addEventListener('click', function () { startTimer(90); });
+  $('btnTimer5').addEventListener('click', function () { startTimer(5); });
+  $('btnTimerStop').addEventListener('click', resetTimer);
+  var inputs = document.querySelectorAll('input, select');
+  for (var k = 0; k < inputs.length; k++) {
+    inputs[k].addEventListener('change', calc);
+  }
+
+  resetTimer();
+  calc();
+})();
+</script>
+</body>
+</html>
