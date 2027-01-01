@@ -1,0 +1,1917 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>2027 재건축·재개발 분담금·비례율 계산기 | 계산해봄</title>
+<meta name="description" content="2027년 재건축·재개발 분담금을 비례율·권리가액으로 계산하고 재건축부담금(초과이익환수 5구간·1세대1주택 감경), 조합원 취득세 2.8%·재개발 감면, 이주비 이자, 총 추가투입·수익률까지 무료로 계산합니다.">
+<meta name="theme-color" content="#123a63">
+<meta name="keywords" content="2027 재건축·재개발 분담금 계산기, 재건축·재개발 분담금, 재건축 분담금, 재개발 분담금, 비례율, 비례율 계산기, 권리가액, 조합원 분담금, 추정 분담금, 재건축부담금, 재건축초과이익 환수, 재초환 8000만원, 1세대 1주택 장기보유 감경, 취득세, 재개발 취득세 감면, 농어촌특별세 85㎡, 이주비, 이주비 대출 40%, 1기 신도시 재건축, 2027 특별정비구역 99017호, 조합원 분양가, 청산금, 손익분기 비례율, 총사업비 민감도, 2027 재건축 계산기">
+<meta name="author" content="계산해봄">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="naver-site-verification" content="a1fa47b4f48c183cfce4399f5d0ff42ca47b0bed" />
+<link rel="canonical" href="https://cranbeldor.github.io/rebuild-contribution-2027/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="계산해봄 - 2027 제도변경 무료 계산기">
+<meta property="og:title" content="2027 재건축·재개발 분담금·비례율 계산기">
+<meta property="og:description" content="비례율 → 권리가액 → 평형별 분담금·환급금을 자동 계산하고 재건축부담금(8,000만원 면제·10~50% 누진·10~70% 감경), 조합원 취득세 2.8%·재개발 감면, 이주비 이자, 수익률까지 무료로 계산합니다.">
+<meta property="og:url" content="https://cranbeldor.github.io/rebuild-contribution-2027/">
+<meta property="og:image" content="https://cranbeldor.github.io/og/og-rebuild-contribution-2027.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="계산해봄 — 2027 재건축·재개발 분담금·비례율 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 재건축·재개발 분담금·비례율 계산기">
+<meta name="twitter:description" content="2027년 재건축·재개발 비례율·권리가액·추정 분담금, 재건축부담금 5구간 누진·1세대1주택 장기보유 감경, 조합원 취득세·재개발 감면, 이주비 한도·이자를 100% 브라우저에서 무료로 계산합니다.">
+<meta name="twitter:image" content="https://cranbeldor.github.io/og/og-rebuild-contribution-2027.png">
+<meta name="twitter:image:alt" content="계산해봄 — 2027 재건축·재개발 분담금·비례율 계산기">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23123a63'/%3E%3Cpath d='M9 10h14v4H9zm0 7h4v5H9zm5 0h4v5h-4zm5 0h4v5h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2027 재건축·재개발 분담금·초과이익환수 계산기 (계산해봄)",
+  "url": "https://cranbeldor.github.io/rebuild-contribution-2027/",
+  "description": "2027년 재건축·재개발 비례율·권리가액·조합원 분양가·추정 분담금을 계산하고, 재건축부담금(초과이익환수 5구간 누진·1세대1주택 장기보유 감경), 조합원 취득세(2.8%·재개발 감면), 이주비 한도·이자, 자금계획·수익률까지 계산합니다.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "dateModified": "2027-01-02",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "featureList": [
+    "비례율 = (총수입 − 총사업비) ÷ 종전자산 총가액, 사업성 진단, 손익분기 비례율·총사업비·총수입, 총사업비 ±15% 민감도 7행",
+    "권리가액 = 내 종전자산 × 비례율, 평형별(3개) 분담금·환급금 비교, 비례율 90~120% 민감도, 내 종전자산 +10% 재평가 효과",
+    "조합원 취득세 — 원시취득 2.8% + 지방교육세 0.16% + 농어촌특별세 0.2%(85㎡ 초과), 재개발 원조합원 1가구1주택 감면(60㎡ 이하 75%·60~85㎡ 50%)",
+    "재건축부담금 — 초과이익 → 1인당 평균이익 → 5구간 누진(8,000만원 면제·10~50%), 1세대1주택 장기보유 감경(6~20년 10~70%), 60세 이상 납부유예",
+    "이주비 대출 한도 MAX(종전, 종후) × 40%·단리 이자, 자금계획(총 추가투입·순이익·수익률·본전 완공 시세), 총사업비 증액 시나리오",
+    "제도 기준 체크 — 정비사업비 10% 이상 증가 시 조합원 3분의 2 의결(도시정비법 §45④), 분담금 추산액 20% 이상 증가 시 공공기관 타당성 검증(§78③2), SVG 차트 2종, 결과 복사, 예시 A·B·C"
+  ],
+  "publisher": { "@type": "Organization", "name": "계산해봄", "url": "https://cranbeldor.github.io/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "계산해봄", "item": "https://cranbeldor.github.io/" },
+    { "@type": "ListItem", "position": 2, "name": "2027 재건축·재개발 분담금·비례율 계산기", "item": "https://cranbeldor.github.io/rebuild-contribution-2027/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "재건축 분담금은 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "분담금 = 조합원 분양가 − 권리가액이고, 권리가액 = 내 종전자산 감정평가액 × 비례율입니다. 비례율 = (사업완료 후 총수입 − 총사업비) ÷ 종전자산 총가액으로 계산합니다(도시정비법 시행규칙 별지 제6호서식). 예를 들어 분양가 9억 원, 권리가액 642,857,143원이면 추정 분담금은 257,142,857원입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "비례율이 100%면 무슨 뜻인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "사업완료 후 가치가 종전자산과 같다는 뜻으로, 권리가액이 종전자산과 같아집니다. 100%보다 낮으면 권리가액이 종전자산보다 작아져 같은 분양가에서 분담금이 커지고, 100%를 넘으면 권리가액이 종전자산보다 커집니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "권리가액과 청산금은 같은 건가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "다릅니다. 권리가액은 관리처분 단계에서 내 몫을 추산한 금액이고, 청산금은 이전고시 후 종전 가격과 분양받은 가격의 차액으로 최종 확정되는 법률 용어입니다(도시정비법 §89①). 이 계산기의 분담금·환급금도 관리처분계획 기준 추산액입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "평형을 바꾸면 분담금이 얼마나 달라지나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "권리가액은 같은데 조합원 분양가가 달라지므로 분담금 = 분양가 − 권리가액이 평형별로 달라집니다. 위 계산기의 평형별 비교표에서 59㎡·84㎡·114㎡ 세 평형의 분담금과 환급금을 동시에 볼 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "분담금이 0이 되는 분양가는 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "손익분기 분양가 = 권리가액이고, 손익분기 비례율 = 분양가 ÷ 내 종전자산입니다. 예시 A(내 종전자산 6억 원, 분양가 9억 원)에서는 손익분기 비례율이 150%이고, 비례율이 150% 이상이면 같은 분양가에서 분담금이 0 이하가 됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "공사비가 오르면 내 분담금이 얼마나 늘어나나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "총사업비가 늘어난 만큼 내 분담금은 정확히 그 증가액 × (내 종전자산 ÷ 종전자산 총가액)만큼 늘어납니다. 예시 A에서 총사업비가 10% 늘면 분담금은 38,571,429원 늘어나 295,714,286원이 됩니다. 총사업비 ±15% 민감도 표에서 구간별로 확인할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "조합원 취득세는 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "신축 건축물은 원시취득 2.8% + 지방교육세 0.16%에 전용 85㎡를 초과하면 농어촌특별세 0.2%가 붙어 85㎡ 이하 2.96%, 85㎡ 초과 3.16%입니다. 과세표준은 분양가가 아니라 조합이 제공하는 신축비용 안분액입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "재개발은 취득세 감면이 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 정비구역지정 고시일 현재 소유자인 원조합원이 재개발로 1가구 1주택이 되면 전용 60㎡ 이하 75%, 60㎡ 초과 85㎡ 이하 50% 경감됩니다(지특법 §74⑤3, 2028-12-31까지). 재건축·승계조합원·다주택자는 해당 없습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "재건축부담금은 언제 0이 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "조합원 1인당 평균이익이 8,000만 원 이하면 면제됩니다. 이를 넘으면 초과분에 10~50% 누진 부과율이 적용됩니다(재초환법 §12). 예를 들어 1인당 평균이익이 2억 원이면 1인당 부담금은 2,100만 원입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "재건축부담금 감경은 어떻게 받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "부과종료시점(준공인가일)에 1세대 1주택자이고 대상주택을 6년 이상 보유하면 6~7년 10%부터 20년 이상 70%까지 감경됩니다(재초환법 §14의2). 1인당 부담금 2,100만 원을 10년 보유하면 1,050만 원, 20년 보유하면 630만 원입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "60세 이상이면 납부를 미룰 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "준공인가일 기준 60세 이상 1세대 1주택자이면 담보를 제공하고 신청해 납부유예를 받을 수 있습니다(재초환법 §17의2). 납부유예는 장기보유 감경과 별개의 제도입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "이주비 대출은 얼마까지 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2026-08-13 주택 신속공급 방안은 이주비 대출 LTV 담보가치를 종전 또는 종후자산평가액 중 큰 금액 기준 40%로 정했습니다. 이 계산기는 MAX(내 종전자산, 조합원 분양가) × 40%로 한도를 계산하며, 실제 한도와 금리는 금융회사 심사에 따릅니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "공사비가 10% 넘게 늘면 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "정비사업비가 10% 이상(생산자물가상승률분·손실보상금액 제외) 늘어나는 안건은 조합원 3분의 2 이상 찬성으로 의결해야 합니다(도시정비법 §45④). 위 계산기의 제도 기준 체크에서 변경 후 총사업비를 넣으면 자동으로 판정합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "분담금이 크게 늘면 검증을 받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "조합원 분담규모가 분양신청 때 알린 분담금 추산액 총액 대비 20% 이상(대통령령 비율 이상) 증가하면 시장·군수등이 공공기관에 관리처분계획 타당성 검증을 요청해야 합니다(도시정비법 §78③). 대통령령이 정하는 비율은 관할 지자체 확인이 필요합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년 1기 신도시는 얼마나 진행되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "국토교통부가 2026-12-21 2027년도 특별정비구역 지정 가능물량 99,017호(분당 15,420·일산 31,012·평촌 13,762·중동 23,568·산본 15,255)를 확정했고, 2027년이 1기 신도시 첫 착공 목표연도입니다. 실제 지정은 주민제안·도시계획위원회 심의를 통과한 구역에만 적용됩니다."
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+    --ink:#132340; --sub:#5d6b85; --line:#e2e8f2; --bg:#f3f6fb; --card:#ffffff;
+    --brand:#123a63; --brand2:#1c5c96; --accent:#0f8f7f; --soft:#eef3fa;
+    --ok:#0b7a5c; --okbg:#e8f6f1; --warnbg:#fff8ef; --warnline:#f0dcc4;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  [hidden]{display:none!important}
+  html,body{margin:0; padding:0}
+  body{
+    background:var(--bg); color:var(--ink); line-height:1.55;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:15px; -webkit-text-size-adjust:100%; word-break:keep-all;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 14px 56px}
+  header{padding:26px 0 6px}
+  .kicker{display:inline-block; margin:0 0 10px; padding:4px 10px; border-radius:999px;
+    background:#e3edf9; color:var(--brand2); font-size:12px; font-weight:700; letter-spacing:.02em}
+  h1{font-size:24px; line-height:1.3; margin:0 0 10px; letter-spacing:-.02em}
+  h1 small{display:block; font-size:14px; font-weight:600; color:var(--sub); margin-top:6px; letter-spacing:0}
+  .lead{margin:0 0 12px; color:#3d4a63; font-size:14px}
+  .answer{background:#e8f1fb; border:1px solid #cfe0f5; color:#173b62; border-radius:12px; padding:11px 13px; font-size:13px; line-height:1.6; margin:0 0 12px}
+  .answer b{font-weight:800}
+  .notice{
+    background:var(--warnbg); border:1px solid var(--warnline); color:#7a4a1d;
+    border-radius:12px; padding:11px 13px; font-size:12.5px; line-height:1.5; margin:0 0 14px;
+  }
+  .private{display:flex; gap:8px; align-items:flex-start; font-size:12.5px; color:var(--sub); margin:0 0 18px}
+  .private b{color:var(--ok)}
+  .dot{flex:0 0 auto; width:7px; height:7px; border-radius:50%; background:var(--ok); margin-top:7px}
+  section.card{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:18px 16px; margin:0 0 14px; box-shadow:0 1px 2px rgba(16,24,40,.03);
+  }
+  h2{font-size:17px; line-height:1.35; margin:0 0 4px; letter-spacing:-.01em}
+  .step{display:flex; align-items:center; gap:9px; margin:0 0 2px}
+  .step .n{flex:0 0 auto; width:22px; height:22px; border-radius:50%; background:var(--brand); color:#fff;
+    font-size:12px; font-weight:800; display:inline-flex; align-items:center; justify-content:center}
+  .step-sub{font-size:12.5px; color:var(--sub); margin:4px 0 14px}
+  .grid{display:grid; grid-template-columns:1fr; gap:12px}
+  @media(min-width:620px){ .grid{grid-template-columns:1fr 1fr} .grid .full{grid-column:1/-1} }
+  .field{display:block}
+  .field > span{display:block; font-size:12.5px; font-weight:700; color:#33425c; margin:0 0 5px}
+  .field > span small{display:block; font-weight:500; font-size:11.5px; color:var(--sub); margin-top:2px}
+  input[type=text],input[type=number],input[type=date],select{
+    width:100%; border:1px solid #cdd7e6; border-radius:10px; padding:11px 12px;
+    font-size:16px; background:#fff; color:var(--ink); font-family:inherit;
+  }
+  input:focus,select:focus{outline:2px solid #9cc2ef; outline-offset:1px; border-color:var(--brand2)}
+  .chk{display:flex; align-items:flex-start; gap:8px; font-size:13.5px; padding:8px 0; color:#33425c}
+  .chk input{flex:0 0 auto; width:18px; height:18px; accent-color:var(--brand2); margin-top:2px}
+  .subhead{font-size:12.5px; font-weight:800; color:var(--brand); margin:16px 0 8px; padding-top:12px; border-top:1px dashed var(--line)}
+  .subhead:first-of-type{border-top:none; padding-top:0; margin-top:14px}
+  .actions{display:flex; gap:8px; flex-wrap:wrap; margin-top:16px}
+  button{font-family:inherit; font-size:14px; font-weight:700; border-radius:10px; padding:12px 18px;
+    border:1px solid transparent; cursor:pointer}
+  .btn-main{background:var(--brand); color:#fff; flex:1 1 170px}
+  .btn-main:hover{background:#0e2f52}
+  .btn-ghost{background:#fff; border-color:#cdd7e6; color:var(--brand)}
+  .btn-ghost:hover{background:var(--soft)}
+  .btn-sm{padding:9px 14px; font-size:13px}
+  .badge{display:inline-flex; align-items:center; gap:6px; border-radius:999px; padding:5px 12px;
+    font-size:12.5px; font-weight:800; letter-spacing:-.01em}
+  .badge.gen{background:#e8f1fb; color:#1c5c96}
+  .badge.pref{background:var(--okbg); color:var(--ok)}
+  .badge.local{background:#fff3dc; color:#8a5400}
+  .badge.none{background:#eef0f4; color:#475467}
+  .badge.block{background:#fdeceb; color:#b3261e}
+  .typehead{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin:0 0 6px}
+  .typehead .label{font-size:12px; color:var(--sub); font-weight:700}
+  .typebig{font-size:21px; font-weight:800; letter-spacing:-.02em; margin:2px 0 2px}
+  .typemeta{font-size:12.5px; color:var(--sub); margin:0 0 10px}
+  .kpis{display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin:12px 0}
+  @media(min-width:620px){ .kpis{grid-template-columns:repeat(4,1fr)} }
+  .kpi{background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:11px 12px}
+  .kpi .k{font-size:11.5px; color:var(--sub); font-weight:700; line-height:1.35}
+  .kpi .v{font-size:16px; font-weight:800; letter-spacing:-.02em; margin-top:3px; word-break:keep-all}
+  .kpi.main{background:#0f2d4f; border-color:#0f2d4f; color:#fff}
+  .kpi.main .k{color:#a9c4e2}
+  .kpi.main .v{font-size:18px; color:#fff}
+  .stat{display:flex; justify-content:space-between; align-items:baseline; gap:10px; font-size:13.5px; padding:7px 0; border-bottom:1px dashed var(--line)}
+  .stat:last-of-type{border-bottom:none}
+  .stat b{font-weight:800; white-space:nowrap; flex:0 0 auto}
+  .stat .s{color:var(--sub); flex:1 1 auto; min-width:0}
+  .tablewrap{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:8px 0 0; border:1px solid var(--line); border-radius:12px}
+  table{border-collapse:collapse; width:100%; min-width:540px; font-size:13px}
+  th,td{padding:9px 10px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap}
+  th:first-child,td:first-child{text-align:left}
+  thead th{background:var(--soft); font-size:12px; color:#33425c; font-weight:700}
+  tbody tr:last-child td{border-bottom:none}
+  tr.me td{background:#fff8e6; font-weight:800}
+  table.wrap{min-width:0; white-space:normal}
+  table.wrap th,table.wrap td{white-space:normal; vertical-align:top; text-align:left}
+  table.wrap td:first-child{width:26%}
+  table.fit{min-width:0}
+  #ex-examples{table-layout:fixed; min-width:0}
+  #ex-examples th,#ex-examples td{white-space:normal; vertical-align:top; text-align:left; font-size:12px; padding:8px 7px}
+  #ex-examples th:first-child,#ex-examples td:first-child{width:24%}
+  table.fit th,table.fit td{white-space:normal; vertical-align:top}
+  table.fit td,table.fit th{text-align:left}
+  .scrollhint{font-size:11.5px; color:var(--sub); margin:6px 0 0}
+  .note{font-size:12px; color:var(--sub); margin:10px 0 0; line-height:1.5}
+  .err{background:#fdeceb; border:1px solid #f5c2bd; color:#b3261e; border-radius:10px; padding:10px 12px; font-size:13px}
+  .okbox{background:var(--okbg); border:1px solid #bfe3d6; color:#0a5c45; border-radius:10px; padding:10px 12px; font-size:13px; margin:8px 0 0}
+  .warnbox{background:var(--warnbg); border:1px solid var(--warnline); color:#7a4a1d; border-radius:10px; padding:10px 12px; font-size:13px; margin:8px 0 0}
+  ul.facts{margin:10px 0 0; padding-left:18px; font-size:13.5px; color:#33425c}
+  ul.facts li{margin:0 0 6px}
+  .srclist{margin:10px 0 0; padding-left:20px; font-size:12.5px; color:#33425c}
+  .srclist li{margin:0 0 6px; word-break:break-all}
+  .srclist a{color:var(--brand2)}
+  details{border:1px solid var(--line); border-radius:12px; padding:0 14px; margin:8px 0; background:#fff}
+  summary{cursor:pointer; font-weight:700; font-size:14px; padding:13px 0; list-style:none;
+    display:flex; justify-content:space-between; gap:10px; align-items:flex-start}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:'+'; color:var(--brand2); font-weight:800; flex:0 0 auto}
+  details[open] summary::after{content:'−'}
+  details p{margin:0; padding:0 0 13px; font-size:13.5px; color:#33425c}
+  .chart{width:100%; height:auto; display:block; margin:12px 0 2px}
+  .ch-t{font-size:12.5px; font-weight:700; fill:#132340}
+  .ch-l{font-size:11px; fill:#5d6b85}
+  .ch-v{font-size:12px; font-weight:800; fill:#132340}
+  .ch-bg{fill:#eef3fa}
+  .copyrow{display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:6px 0 0}
+  .copyok{font-size:12.5px; color:var(--ok); font-weight:700}
+  .summary{background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:11px 12px;
+    font-size:12.5px; line-height:1.65; white-space:pre-wrap; margin:12px 0 0; color:#33425c}
+  footer{margin-top:22px; border-top:1px solid var(--line); padding-top:16px}
+  .footnav{display:flex; flex-wrap:wrap; gap:6px 12px; font-size:12.5px; margin:0 0 12px}
+  .footnav a{color:var(--brand2); text-decoration:none}
+  .footnav a:hover{text-decoration:underline}
+  .partner{font-size:12.5px; color:#33425c; margin:0 0 12px}
+  .partner a{color:var(--brand2); font-weight:700; text-decoration:none}
+  .copy{font-size:11.5px; color:var(--sub); margin:10px 0 0}
+  @media (prefers-reduced-motion:no-preference){ html{scroll-behavior:smooth} }
+  @media (min-width:900px){ .scrollhint{display:none} }
+  @media (max-width:560px){
+    .stat{font-size:12.5px}
+    .typebig{font-size:19px}
+  }
+
+  /* 8호 rebuild-contribution-2027 추가 — 표 고정폭·KPI 숫자 줄바꿈 */
+  .kpi .v{font-size:15.5px; overflow-wrap:anywhere}
+  .kpi.main .v{font-size:16px}
+  #ex-examples td{overflow-wrap:anywhere; word-break:normal}
+  #ex-newtown{table-layout:fixed}
+  #ex-newtown th:nth-child(1),#ex-newtown td:nth-child(1){width:34%}
+  #ex-newtown th:nth-child(2),#ex-newtown td:nth-child(2){width:30%}
+  #ex-newtown th,#ex-newtown td{white-space:normal; overflow-wrap:anywhere}
+  #ex-exampleA{table-layout:fixed}
+  #ex-exampleA th:nth-child(1),#ex-exampleA td:nth-child(1){width:24%}
+  #ex-exampleA th:nth-child(2),#ex-exampleA td:nth-child(2){width:31%}
+  #ex-exampleA th:nth-child(3),#ex-exampleA td:nth-child(3){width:45%}
+  #ex-exampleA th,#ex-exampleA td{white-space:normal; overflow-wrap:anywhere; font-size:12px; padding:8px 6px}
+  #ex-levy{table-layout:fixed}
+  #ex-levy th:nth-child(1),#ex-levy td:nth-child(1){width:14%}
+  #ex-levy th:nth-child(2),#ex-levy td:nth-child(2){width:21%}
+  #ex-levy th:nth-child(3),#ex-levy td:nth-child(3){width:9%}
+  #ex-levy th:nth-child(4),#ex-levy td:nth-child(4){width:29%}
+  #ex-levy th:nth-child(5),#ex-levy td:nth-child(5){width:27%}
+  #ex-levy th,#ex-levy td{white-space:normal; overflow-wrap:anywhere; font-size:11.5px; padding:7px 5px}
+  #ex-relief th,#ex-relief td{white-space:normal}
+  #ex-acq td,#ex-acq th{white-space:normal}
+  #ex-structure td,#ex-structure th{white-space:normal}
+  #dyn-sens,#dyn-plans,#dyn-bsens,#dyn-levysens{white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="kicker">2027 제도변경 무료 계산기 · 계산해봄</span>
+    <h1>2027 재건축·재개발 분담금·초과이익환수 계산기
+      <small>비례율 → 권리가액 → 평형별 분담금 · 재건축부담금 8,000만원 면제·10~50% 누진·10~70% 감경 · 조합원 취득세 2.8% · 이주비 40%</small>
+    </h1>
+    <p class="lead">총수입·총사업비·종전자산 총액, 내 종전자산과 평형별 분양가만 넣으면 <b>비례율</b>과 <b>내 권리가액</b>, <b>선택 평형 추정 분담금(환급금)</b>을 계산합니다. 여기에 <b>조합원 취득세(원시취득 2.8%·재개발 감면)</b>, <b>재건축부담금(초과이익환수 5구간 누진·1세대1주택 장기보유 감경)</b>, <b>이주비 한도·이자</b>와 <b>총 추가투입·순이익·수익률</b>까지 한 번에 확인하세요.</p>
+    <div class="answer">
+      <b>핵심 결론 요약</b> — ① 비례율 = (총수입 − 총사업비) ÷ 종전자산 총가액, 권리가액 = 내 종전자산 × 비례율, 분담금 = 조합원 분양가 − 권리가액 ② 예시 A(총수입 1조 2,000억·총사업비 4,500억·종전자산 7,000억)면 비례율 <b>107.1429%</b>·권리가액 <b>642,857,143원</b>·분담금 <b>257,142,857원</b> ③ 조합원 취득세는 원시취득 <b>2.8%</b> + 지방교육세 <b>0.16%</b> + 농어촌특별세 <b>0.2%</b>(85㎡ 초과) → 85㎡ 이하 <b>2.96%</b>·85㎡ 초과 <b>3.16%</b>, 재개발 원조합원 1가구1주택은 60㎡ 이하 <b>75%</b>·60~85㎡ <b>50%</b> 감면 ④ 재건축부담금은 1인당 평균이익 <b>8,000만원 이하 면제</b>, 초과 시 <b>10~50% 누진</b>, 1세대1주택 6년 이상 보유 시 <b>10~70% 감경</b> ⑤ 이주비 한도는 <b>MAX(종전, 종후) × 40%</b>, 2027년 1기 신도시 특별정비구역 지정 가능물량은 <b>99,017호</b>입니다.
+    </div>
+    <div class="notice">※ 참고용 모의계산입니다. 2026-12-31 기준(2027-01-01 시행) 도시 및 주거환경정비법(법률 제21447호)·같은 법 시행규칙 별지 제6호서식(국토교통부령 제1561호)·지방세법(법률 제21308호)·지방세특례제한법(법률 제21738호)·농어촌특별세법(법률 제21611호)·재건축초과이익 환수에 관한 법률(법률 제21065호)·국토교통부 2026-12-21 보도(2027 특별정비구역 99,017호)·2026-08-13 주택 신속공급 방안을 반영했습니다. 실제 비례율·분담금·부과액은 관리처분계획과 조합·관할 지자체 확인이 필요합니다.</div>
+    <p class="private"><span class="dot" aria-hidden="true"></span><span>입력값은 <b>브라우저 안에서만</b> 계산되고 서버로 전송되지 않습니다. 회원가입·로그인·설치 없이 무료입니다.</span></p>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="s1-title">
+      <div class="step"><i class="n">1</i><h2 id="s1-title">구역·사업성 — 비례율·사업이득·손익분기</h2></div>
+      <p class="step-sub">총수입(종후자산 총액)·총사업비·종전자산 감정평가액 총액과 조합원 수를 넣으세요. 기본값은 가상사례 A(재건축 · 비례율 107.1429%)입니다.</p>
+      <div class="grid">
+        <label class="field"><span>사업 유형 <small>재개발은 재건축부담금 비대상 · 취득세 감면 대상</small></span>
+          <select id="project"><option value="재건축" selected>재건축</option><option value="재개발">재개발</option></select></label>
+        <label class="field"><span>조합원 수 (명) <small>재건축부담금 1인당 평균이익 계산</small></span>
+          <input type="text" id="members" value="2000" inputmode="numeric"></label>
+        <label class="field"><span>총수입 · 종후자산 총액 (원) <small>조합원분양 + 일반분양 + 보류지·상가 등 처분수입</small></span>
+          <input type="text" id="totalIncome" value="1200000000000" inputmode="numeric"></label>
+        <label class="field"><span>총사업비 (원) <small>공사비·설계·금융비 등</small></span>
+          <input type="text" id="totalCost" value="450000000000" inputmode="numeric"></label>
+        <label class="field"><span>종전자산 감정평가액 총액 (원) <small>사업시행계획인가 고시일 기준</small></span>
+          <input type="text" id="totalPrior" value="700000000000" inputmode="numeric"></label>
+        <label class="field"><span>변경 후 총사업비 (원) <small>의결 판정용 · 기본 4,950억(현재 대비 +10%)</small></span>
+          <input type="text" id="newCost" value="495000000000" inputmode="numeric"></label>
+        <label class="field"><span>총회 전 분담금 추산액 총액 (원) <small>검증 기준 비교용 · 모르면 0(확인 필요)</small></span>
+          <input type="text" id="prevShareTotal" value="0" inputmode="numeric"></label>
+        <label class="field"><span>변경 후 분담금 추산액 총액 (원) <small>검증 판정용 · 모르면 0</small></span>
+          <input type="text" id="newShareTotal" value="0" inputmode="numeric"></label>
+      </div>
+      <div id="result1" aria-live="polite" style="margin-top:14px"></div>
+    </section>
+
+    <section class="card" aria-labelledby="s2-title">
+      <div class="step"><i class="n">2</i><h2 id="s2-title">내 자산·평형 — 권리가액·추정 분담금</h2></div>
+      <p class="step-sub">내 종전자산 평가액, 전용면적, 평형 3개의 분양가와 선택 평형을 넣으세요. 과세표준은 분양가·분담금이 아니라 조합이 알려 준 신축비용 안분액입니다.</p>
+      <div class="grid">
+        <label class="field"><span>내 종전자산 평가액 (원) <small>감정평가액</small></span>
+          <input type="text" id="priorI" value="600000000" inputmode="numeric"></label>
+        <label class="field"><span>내 전용면적 (㎡) <small>취득세 감면·농특세 85㎡ 판정</small></span>
+          <input type="text" id="area" value="84" inputmode="decimal"></label>
+        <label class="field"><span>원조합원 여부 <small>재개발 감면은 원조합원만 적용</small></span>
+          <select id="member"><option value="원조합원" selected>원조합원</option><option value="승계조합원">승계조합원</option></select></label>
+        <div class="full">
+          <label class="chk"><input type="checkbox" id="oneHouse" checked> 1가구 1주택 여부 — 재개발 원조합원 취득세 감면(60㎡ 이하 75% · 60~85㎡ 50%)</label>
+        </div>
+        <label class="field"><span>평형 1 명칭 <small>예: 59㎡</small></span>
+          <input type="text" id="p1Name" value="59㎡"></label>
+        <label class="field"><span>평형 1 분양가 (원) <small>조합원 분양가</small></span>
+          <input type="text" id="p1Price" value="620000000" inputmode="numeric"></label>
+        <label class="field"><span>평형 2 명칭 <small>예: 84㎡</small></span>
+          <input type="text" id="p2Name" value="84㎡"></label>
+        <label class="field"><span>평형 2 분양가 (원) <small>조합원 분양가</small></span>
+          <input type="text" id="p2Price" value="900000000" inputmode="numeric"></label>
+        <label class="field"><span>평형 3 명칭 <small>예: 114㎡</small></span>
+          <input type="text" id="p3Name" value="114㎡"></label>
+        <label class="field"><span>평형 3 분양가 (원) <small>조합원 분양가</small></span>
+          <input type="text" id="p3Price" value="1250000000" inputmode="numeric"></label>
+        <label class="field"><span>선택 평형 <small>권리가액은 같고 분양가만 달라집니다</small></span>
+          <select id="sel"><option value="1">평형 1</option><option value="2" selected>평형 2</option><option value="3">평형 3</option></select></label>
+        <label class="field"><span>신축비용 안분액 · 취득세 과세표준 (원) <small>조합 제공 과세표준</small></span>
+          <input type="text" id="acqBase" value="320000000" inputmode="numeric"></label>
+        <label class="field"><span>완공 후 예상 시세 (원) <small>자금계획·수익률 계산</small></span>
+          <input type="text" id="finishValue" value="1200000000" inputmode="numeric"></label>
+      </div>
+      <div id="result2" aria-live="polite" style="margin-top:14px"></div>
+    </section>
+
+    <section class="card" aria-labelledby="s3-title">
+      <div class="step"><i class="n">3</i><h2 id="s3-title">취득세·이주비 — 감면·한도·이자</h2></div>
+      <p class="step-sub">이주비 금리와 기간, 실제 대출액을 넣으세요. 이주비 한도는 MAX(내 종전자산, 선택 평형 분양가) × 40%이며 실제 대출액은 한도까지만 반영합니다.</p>
+      <div class="grid">
+        <label class="field"><span>이주비 금리 (연 %) <small>단리 계산</small></span>
+          <input type="text" id="loanRate" value="4.5" inputmode="decimal"></label>
+        <label class="field"><span>이주비 기간 (개월) <small>이주 기간</small></span>
+          <input type="text" id="loanMonths" value="24" inputmode="numeric"></label>
+        <label class="field"><span>실제 이주비 대출액 (원) <small>한도를 넘으면 한도로 계산</small></span>
+          <input type="text" id="loanActual" value="360000000" inputmode="numeric"></label>
+      </div>
+      <div id="result3" aria-live="polite" style="margin-top:14px"></div>
+    </section>
+
+    <section class="card" aria-labelledby="s4-title">
+      <div class="step"><i class="n">4</i><h2 id="s4-title">재건축부담금 — 초과이익·감경·납부유예</h2></div>
+      <p class="step-sub">재건축을 선택했을 때만 계산합니다. 정상주택가격상승률은 부과개시~종료(최대 10년)의 <b>기간 누적 상승률(%)</b>이며 연 %가 아닙니다(예: 연 3%·10년 → 30 입력, 단리).</p>
+      <div class="grid">
+        <label class="field"><span>개시시점 주택가액 · 총액 (원) <small>최초 조합설립인가일 기준</small></span>
+          <input type="text" id="startValue" value="500000000000" inputmode="numeric"></label>
+        <label class="field"><span>종료시점 주택가액 · 총액 (원) <small>준공인가일 기준</small></span>
+          <input type="text" id="endValue" value="950000000000" inputmode="numeric"></label>
+        <label class="field"><span>정상주택가격상승률 (기간 누적 %) <small>연 % 아님 · 최대 10년(§8) · 단리</small></span>
+          <input type="text" id="normalRate" value="3" inputmode="decimal"></label>
+        <label class="field"><span>개발비용 · 총액 (원) <small>사업시행인가 이후 투입 개발비용</small></span>
+          <input type="text" id="devCost" value="150000000000" inputmode="numeric"></label>
+        <label class="field"><span>보유기간 (년) <small>6년 이상이면 10~70% 감경</small></span>
+          <input type="text" id="holdYears" value="10" inputmode="decimal"></label>
+        <label class="field"><span>준공인가일 기준 연령 (세) <small>60세 이상이면 납부유예 가능</small></span>
+          <input type="text" id="age" value="65" inputmode="numeric"></label>
+        <div class="full">
+          <label class="chk"><input type="checkbox" id="levyOneHouse" checked> 1세대 1주택 여부 — 재건축부담금 장기보유 감경(6~7년 10% ~ 20년 이상 70%)</label>
+        </div>
+      </div>
+      <div id="result4" aria-live="polite" style="margin-top:14px"></div>
+    </section>
+
+    <section class="card" aria-labelledby="s5-title">
+      <div class="step"><i class="n">5</i><h2 id="s5-title">자금계획·손익 — 총 추가투입·순이익·수익률</h2></div>
+      <p class="step-sub">위 입력값을 조합해 총 추가투입, 순이익, 수익률, 본전 완공 시세, 총사업비 증액 시나리오를 계산합니다.</p>
+      <div id="result5" aria-live="polite"></div>
+    </section>
+
+    <section class="card" aria-labelledby="s6-title">
+      <h2 id="s6-title">결과 요약 · 복사</h2>
+      <p class="step-sub">비례율·권리가액·분담금·취득세·재건축부담금·이주비·수익률을 한 번에 복사해 조합 총회·상담 메모에 붙여 넣을 수 있습니다.</p>
+      <div class="copyrow">
+        <button type="button" class="btn-ghost btn-sm" id="btnCopy">결과 복사</button>
+        <span id="copyStatus" class="copyok" aria-live="polite"></span>
+      </div>
+      <div class="summary" id="summaryBox">계산 중…</div>
+      <div class="actions">
+        <button type="button" class="btn-main" id="btnCalc">계산하기</button>
+        <button type="button" class="btn-ghost" id="btnDemoA">예시 A (재건축·기본값)</button>
+        <button type="button" class="btn-ghost" id="btnDemoB">예시 B (재개발·59㎡ 감면)</button>
+        <button type="button" class="btn-ghost" id="btnDemoC">예시 C (부담금 2억→2,100만)</button>
+        <button type="button" class="btn-ghost" id="btnReset">초기화</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="struct-title">
+      <h2 id="struct-title">2027 재건축·재개발 핵심 제도 한눈에</h2>
+      <p class="step-sub">도시 및 주거환경정비법(법률 제21447호)·시행규칙 별지 제6호서식·지방세법·지방세특례제한법·농어촌특별세법·재건축초과이익 환수에 관한 법률 기준입니다.</p>
+      <div class="tablewrap">
+        <table class="wrap" id="ex-structure">
+          <thead><tr><th>구분</th><th>산식·기준</th><th>핵심 포인트</th></tr></thead>
+          <tbody>
+            <tr><td>비례율</td><td>(총수입 − 총사업비) ÷ 종전자산 총가액</td><td>100%면 권리가액 = 종전자산. 시행규칙 별지 제6호서식 예시 산식</td></tr>
+            <tr><td>권리가액</td><td>분양대상자별 종전 토지·건축물 가격 × 비례율</td><td>평형과 무관하게 동일 · 원 단위 반올림</td></tr>
+            <tr><td>추정 분담금 / 환급금</td><td>조합원 분양가 − 권리가액</td><td>양수 = 추가 납부, 음수 = 환급(청산금은 이전고시 후 확정 §89①)</td></tr>
+            <tr><td>조합원 취득세</td><td>원시취득 2.8% + 지방교육세 0.16% + 농특세 0.2%(85㎡ 초과)</td><td>85㎡ 이하 2.96% · 85㎡ 초과 3.16% · 재개발 원조합원 1가구1주택 60㎡ 이하 75%·60~85㎡ 50% 감면</td></tr>
+            <tr><td>재건축부담금</td><td>초과이익 → 1인당 평균이익 → 5구간 누진</td><td>8,000만원 이하 면제 · 10~50% 누진 · 1세대1주택 6~20년 10~70% 감경 · 재개발은 비대상</td></tr>
+            <tr><td>이주비 · 제도 기준</td><td>이주비 한도 MAX(종전, 종후) × 40%</td><td>정비사업비 10% 이상 증가 → 조합원 3분의 2 의결(§45④) · 분담금 추산액 20% 이상 증가 → 공공기관 타당성 검증(§78③2)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="newtown-title">
+      <h2 id="newtown-title">2027년 1기 신도시 특별정비구역 지정 가능물량</h2>
+      <p class="step-sub">국토교통부 2026-12-21 — 2027년도 지정 가능물량 99,017호(기본계획 22,486호 대비 +76,531호, 2026년 약 7만 가구 대비 +29,017호)입니다.</p>
+      <div class="tablewrap">
+        <table class="fit" id="ex-newtown">
+          <thead><tr><th>지역</th><th>2027 지정 가능물량(호)</th><th>비고</th></tr></thead>
+          <tbody>
+<tr><td>성남 분당</td><td>15,420</td><td>전체의 15.6%</td></tr>
+<tr><td>고양 일산</td><td>31,012</td><td>전체의 31.3%</td></tr>
+<tr><td>안양 평촌</td><td>13,762</td><td>전체의 13.9%</td></tr>
+<tr><td>부천 중동</td><td>23,568</td><td>전체의 23.8%</td></tr>
+<tr><td>군포 산본</td><td>15,255</td><td>전체의 15.4%</td></tr>
+<tr class="me"><td>합계</td><td>99,017</td><td>2027년도 지정 가능물량</td></tr>
+<tr><td>기본계획 물량</td><td>22,486</td><td>2027 물량 − 기본계획 = +76,531호</td></tr>
+<tr><td>2026년도 약</td><td>70,000</td><td>2027 물량 − 2026년 = +29,017호</td></tr>
+<tr><td>2027년</td><td>99,017</td><td>1기 신도시 첫 착공·2030년 첫 입주 목표연도</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 2027년은 1기 신도시 첫 착공·2030년 첫 입주 목표연도입니다. 지정 가능물량은 상한이며 실제 지정은 주민제안·도시계획위원회 심의를 통과한 구역에만 적용됩니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="acq-title">
+      <h2 id="acq-title">조합원 취득세 세율·감면 한눈에</h2>
+      <div class="tablewrap">
+        <table class="fit" id="ex-acq">
+          <thead><tr><th>구분</th><th>세율·기준</th><th>근거·비고</th></tr></thead>
+          <tbody>
+            <tr><td>취득세 (원시취득)</td><td>2.8%</td><td>지방세법 §11①3 · 다주택자 중과세율(8%·12%) 미적용(§7⑧·§7⑯)</td></tr>
+            <tr><td>지방교육세</td><td>0.16%</td><td>(취득세율 2.8% − 2%) × 20% (지방세법 §151①1)</td></tr>
+            <tr><td>농어촌특별세</td><td>0.2%</td><td>표준세율 2% × 10% · 전용 85㎡ 초과만 (농특세법 §5①6·§4 제11호)</td></tr>
+            <tr><td>85㎡ 이하 합계</td><td>2.96%</td><td>취득세 + 지방교육세 (농특세 비과세)</td></tr>
+            <tr><td>85㎡ 초과 합계</td><td>3.16%</td><td>취득세 + 지방교육세 + 농어촌특별세</td></tr>
+            <tr><td>재개발 감면 (원조합원 1가구1주택)</td><td>60㎡ 이하 75% · 60㎡ 초과 85㎡ 이하 50%</td><td>지방세특례제한법 §74⑤3 · 2028-12-31까지 · 지방교육세도 같은 감면율</td></tr>
+            <tr><td>감면 제외</td><td>재건축 · 승계조합원 · 다주택자</td><td>감면 대상이 아니면 2.96%·3.16% 그대로 적용</td></tr>
+            <tr><td>신고·납부 기한</td><td>취득일부터 60일 이내</td><td>사용승인서·준공인가증 교부일과 사실상 사용일 중 빠른 날, 임시사용승인일 포함 (지방세법 §20①)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 과세표준은 분양가나 추가분담금이 아니라 조합이 제공하는 총 신축비용을 조합원 취득면적으로 안분한 금액입니다(지방세법 §10의4).</p>
+    </section>
+
+    <section class="card" aria-labelledby="examples-title">
+      <h2 id="examples-title">예시 A·B·C 결과 비교 (100% 가상사례)</h2>
+      <p class="step-sub">위 계산기의 예시 버튼으로 같은 값을 확인할 수 있습니다. 모두 가상의 숫자이며 실제 인물·구역과 무관합니다.</p>
+      <div class="tablewrap">
+        <table class="wrap" id="ex-examples">
+          <thead><tr><th>구분</th><th>예시 A (기본값)</th><th>예시 B</th><th>예시 C</th></tr></thead>
+          <tbody>
+<tr><td>상황 (모두 가상)</td><td>재건축 · 조합원 2,000명 · 1기 신도시 가정</td><td>재개발 · 원조합원 1가구1주택 · 59㎡ 감면</td><td>재건축 · 조합원 1,000명 · 1인당 평균이익 2억</td></tr>
+<tr><td>비례율</td><td><b>107.1429%</b></td><td><b>120.0000%</b></td><td><b>107.1429%</b></td></tr>
+<tr><td>내 권리가액</td><td>642,857,143</td><td>240,000,000</td><td>642,857,143</td></tr>
+<tr><td>조합원 분양가 (선택 평형)</td><td>900,000,000 (84㎡)</td><td>450,000,000 (59㎡)</td><td>900,000,000 (84㎡)</td></tr>
+<tr><td><b>추정 분담금(+)/환급(−)</b></td><td><b>257,142,857</b></td><td><b>210,000,000</b></td><td><b>257,142,857</b></td></tr>
+<tr><td>손익분기 비례율</td><td>150.0000%</td><td>225.0000%</td><td>150.0000%</td></tr>
+<tr><td>취득세 합계 (감면 후)</td><td>9,472,000</td><td>1,480,000</td><td>9,472,000</td></tr>
+<tr><td>재건축부담금 (감경 후·1인당)</td><td>3,750,000</td><td>0 (비대상)</td><td>10,500,000</td></tr>
+<tr><td>이주비 한도 / 이자</td><td>360,000,000 / 32,400,000</td><td>180,000,000 / 10,800,000</td><td>360,000,000 / 32,400,000</td></tr>
+<tr><td><b>총 추가 투입</b></td><td><b>302,764,857</b></td><td><b>222,280,000</b></td><td><b>309,514,857</b></td></tr>
+<tr><td><b>순이익 · 수익률</b></td><td><b>297,235,143</b> · 32.92%</td><td><b>227,720,000</b> · 53.93%</td><td><b>290,485,143</b> · 31.94%</td></tr>
+<tr><td>감경·감면 포인트</td><td>1세대1주택 10년 감경 50% → 3,750,000</td><td>재개발 59㎡ 감면 75% · 감면액 4,440,000</td><td>10년 50% → 1,050만원 · 20년 70% → 630만원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 예시 A는 재건축(총수입 1조 2,000억·총사업비 4,500억·종전자산 7,000억·조합원 2,000명·내 종전자산 6억·84㎡ 분양가 9억), 예시 B는 재개발 원조합원 1가구1주택 59㎡ 감면(총수입 8,000억·총사업비 3,200억·종전자산 4,000억·내 종전자산 2억·분양가 4.5억), 예시 C는 재건축 조합원 1,000명·1인당 평균이익 2억원(부담금 2,100만원·10년 감경 1,050만원)입니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="exa-title">
+      <h2 id="exa-title">예시 A 계산 결과 (재건축 · 기본값)</h2>
+      <p class="step-sub">총수입 1,200,000,000,000원·총사업비 450,000,000,000원·종전자산 700,000,000,000원·조합원 2,000명·내 종전자산 600,000,000원·84㎡ 분양가 900,000,000원·과세표준 320,000,000원·완공 시세 1,200,000,000원 기준입니다.</p>
+      <div class="tablewrap">
+        <table class="wrap" id="ex-exampleA">
+          <thead><tr><th>구분</th><th>결과</th><th>계산식·근거</th></tr></thead>
+          <tbody>
+<tr><td>구역 요약 (가상)</td><td>총수입 1조 2,000억원 · 총사업비 4,500억원 · 종전자산 7,000억원 · 조합원 2,000명</td><td>총수입 = 조합원분양 + 일반분양 + 보류지·상가 등 처분수입</td></tr>
+<tr><td>비례율</td><td><b>107.1429%</b></td><td>(1조 2,000억 − 4,500억) ÷ 7,000억 = 15/14 → 소수 4자리</td></tr>
+<tr><td>내 권리가액</td><td><b>642,857,143원</b></td><td>내 종전자산 600,000,000원 × 107.1429% = 642,857,143원</td></tr>
+<tr><td>조합원 분양가 (84㎡ · 선택 평형 2)</td><td><b>900,000,000원</b></td><td>평형 1(59㎡) 620,000,000 · 평형 2(84㎡) 900,000,000 · 평형 3(114㎡) 1,250,000,000</td></tr>
+<tr><td>추정 분담금</td><td><b>257,142,857원</b></td><td>조합원 분양가 900,000,000 − 권리가액 642,857,143 = 257,142,857</td></tr>
+<tr><td>손익분기 비례율 · 총사업비</td><td><b>150.0000%</b> · 1,500억원</td><td>분양가 ÷ 내 종전자산 = 9억 ÷ 6억 · 손익분기 총사업비 = 1조 2,000억 − (9억 ÷ 6억) × 7,000억 = 1,500억</td></tr>
+<tr><td>취득세 합계 (감면 후)</td><td><b>9,472,000원</b></td><td>취득세 8,960,000 + 지방교육세 512,000 + 농특세 0(84㎡ 비과세) · 과세표준 320,000,000원</td></tr>
+<tr><td>재건축초과이익 → 1인당 평균이익</td><td><b>2,850억원</b> → <b>142,500,000원</b></td><td>9,500억 − 5,000억 − 정상상승분 150억(5,000억×3%) − 개발비용 1,500억 = 2,850억 ÷ 2,000명</td></tr>
+<tr><td>1인당 부담금 → 감경 후</td><td>7,500,000원 → <b>3,750,000원</b></td><td>1인당 142,500,000원은 20% 구간 → 500만 + (142,500,000 − 130,000,000) × 20% = 7,500,000원 → 1세대1주택 10년 감경 50% = 3,750,000원</td></tr>
+<tr><td>이주비 한도 · 이자</td><td><b>360,000,000원</b> · 32,400,000원</td><td>MAX(종전 6억, 분양가 9억) × 40% = 3.6억 · 4.5% × 24개월 단리 = 32,400,000원</td></tr>
+<tr><td><b>총 추가 투입</b></td><td><b>302,764,857원</b></td><td>분담금 257,142,857 + 취득세 9,472,000 + 부담금 3,750,000 + 이자 32,400,000</td></tr>
+<tr><td><b>순이익 · 수익률</b></td><td><b>297,235,143원</b> · <b>32.92%</b></td><td>완공 시세 12억 − 종전자산 6억 − 총 추가 투입 302,764,857 = 297,235,143 ÷ 총 투자원가 902,764,857</td></tr>
+<tr><td>총사업비 +10% (4,950억) 시</td><td>비례율 <b>100.7143%</b> · 분담금 <b>295,714,286원</b></td><td>분담금 +38,571,429원 · 정비사업비 10% 이상 증가 → 조합원 3분의 2 이상 찬성 의결 대상(도시정비법 §45④)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="levy-title">
+      <h2 id="levy-title">재건축부담금 부과율표 (재초환법 §12)</h2>
+      <div class="tablewrap">
+        <table class="wrap" id="ex-levy">
+          <thead><tr><th>구간</th><th>1인당 평균이익</th><th>부과율</th><th>1인당 부담금 산식</th><th>예시</th></tr></thead>
+          <tbody>
+<tr><td>면제(8,000만원 이하)</td><td>8,000만원 이하</td><td>0%</td><td>0원</td><td>80,000,000원 → <b>0원</b></td></tr>
+<tr><td>10%</td><td>8,000만원 초과 ~ 1억 3,000만원</td><td>10%</td><td>(평균이익 − 8,000만원) × 10%</td><td>100,000,000원 → <b>2,000,000원</b></td></tr>
+<tr><td>20%</td><td>1억 3,000만원 초과 ~ 1억 8,000만원</td><td>20%</td><td>500만원 + (평균이익 − 1억 3,000만원) × 20%</td><td>150,000,000원 → <b>9,000,000원</b></td></tr>
+<tr><td>30%</td><td>1억 8,000만원 초과 ~ 2억 3,000만원</td><td>30%</td><td>1,500만원 + (평균이익 − 1억 8,000만원) × 30%</td><td>200,000,000원 → <b>21,000,000원</b></td></tr>
+<tr><td>40%</td><td>2억 3,000만원 초과 ~ 2억 8,000만원</td><td>40%</td><td>3,000만원 + (평균이익 − 2억 3,000만원) × 40%</td><td>250,000,000원 → <b>38,000,000원</b></td></tr>
+<tr><td>50%</td><td>2억 8,000만원 초과</td><td>50%</td><td>5,000만원 + (평균이익 − 2억 8,000만원) × 50%</td><td>300,000,000원 → <b>60,000,000원</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 1인당 평균이익 = 재건축초과이익 ÷ 조합원 수. 초과이익 = 종료시점 주택가액 − (개시시점 주택가액 + 정상주택가격상승분 + 개발비용)이며, 개시시점은 최초 조합설립인가일(10년 초과 시 준공인가일부터 역산 10년), 종료시점은 준공인가일입니다(§7·§8).</p>
+    </section>
+
+    <section class="card" aria-labelledby="relief-title">
+      <h2 id="relief-title">1세대 1주택 장기보유 감경표 (재초환법 §14의2)</h2>
+      <div class="tablewrap">
+        <table class="fit" id="ex-relief">
+          <thead><tr><th>보유기간</th><th>감경률</th><th>1인당 부담금 2,100만원 → 감경 후</th></tr></thead>
+          <tbody>
+<tr><td>6년 이상 7년 미만</td><td>10%</td><td>2,100만원 → <b>18,900,000원</b></td></tr>
+<tr><td>7년 이상 8년 미만</td><td>20%</td><td>2,100만원 → <b>16,800,000원</b></td></tr>
+<tr><td>8년 이상 9년 미만</td><td>30%</td><td>2,100만원 → <b>14,700,000원</b></td></tr>
+<tr><td>9년 이상 10년 미만</td><td>40%</td><td>2,100만원 → <b>12,600,000원</b></td></tr>
+<tr><td>10년 이상 15년 미만</td><td>50%</td><td>2,100만원 → <b>10,500,000원</b></td></tr>
+<tr><td>15년 이상 20년 미만</td><td>60%</td><td>2,100만원 → <b>8,400,000원</b></td></tr>
+<tr><td>20년 이상</td><td>70%</td><td>2,100만원 → <b>6,300,000원</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 부과종료시점(준공인가일)에 1세대 1주택자이고 재건축대상주택을 6년 이상 보유한 경우 적용됩니다. 60세 이상 1세대 1주택자는 담보 제공·신청으로 납부유예가 가능합니다(§17의2).</p>
+    </section>
+
+    <section class="card" aria-labelledby="assume-title">
+      <h2 id="assume-title">계산 가정 · 확인 필요 항목 · 출처</h2>
+      <ul class="facts">
+        <li><b>계산 가정</b>: 비례율·권리가액·분담금은 시행규칙 별지 제6호서식 산식대로 원 단위 반올림(사사오입)합니다. 비례율(%)은 소수 4자리, 수익률·증가율·비중은 소수 2자리로 반올림합니다.</li>
+        <li><b>정상주택가격상승률</b>: 부과개시~종료(최대 10년, §8)의 기간 누적 상승률(%)을 단리로 곱합니다(연 % 입력 아님). 예: 연 3%·10년 → 30 입력.</li>
+        <li><b>이주비 이자</b>: 단리(적용 대출액 × 연 금리 × 개월 ÷ 12)로 계산하며, 실제 대출액은 한도(MAX(종전, 종후) × 40%)까지만 반영합니다.</li>
+        <li><b>감경 가정</b>: 1세대1주택 장기보유 감경률과 감경 후 조합 총 부담금은 전 조합원이 1세대1주택·동일 보유기간이라고 가정한 1인당 평균 기준입니다(실제 개인별 부담금은 재초환법 §6③에 따라 다름).</li>
+        <li><b>재개발</b>: 재개발 선택 시 재건축부담금은 0원(비대상)이며, 취득세는 원조합원·1가구1주택·면적 조건에 따라 75%·50% 감면을 적용합니다.</li>
+        <li><b>의결·검증 판정</b>: 3분의 2 의결은 입력한 「변경 후 총사업비」를 현재 총사업비와 비교하고(10% 이상), 타당성 검증은 총회 전·변경 후 분담금 추산액 총액을 비교(20% 이상)합니다. 추산액이 0이면 「확인 필요」로 표시합니다.</li>
+        <li><b>확인 필요 ①</b> 개별 구역의 총수입·총사업비·종전자산 총액 — 관리처분계획(안)·조합 총회 자료·정비사업 정보몽땅에서 확인해야 하는 구역별 값이며 계산기는 입력값을 씁니다.</li>
+        <li><b>확인 필요 ②</b> 신축비용 안분액(취득세 과세표준) — 조합이 제공하는 조합원별 과세표준이며 분양가·분담금에 2.8%를 곱하는 것이 아닙니다.</li>
+        <li><b>확인 필요 ③</b> 정상주택가격상승률 — 재초환법 §10의 정기예금이자율·시군구 평균주택가격상승률(국토부 고시) 중 높은 비율이며, 이 계산기는 기간 누적 상승률(%)을 단리로 곱합니다.</li>
+        <li><b>확인 필요 ④</b> 관리처분계획 타당성 검증의 대통령령 비율 — 도시정비법 §78③2의 20% 외 대통령령 비율은 관할·고시 확인이 필요합니다.</li>
+        <li><b>확인 필요 ⑤</b> 개별 조합 정관의 분담금 산정 방식 — 비례율·권리가액은 법률 용어가 아닌 시행규칙 별지서식 예시·실무 통칭이며 정관으로 달리 정할 수 있습니다.</li>
+        <li><b>확인 필요 ⑥</b> 감정평가액 확정 전 추정치 — 관리처분계획 인가·변경 때마다 비례율이 바뀝니다(고시문 기정·변경).</li>
+        <li><b>확인 필요 ⑦</b> 조합원별 부담금 배분 기준 — 재초환법 §6③의 조합원별 분담기준·비율에 따라 같은 단지에서도 개인 부담금이 다릅니다(계산기는 1인당 평균·감경 후 1인당 기준).</li>
+        <li><b>확인 필요 ⑧</b> 취득세 감면 시 농어촌특별세 처리 — 감면 대상(전용 85㎡ 이하)은 국민주택 규모로 농특세 비과세(농특세법 §4 제11호)이나 85㎡ 초과 감면 사례는 없으며 관할 지자체 고지서 확인이 필요합니다.</li>
+        <li><b>확인 필요 ⑨</b> 취득세 신고기한 기산일 — 사용승인서(준공인가증) 교부일과 사실상 사용일 중 빠른 날, 임시사용승인일 포함(지방세법 시행령 §20⑥).</li>
+        <li><b>확인 필요 ⑩</b> 이주비 대출 실행 조건 — 2026-08-13 방안의 LTV 40%(MAX(종전,종후))는 정책 방향이며 금융회사별 실제 한도·금리·담보평가는 별도 심사입니다.</li>
+        <li><b>확인 필요 ⑪</b> 재건축부담금 폐지·개정 논의 — 2026-12-30 기준 현행법(법률 제21065호, 2025-10-01 시행) 시행 중이며 개정 시 상수 갱신이 필요합니다.</li>
+        <li><b>확인 필요 ⑫</b> 2027년 1기 신도시 지정 가능물량은 상한 — 실제 지정은 주민제안·도시계획위원회 심의를 통과한 구역에만 적용됩니다(국토부 2026-12-21).</li>
+      </ul>
+      <h2 id="src-title" style="font-size:15px; margin-top:16px">출처</h2>
+      <ol class="srclist">
+        <li>국토교통부 보도자료(2026-12-21, 대한민국 정책브리핑) 「내년 1기 신도시 특별정비구역 지정 가능물량 9만 9,000호로 확대」 — <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978399" target="_blank" rel="noopener noreferrer">korea.kr</a></li>
+        <li>국토교통부·관계부처 합동(2026-08-13) 「주택 신속공급 방안 및 부동산 시장 안정을 위한 금융 종합대책」 — <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156774325" target="_blank" rel="noopener noreferrer">korea.kr</a></li>
+        <li>국토교통부(2025-12-23) 「가벼워진 1기 신도시 정비사업… 전(全)구역 패스트트랙 지원」 — <a href="https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95091553" target="_blank" rel="noopener noreferrer">molit.go.kr</a></li>
+        <li>국가법령정보센터 「도시 및 주거환경정비법」 [시행 2026. 7. 1.] [법률 제21447호] §45④·§72·§73·§74·§78③·§89 — <a href="https://www.law.go.kr/LSW/lsLinkProc.do?lsNm=%EB%8F%84%EC%8B%9C+%EB%B0%8F+%EC%A3%BC%EA%B1%B0%ED%99%98%EA%B2%BD%EC%A0%95%EB%B9%84%EB%B2%95&amp;mode=11" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「도시 및 주거환경정비법 시행규칙」 [국토교통부령 제1561호, 2026. 2. 11. 시행] 별지 제6호서식 — <a href="https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=273265" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「지방세법」 [시행 2026. 1. 1.] [법률 제21308호] §7⑧·§7⑯·§11①3·§20①·§151①1 — <a href="https://law.go.kr/LSW/lsLinkProc.do?joNo=015100&amp;lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95&amp;mode=11" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「지방세특례제한법」 [시행 2026. 6. 2.] [법률 제21738호] §74⑤3 — <a href="https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1000143977" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「농어촌특별세법」 [시행 2026. 5. 12.] [법률 제21611호] §4 제11호·§5①6 — <a href="https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260512&amp;lsiSeq=285905" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「재건축초과이익 환수에 관한 법률」 [시행 2025. 10. 1.] [법률 제21065호] §12 부과율 — <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1029366469" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「재건축초과이익 환수에 관한 법률」 §14의2 재건축부담금의 감경 — <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1032658927" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「도시 및 주거환경정비법」 §74 관리처분계획의 인가 등 — <a href="https://www.law.go.kr/LSW/lsLinkProc.do?lsNm=%EB%8F%84%EC%8B%9C+%EB%B0%8F+%EC%A3%BC%EA%B1%B0%ED%99%98%EA%B2%BD%EC%A0%95%EB%B9%84%EB%B2%95&amp;mode=11" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>국가법령정보센터 「재건축초과이익 환수에 관한 법률」 §14·§15·§17·§17의2(납부유예) — <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1029366469" target="_blank" rel="noopener noreferrer">law.go.kr</a></li>
+        <li>법제처 찾기쉬운 생활법령정보 「부동산 매매 — 취득세·지방교육세」 — <a href="https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getCurrentPagePdf.do?csmfldSeq=649&amp;itrfldNo=4&amp;itritmNo=3&amp;itrrlNo=2&amp;lang=ko" target="_blank" rel="noopener noreferrer">easylaw.go.kr</a></li>
+        <li>SH 도시정비포털 「감정평가 및 추정분담금 — 비례율 공식」 — <a href="https://www.i-sh.co.kr/city/m_529/wpge/city_appraised_value.do" target="_blank" rel="noopener noreferrer">i-sh.co.kr</a></li>
+        <li>한국지방세연구원 지방세 법령정보시스템 「농어촌특별세 비과세(국민주택 규모)」 — <a href="https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60084141" target="_blank" rel="noopener noreferrer">olta.re.kr</a></li>
+        <li>아주경제(2026-12-07) 「[2027 정비사업 판도] 집 줄여도 분담금 3억…사업성 압박 속 1기 신도시 갈림길」 — <a href="https://www.ajunews.com/view/20261207151651051" target="_blank" rel="noopener noreferrer">ajunews.com</a></li>
+        <li>디벨로퍼뉴스(2026-08-13) 「정부, 재개발·재건축 규제 대수술…30년까지 정비사업 23만세대 착공 지원」 — <a href="https://www.dpnews.co.kr/news/articleView.html?idxno=2235" target="_blank" rel="noopener noreferrer">dpnews.co.kr</a></li>
+        <li>「재개발 분담금 계산 · 비례율 계산기」 법령 확인(2026-09-16) — <a href="https://calc.ghostlog.org/tools/redevelopment-contribution-calc/?tab=table" target="_blank" rel="noopener noreferrer">calc.ghostlog.org</a></li>
+        <li>집현전 「재개발 용어 사전 — 비례율·권리가액·분담금 법 조문으로 확인」 — <a href="https://jiphyeonjeon.co.kr/terms" target="_blank" rel="noopener noreferrer">jiphyeonjeon.co.kr</a></li>
+        <li>한결(2026-12-23) 「9만 9,017호의 문, 1기 신도시 2027년 특별정비구역」 — <a href="https://mag.inmybest.com/first-newtown-2027-special-zone-99017-threshold/" target="_blank" rel="noopener noreferrer">mag.inmybest.com</a></li>
+      </ol>
+      <p class="note">※ 1~15번은 법령·부처 보도자료 등 공식 1차 출처, 16~20번은 언론·전문가·블로그 참고 자료이며 공식 근거로 인용하지 않습니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="faq-title">
+      <h2 id="faq-title">자주 묻는 질문</h2>
+<details open>
+        <summary>재건축 분담금은 어떻게 계산하나요?</summary>
+        <p>분담금 = 조합원 분양가 − 권리가액이고, 권리가액 = 내 종전자산 감정평가액 × 비례율입니다. 비례율 = (사업완료 후 총수입 − 총사업비) ÷ 종전자산 총가액으로 계산합니다(도시정비법 시행규칙 별지 제6호서식). 예를 들어 분양가 9억 원, 권리가액 642,857,143원이면 추정 분담금은 257,142,857원입니다.</p>
+      </details>
+      <details>
+        <summary>비례율이 100%면 무슨 뜻인가요?</summary>
+        <p>사업완료 후 가치가 종전자산과 같다는 뜻으로, 권리가액이 종전자산과 같아집니다. 100%보다 낮으면 권리가액이 종전자산보다 작아져 같은 분양가에서 분담금이 커지고, 100%를 넘으면 권리가액이 종전자산보다 커집니다.</p>
+      </details>
+      <details>
+        <summary>권리가액과 청산금은 같은 건가요?</summary>
+        <p>다릅니다. 권리가액은 관리처분 단계에서 내 몫을 추산한 금액이고, 청산금은 이전고시 후 종전 가격과 분양받은 가격의 차액으로 최종 확정되는 법률 용어입니다(도시정비법 §89①). 이 계산기의 분담금·환급금도 관리처분계획 기준 추산액입니다.</p>
+      </details>
+      <details>
+        <summary>평형을 바꾸면 분담금이 얼마나 달라지나요?</summary>
+        <p>권리가액은 같은데 조합원 분양가가 달라지므로 분담금 = 분양가 − 권리가액이 평형별로 달라집니다. 위 계산기의 평형별 비교표에서 59㎡·84㎡·114㎡ 세 평형의 분담금과 환급금을 동시에 볼 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>분담금이 0이 되는 분양가는 얼마인가요?</summary>
+        <p>손익분기 분양가 = 권리가액이고, 손익분기 비례율 = 분양가 ÷ 내 종전자산입니다. 예시 A(내 종전자산 6억 원, 분양가 9억 원)에서는 손익분기 비례율이 150%이고, 비례율이 150% 이상이면 같은 분양가에서 분담금이 0 이하가 됩니다.</p>
+      </details>
+      <details>
+        <summary>공사비가 오르면 내 분담금이 얼마나 늘어나나요?</summary>
+        <p>총사업비가 늘어난 만큼 내 분담금은 정확히 그 증가액 × (내 종전자산 ÷ 종전자산 총가액)만큼 늘어납니다. 예시 A에서 총사업비가 10% 늘면 분담금은 38,571,429원 늘어나 295,714,286원이 됩니다. 총사업비 ±15% 민감도 표에서 구간별로 확인할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>조합원 취득세는 얼마인가요?</summary>
+        <p>신축 건축물은 원시취득 2.8% + 지방교육세 0.16%에 전용 85㎡를 초과하면 농어촌특별세 0.2%가 붙어 85㎡ 이하 2.96%, 85㎡ 초과 3.16%입니다. 과세표준은 분양가가 아니라 조합이 제공하는 신축비용 안분액입니다.</p>
+      </details>
+      <details>
+        <summary>재개발은 취득세 감면이 있나요?</summary>
+        <p>네. 정비구역지정 고시일 현재 소유자인 원조합원이 재개발로 1가구 1주택이 되면 전용 60㎡ 이하 75%, 60㎡ 초과 85㎡ 이하 50% 경감됩니다(지특법 §74⑤3, 2028-12-31까지). 재건축·승계조합원·다주택자는 해당 없습니다.</p>
+      </details>
+      <details>
+        <summary>재건축부담금은 언제 0이 되나요?</summary>
+        <p>조합원 1인당 평균이익이 8,000만 원 이하면 면제됩니다. 이를 넘으면 초과분에 10~50% 누진 부과율이 적용됩니다(재초환법 §12). 예를 들어 1인당 평균이익이 2억 원이면 1인당 부담금은 2,100만 원입니다.</p>
+      </details>
+      <details>
+        <summary>재건축부담금 감경은 어떻게 받나요?</summary>
+        <p>부과종료시점(준공인가일)에 1세대 1주택자이고 대상주택을 6년 이상 보유하면 6~7년 10%부터 20년 이상 70%까지 감경됩니다(재초환법 §14의2). 1인당 부담금 2,100만 원을 10년 보유하면 1,050만 원, 20년 보유하면 630만 원입니다.</p>
+      </details>
+      <details>
+        <summary>60세 이상이면 납부를 미룰 수 있나요?</summary>
+        <p>준공인가일 기준 60세 이상 1세대 1주택자이면 담보를 제공하고 신청해 납부유예를 받을 수 있습니다(재초환법 §17의2). 납부유예는 장기보유 감경과 별개의 제도입니다.</p>
+      </details>
+      <details>
+        <summary>이주비 대출은 얼마까지 되나요?</summary>
+        <p>2026-08-13 주택 신속공급 방안은 이주비 대출 LTV 담보가치를 종전 또는 종후자산평가액 중 큰 금액 기준 40%로 정했습니다. 이 계산기는 MAX(내 종전자산, 조합원 분양가) × 40%로 한도를 계산하며, 실제 한도와 금리는 금융회사 심사에 따릅니다.</p>
+      </details>
+      <details>
+        <summary>공사비가 10% 넘게 늘면 어떻게 되나요?</summary>
+        <p>정비사업비가 10% 이상(생산자물가상승률분·손실보상금액 제외) 늘어나는 안건은 조합원 3분의 2 이상 찬성으로 의결해야 합니다(도시정비법 §45④). 위 계산기의 제도 기준 체크에서 변경 후 총사업비를 넣으면 자동으로 판정합니다.</p>
+      </details>
+      <details>
+        <summary>분담금이 크게 늘면 검증을 받나요?</summary>
+        <p>조합원 분담규모가 분양신청 때 알린 분담금 추산액 총액 대비 20% 이상(대통령령 비율 이상) 증가하면 시장·군수등이 공공기관에 관리처분계획 타당성 검증을 요청해야 합니다(도시정비법 §78③). 대통령령이 정하는 비율은 관할 지자체 확인이 필요합니다.</p>
+      </details>
+      <details>
+        <summary>2027년 1기 신도시는 얼마나 진행되나요?</summary>
+        <p>국토교통부가 2026-12-21 2027년도 특별정비구역 지정 가능물량 99,017호(분당 15,420·일산 31,012·평촌 13,762·중동 23,568·산본 15,255)를 확정했고, 2027년이 1기 신도시 첫 착공 목표연도입니다. 실제 지정은 주민제안·도시계획위원회 심의를 통과한 구역에만 적용됩니다.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <nav class="footnav" aria-label="계산해봄 다른 계산기">
+      <a href="https://cranbeldor.github.io/">계산해봄 전체 계산기</a>
+      <a href="https://cranbeldor.github.io/jobseeker-support-2027/">2027 국민취업지원제도 구직촉진수당</a>
+      <a href="https://cranbeldor.github.io/naeil-baeum-2027/">2027 국민내일배움카드 훈련비</a>
+      <a href="https://cranbeldor.github.io/housing-deduction-2027/">2027 주택청약·전세대출·주담대 소득공제</a>
+      <a href="https://cranbeldor.github.io/idolbom-2027/">2027 아이돌봄서비스 비용</a>
+      <a href="https://cranbeldor.github.io/pension-irp-2027/">2027 연금저축·IRP 연금수령</a>
+      <a href="https://cranbeldor.github.io/youth-savings-2027/">2027 청년미래적금 기여금·만기</a>
+      <a href="https://cranbeldor.github.io/child-benefit-2027/">2027 아이맞이지원금</a>
+      <a href="https://cranbeldor.github.io/maternal-care-2027/">2027 산모·신생아 건강관리</a>
+      <a href="https://cranbeldor.github.io/card-deduction-2027/">2027 카드 소득공제</a>
+      <a href="https://cranbeldor.github.io/dependents-2027/">2027 부양가족 공제</a>
+      <a href="https://cranbeldor.github.io/wage-2027/">2027 최저시급 알바 급여</a>
+      <a href="https://cranbeldor.github.io/withholding-2027/">2027 원천징수 2.2%</a>
+      <a href="https://cranbeldor.github.io/2027-changes/">2026 vs 2027 한눈에</a>
+    </nav>
+    <p class="partner">같이 보면 좋은 무료 도구: <a href="https://hakgun.net/" target="_blank" rel="noopener noreferrer">학군 비교</a> · <a href="https://aptfee.hakgun.net/" target="_blank" rel="noopener noreferrer">관리비미터</a></p>
+    <div class="notice">※ 본 계산기는 참고용 모의계산이며 법률·세무 자문이 아닙니다. 실제 비례율·분담금·부과액은 관리처분계획·조합 정관·관할 지자체와 조합 확인에 따릅니다.</div>
+    <p class="copy">2026.12.31 기준 · 도시 및 주거환경정비법(법률 제21447호)·시행규칙 별지 제6호서식(국토교통부령 제1561호) · 지방세법·지방세특례제한법·농어촌특별세법·재건축초과이익 환수에 관한 법률 · 개인정보 수집·전송 없음</p>
+  </footer>
+</div>
+
+<script>
+/* ==CALC-CORE-START== */
+(function (root) {
+  'use strict';
+  var VERSION = '2027.01.02';
+
+  /* ── 제도 상수 (2027-01-01 시행 · 2026-12-31 기준, calc_75.py v1.1 1:1) ── */
+  var ACQ_RATE = 0.028;              /* 지방세법 §11①3 원시취득 2.8% */
+  var EDU_BASE_SUB = 0.02;           /* 지방세법 §151①1 (1천분의 20 = 2%) */
+  var EDU_SHARE = 0.20;              /* 그 금액의 100분의 20 */
+  var EDU_RATE = 0.0016;             /* (2.8% − 2%) × 20% = 0.16% */
+  var RURAL_RATE = 0.002;            /* 농특세법 §5①6 표준세율 2% × 10% = 0.2% */
+  var NH_SIZE = 85;                  /* 국민주택 규모 85㎡ (농특세법 §4 제11호) */
+  var RELIEF_LE60 = 0.75;            /* 지특법 §74⑤3가 60㎡ 이하 */
+  var RELIEF_LE85 = 0.50;            /* 지특법 §74⑤3나 60~85㎡ 이하 */
+  var RELIEF_60_AREA = 60;
+  var FILING_DAYS = 60;              /* 지방세법 §20① 취득일부터 60일 */
+
+  /* 재초환법 §12 부과율 (2024-03-27 시행) */
+  var LEVY_EXEMPT = 80000000;
+  var LEVY_T1 = 130000000;
+  var LEVY_T2 = 180000000;
+  var LEVY_T3 = 230000000;
+  var LEVY_T4 = 280000000;
+  var LEVY_R1 = 0.10;
+  var LEVY_R2 = 0.20;
+  var LEVY_R3 = 0.30;
+  var LEVY_R4 = 0.40;
+  var LEVY_R5 = 0.50;
+  var LEVY_BASE2 = 5000000;
+  var LEVY_BASE3 = 15000000;
+  var LEVY_BASE4 = 30000000;
+  var LEVY_BASE5 = 50000000;
+
+  /* 재초환법 §14의2 1세대 1주택 장기보유 감경 */
+  var RELIEF_TABLE = [
+    [6, 7, 10], [7, 8, 20], [8, 9, 30], [9, 10, 40], [10, 15, 50], [15, 20, 60], [20, null, 70]
+  ];
+
+  var VOTE_SUPERMAJORITY_LINE = 0.10;   /* 도시정비법 §45④ 정비사업비 10% ↑ → 3분의 2 */
+  var VALIDATION_LINE = 0.20;           /* 도시정비법 §78③2 분담금 추산액 20% ↑ → 타당성 검증 */
+  var MIGRATION_LTV = 0.40;             /* 2026-08-13 방안 이주비 LTV 40% */
+  var COOP_DEDUCTION_RATE = 0.70;       /* 재개발 조합설립 동의율 70% */
+  var PUBLIC_DESIGNATION_RATE = 0.60;   /* 공공재개발·재건축 지정 동의율 60% */
+  var PF_GUARANTEE_CAP = 0.60;          /* PF 대출보증 한도 총사업비 60% (2027년까지) */
+
+  /* 2027년 1기 신도시 특별정비구역 지정 가능물량 (국토교통부 2026-12-21) */
+  var NEWTOWN_2027 = [
+    ['성남 분당', 15420], ['고양 일산', 31012], ['안양 평촌', 13762], ['부천 중동', 23568], ['군포 산본', 15255]
+  ];
+  var NEWTOWN_2027_TOTAL = 99017;
+  var NEWTOWN_BASE_PLAN = 22486;
+  var NEWTOWN_2026_APPROX = 70000;
+
+  var LEVY_PLAN_NOTICE_MONTHS = 3;      /* 재초환법 §14 */
+  var LEVY_DECIDE_MONTHS = 5;           /* §15 */
+  var LEVY_DECIDE_MONTHS_RELIEF = 8;    /* §15 (감경 시) */
+  var LEVY_PAY_MONTHS = 6;              /* §17 */
+  var DEFERRAL_AGE = 60;                /* §17의2 */
+
+  var MAX_MONEY = 10000000000000;       /* 입력 상한 10조 원 */
+  var MAX_MEMBERS = 1000000;
+
+  /* ── 정수·십진 유틸 (BigInt 정확 연산) ── */
+  function big(v) {
+    if (typeof v === 'bigint') return v;
+    if (typeof v === 'number') return BigInt(Math.trunc(v));
+    var s = String(v).trim();
+    if (s === '') return 0n;
+    return BigInt(s);
+  }
+  function absB(a) { return a < 0n ? -a : a; }
+  function gcd(a, b) { a = absB(a); b = absB(b); while (b) { var t = a % b; a = b; b = t; } return a; }
+
+  /* ROUND_HALF_UP (away from zero) — num/den, den > 0 */
+  function divRound(num, den) {
+    num = big(num); den = big(den);
+    if (den < 0n) { num = -num; den = -den; }
+    var neg = num < 0n;
+    var a = neg ? -num : num;
+    var q = a / den;
+    var r = a % den;
+    if (r * 2n >= den) q += 1n;
+    return neg ? -q : q;
+  }
+  /* units = |value| * 10^dec (BigInt) → 소수 dec자리 문자열 (부호는 neg) */
+  function fmtUnits(units, dec, neg) {
+    var base = 10n ** BigInt(dec);
+    var a = absB(units);
+    var ip = (a / base).toString();
+    var fp = (a % base).toString();
+    while (fp.length < dec) fp = '0' + fp;
+    return (neg ? '-' : '') + ip + (dec > 0 ? '.' + fp : '');
+  }
+  /* num/den 을 소수 dec자리로 ROUND_HALF_UP 문자열 */
+  function fmtRatio(num, den, dec) {
+    num = big(num); den = big(den);
+    if (den <= 0n) return null;
+    var neg = num < 0n;
+    var scale = 10n ** BigInt(dec);
+    var units = divRound(absB(num) * scale, den);
+    return fmtUnits(units, dec, neg);
+  }
+  /* num/den × 100 (%) 를 소수 dec자리 문자열로 */
+  function pctStr(num, den, dec) {
+    return fmtRatio(big(num) * 100n, big(den), dec);
+  }
+  /* 기약분수 문자열 — Python Fraction str 과 동일 ("n" 또는 "n/d") */
+  function fracStr(n, d) {
+    n = big(n); d = big(d);
+    if (d < 0n) { n = -n; d = -d; }
+    var g = gcd(n, d) || 1n;
+    n = n / g; d = d / g;
+    return d === 1n ? n.toString() : n.toString() + '/' + d.toString();
+  }
+
+  /* ── 입력 파싱 (py_calc 와 동일 규칙) ── */
+  function parseDec(v) {
+    var s = (v === null || v === undefined) ? '' : String(v).trim().replace(/,/g, '');
+    if (s === '') return null;
+    var m = /^([+-]?)(\d*)(?:\.(\d*))?(?:[eE]([+-]?\d+))?$/.exec(s);
+    if (!m) return null;
+    var ip = m[2] || '';
+    var fp = m[3] || '';
+    if (ip === '' && fp === '') return null;
+    var sign = (m[1] === '-') ? -1n : 1n;
+    var exp = m[4] ? parseInt(m[4], 10) : 0;
+    var digits = (ip + fp).replace(/^0+(?=\d)/, '');
+    if (digits === '') digits = '0';
+    var n = BigInt(digits) * sign;
+    var scale = fp.length - exp;
+    var d = 1n;
+    if (scale > 0) d = 10n ** BigInt(scale);
+    else if (scale < 0) n = n * (10n ** BigInt(-scale));
+    return { n: n, d: d };
+  }
+  function decCanon(p) {
+    var neg = p.n < 0n;
+    var a = neg ? -p.n : p.n;
+    var s = a.toString();
+    var k = p.d.toString().length - 1;
+    if (k > 0) {
+      while (s.length <= k) s = '0' + s;
+      var ip = s.slice(0, s.length - k);
+      var fp = s.slice(s.length - k).replace(/0+$/, '');
+      s = fp === '' ? ip : ip + '.' + fp;
+    }
+    if (s === '0') neg = false;
+    return (neg ? '-' : '') + s;
+  }
+  function normDec(v, def, maxv) {
+    var p = parseDec(v);
+    if (!p) return def;
+    if (p.n < 0n) return '0';
+    if (p.n > BigInt(maxv) * p.d) return String(maxv);
+    return decCanon(p);
+  }
+  function numParse(v) {
+    var s = (v === null || v === undefined) ? '' : String(v).replace(/[,\s]/g, '');
+    if (s === '') return NaN;
+    return Number(s);
+  }
+  function intOr(v, d) {
+    var n = numParse(v);
+    if (!isFinite(n)) return d;
+    return Math.floor(n);
+  }
+  function money(v) {
+    var n = intOr(v, 0);
+    if (n < 0) return 0;
+    if (n > MAX_MONEY) return MAX_MONEY;
+    return n;
+  }
+  function intRange(v, lo, hi, def) {
+    var n = intOr(v, def);
+    if (n < lo) return lo;
+    if (n > hi) return hi;
+    return n;
+  }
+  function str(v) { return (v === undefined || v === null) ? '' : String(v); }
+
+  /* ── 비례율·권리가액·분담금 (시행규칙 별지 제6호서식) ── */
+  function bFrac(total_income, total_cost, total_prior) {
+    var p = big(total_prior);
+    if (p <= 0n) return null;
+    return { n: big(total_income) - big(total_cost), d: p };
+  }
+  function bipyulyulStr(total_income, total_cost, total_prior) {
+    var p = big(total_prior);
+    if (p <= 0n) return null;
+    return fracStr(big(total_income) - big(total_cost), p);
+  }
+  function bipyulyulPctStr(total_income, total_cost, total_prior) {
+    if (big(total_prior) <= 0n) return null;
+    return pctStr(big(total_income) - big(total_cost), big(total_prior), 4);
+  }
+  function entitlementFrac(prior_i, b) {
+    if (!b) return null;
+    return Number(divRound(big(prior_i) * b.n, b.d));
+  }
+  function contributionFrac(fair, prior_i, b) {
+    if (!b) return null;
+    return Number(big(fair)) - entitlementFrac(prior_i, b);
+  }
+  function beBipyulyulPctStr(fair, prior_i) {
+    if (big(prior_i) <= 0n) return null;
+    return pctStr(big(fair), big(prior_i), 4);
+  }
+  function beTotalCost(total_income, fair, prior_i, total_prior) {
+    if (big(prior_i) <= 0n) return null;
+    return Number(divRound(big(total_income) * big(prior_i) - big(fair) * big(total_prior), big(prior_i)));
+  }
+  function beTotalIncome(total_cost, fair, prior_i, total_prior) {
+    if (big(prior_i) <= 0n) return null;
+    return Number(divRound(big(total_cost) * big(prior_i) + big(fair) * big(total_prior), big(prior_i)));
+  }
+  function costChangePctStr(old_cost, new_cost) {
+    if (big(old_cost) <= 0n) return null;
+    return pctStr(big(new_cost) - big(old_cost), big(old_cost), 2);
+  }
+  function voteRequired(old_cost, new_cost) {
+    if (big(old_cost) <= 0n) return false;
+    return 10n * (big(new_cost) - big(old_cost)) >= big(old_cost);
+  }
+  function validationRequired(old_share_total, new_share_total) {
+    if (big(old_share_total) <= 0n) return false;
+    return 5n * (big(new_share_total) - big(old_share_total)) >= big(old_share_total);
+  }
+  function costDeltaIdentityStr(delta_cost, prior_i, total_prior) {
+    if (big(total_prior) <= 0n) return null;
+    return fmtRatio(big(delta_cost) * big(prior_i), big(total_prior), 2);
+  }
+  function sensitivityRows(total_income, total_cost, total_prior, prior_i, fair) {
+    var pcts = [-15, -10, -5, 0, 5, 10, 15];
+    var rows = [];
+    for (var i = 0; i < pcts.length; i++) {
+      var pct = pcts[i];
+      var cost = Number(divRound(big(total_cost) * BigInt(100 + pct), 100n));
+      var row = { pct: pct, cost: cost, gain: Number(big(total_income)) - cost, b_pct: null, r: null, c: null };
+      if (big(total_prior) > 0n) {
+        row.b_pct = pctStr(big(total_income) - BigInt(cost), big(total_prior), 4);
+        row.r = Number(divRound(big(prior_i) * (big(total_income) - BigInt(cost)), big(total_prior)));
+        row.c = Number(big(fair)) - row.r;
+      }
+      rows.push(row);
+    }
+    return rows;
+  }
+  function revaluation(prior_i, total_prior, total_income, total_cost, fair) {
+    var inc = Number(divRound(big(prior_i) * 10n, 100n));
+    var new_total = Number(big(total_prior)) + inc;
+    var bf = bFrac(total_income, total_cost, total_prior);
+    var c0 = contributionFrac(fair, prior_i, bf);
+    var new_b_pct = null, new_r = null, new_c = null, c_change = null;
+    if (new_total > 0) {
+      new_b_pct = pctStr(big(total_income) - big(total_cost), BigInt(new_total), 4);
+      new_r = Number(divRound((big(prior_i) + BigInt(inc)) * (big(total_income) - big(total_cost)), BigInt(new_total)));
+      new_c = Number(big(fair)) - new_r;
+      if (c0 !== null) c_change = new_c - c0;
+    }
+    return { inc: inc, new_total: new_total, new_b_pct: new_b_pct, new_r: new_r, new_c: new_c, c_change: c_change };
+  }
+
+  /* ── 취득세·감면 ── */
+  function reliefRatePct(project, member, oneHouse, area) {
+    if (project !== '재개발') return 0;
+    if (member !== '원조합원') return 0;
+    if (!oneHouse) return 0;
+    var pa = parseDec(area) || { n: 0n, d: 1n };
+    if (pa.n <= 60n * pa.d) return 75;
+    if (pa.n <= 85n * pa.d) return 50;
+    return 0;
+  }
+  function areaLabel(area) {
+    var pa = parseDec(area) || { n: 0n, d: 1n };
+    if (pa.n <= 60n * pa.d) return '60㎡ 이하';
+    if (pa.n <= 85n * pa.d) return '60㎡ 초과 85㎡ 이하';
+    return '85㎡ 초과';
+  }
+  function acqTax(base, area, project, member, oneHouse) {
+    var b = big(base);
+    var pa = parseDec(area) || { n: 0n, d: 1n };
+    var over85 = pa.n > 85n * pa.d;
+    var ratePct = reliefRatePct(project, member, oneHouse, area);
+    if (b <= 0n) {
+      return { tax: 0, edu: 0, rural: 0, total_before: 0, rate_pct: 0, rate: '0',
+        relief: 0, tax_after: 0, edu_after: 0, rural_after: 0, total_after: 0 };
+    }
+    var tax = Number(divRound(b * 28n, 1000n));
+    var edu = Number(divRound(b * 16n, 10000n));
+    var rural = over85 ? Number(divRound(b * 2n, 1000n)) : 0;
+    var tax_after = ratePct === 0 ? tax : Number(divRound(BigInt(tax) * BigInt(100 - ratePct), 100n));
+    var edu_after = ratePct === 0 ? edu : Number(divRound(BigInt(edu) * BigInt(100 - ratePct), 100n));
+    var rural_after = rural;
+    var total_before = tax + edu + rural;
+    var total_after = tax_after + edu_after + rural_after;
+    return {
+      tax: tax, edu: edu, rural: rural, total_before: total_before,
+      rate_pct: ratePct, rate: ratePct === 75 ? '0.75' : (ratePct === 50 ? '0.50' : '0'),
+      relief: total_before - total_after,
+      tax_after: tax_after, edu_after: edu_after, rural_after: rural_after, total_after: total_after
+    };
+  }
+
+  /* ── 재건축부담금 (재초환법 §7·§12·§14의2) ── */
+  function normalGain(start_value, rate_pct) {
+    var p = parseDec(rate_pct) || { n: 0n, d: 1n };
+    return Number(divRound(big(start_value) * p.n, p.d * 100n));
+  }
+  function excessProfit(end_value, start_value, normal, dev_cost) {
+    var x = big(end_value) - big(start_value) - big(normal) - big(dev_cost);
+    return x > 0n ? Number(x) : 0;
+  }
+  function perMemberExcessStr(excess, members) {
+    if (big(members) <= 0n) return null;
+    return fracStr(big(excess), big(members));
+  }
+  function levyBracketNoFrac(n, d) {
+    var uppers = [80000000n, 130000000n, 180000000n, 230000000n, 280000000n, 999999999999n];
+    var cnt = 0;
+    for (var i = 0; i < uppers.length; i++) { if (uppers[i] * d < n) cnt++; }
+    return Math.min(6, cnt + 1);
+  }
+  function levyBracketNo(v) {
+    var p = parseDec(v) || { n: 0n, d: 1n };
+    return levyBracketNoFrac(p.n, p.d);
+  }
+  function bracketMarginalPct(no) {
+    var arr = [0, 0, 10, 20, 30, 40, 50];
+    if (no < 1) return 0;
+    return arr[no] !== undefined ? arr[no] : 50;
+  }
+  function levyPerMemberFrac(n, d) {
+    if (d <= 0n) return 0;
+    var E = 80000000n, T1 = 130000000n, T2 = 180000000n, T3 = 230000000n, T4 = 280000000n;
+    if (n <= E * d) return 0;
+    if (n <= T1 * d) return Number(divRound((n - E * d) * 10n, d * 100n));
+    if (n <= T2 * d) return Number(divRound(5000000n * d * 100n + (n - T1 * d) * 20n, d * 100n));
+    if (n <= T3 * d) return Number(divRound(15000000n * d * 100n + (n - T2 * d) * 30n, d * 100n));
+    if (n <= T4 * d) return Number(divRound(30000000n * d * 100n + (n - T3 * d) * 40n, d * 100n));
+    return Number(divRound(50000000n * d * 100n + (n - T4 * d) * 50n, d * 100n));
+  }
+  function levyPerMember(v) {
+    var p = parseDec(v) || { n: 0n, d: 1n };
+    return levyPerMemberFrac(p.n, p.d);
+  }
+  function levyBracketFrac(n, d) {
+    if (n <= 80000000n * d) return '면제(8,000만원 이하)';
+    if (n <= 130000000n * d) return '10%(8,000만원 초과~1억 3,000만원)';
+    if (n <= 180000000n * d) return '20%(1억 3,000만원 초과~1억 8,000만원)';
+    if (n <= 230000000n * d) return '30%(1억 8,000만원 초과~2억 3,000만원)';
+    if (n <= 280000000n * d) return '40%(2억 3,000만원 초과~2억 8,000만원)';
+    return '50%(2억 8,000만원 초과)';
+  }
+  function levyBracket(v) {
+    var p = parseDec(v) || { n: 0n, d: 1n };
+    return levyBracketFrac(p.n, p.d);
+  }
+  function levyTotal(per_member_amount, members) {
+    return Number(big(per_member_amount)) * Number(big(members));
+  }
+  function holdingRelief(years) {
+    var p = parseDec(years);
+    if (!p || p.n < 0n) return 0;
+    for (var i = 0; i < RELIEF_TABLE.length; i++) {
+      var lo = BigInt(RELIEF_TABLE[i][0]);
+      var hi = RELIEF_TABLE[i][1];
+      var r = RELIEF_TABLE[i][2];
+      if (p.n >= lo * p.d && (hi === null || p.n < BigInt(hi) * p.d)) return r;
+    }
+    return 0;
+  }
+  function levyAfterRelief(per_member_amount, relief_pct) {
+    return Number(divRound(big(per_member_amount) * BigInt(100 - relief_pct), 100n));
+  }
+  function paymentDeferralEligible(age, oneHouse) {
+    return !!oneHouse && big(age) >= 60n;
+  }
+
+  /* ── 이주비·자금계획 ── */
+  function migrationLoanLimit(prior_i, fair) {
+    var mx = Math.max(Number(big(prior_i)), Number(big(fair)));
+    return Number(divRound(BigInt(mx) * 40n, 100n));
+  }
+  function migrationInterest(loan, rate_pct, months) {
+    var p = parseDec(rate_pct) || { n: 0n, d: 1n };
+    return Number(divRound(big(loan) * p.n * big(months), p.d * 1200n));
+  }
+  function fundingPlan(prior_i, fair, finish_value, contrib, acq_total, levy_after, interest) {
+    var contrib_pos = contrib > 0 ? contrib : 0;
+    var repay = contrib < 0 ? -contrib : 0;
+    var add_invest = contrib_pos + acq_total + levy_after + interest;
+    var net = finish_value - prior_i - contrib - acq_total - levy_after - interest;
+    var base = prior_i + add_invest;
+    var roi_pct = base > 0 ? pctStr(net, base, 2) : null;
+    return { add_invest: add_invest, repay: repay, net: net, base: base, roi_pct: roi_pct };
+  }
+  function newtownTotal() {
+    var s = 0;
+    for (var i = 0; i < NEWTOWN_2027.length; i++) s += NEWTOWN_2027[i][1];
+    return s;
+  }
+
+  /* ── 통합 계산 calc(inp) ── */
+  function calc(inp) {
+    inp = inp || {};
+    var project = str(inp.project);
+    if (project !== '재건축' && project !== '재개발') project = '재건축';
+    var total_income = money(inp.total_income);
+    var total_cost = money(inp.total_cost);
+    var total_prior = money(inp.total_prior);
+    var members = intRange(inp.members, 0, MAX_MEMBERS, 0);
+    var prev_share_total = money(inp.prev_share_total);
+    var new_cost = money(inp.new_cost);
+    var new_share_total = money(inp.new_share_total);
+    var prior_i = money(inp.prior_i);
+    var area = normDec(inp.area, '0', 100000);
+    var member = str(inp.member) === '승계조합원' ? '승계조합원' : '원조합원';
+    var one_house = !!inp.one_house;
+    var pnames = [str(inp.p1_name).trim() || '평형1', str(inp.p2_name).trim() || '평형2', str(inp.p3_name).trim() || '평형3'];
+    var pprices = [money(inp.p1_price), money(inp.p2_price), money(inp.p3_price)];
+    var sel = intRange(inp.sel, 1, 3, 2);
+    var acq_base = money(inp.acq_base);
+    var finish_value = money(inp.finish_value);
+    var loan_rate = normDec(inp.loan_rate, '0', 100);
+    var loan_months = intRange(inp.loan_months, 0, 600, 0);
+    var loan_actual = money(inp.loan_actual);
+    var start_value = money(inp.start_value);
+    var end_value = money(inp.end_value);
+    var normal_rate = normDec(inp.normal_rate, '0', 1000);
+    var dev_cost = money(inp.dev_cost);
+    var levy_one_house = !!inp.levy_one_house;
+    var hold_years = normDec(inp.hold_years, '0', 200);
+    var age = intRange(inp.age, 0, 150, 0);
+
+    var sel_name = pnames[sel - 1];
+    var fair = pprices[sel - 1];
+
+    var bf = bFrac(total_income, total_cost, total_prior);
+    var b_pct = total_prior > 0 ? pctStr(total_income - total_cost, total_prior, 4) : null;
+    var r = bf ? Number(divRound(BigInt(prior_i) * bf.n, bf.d)) : null;
+    var c = r !== null ? fair - r : null;
+
+    var sum_gain = total_income - total_cost;
+    var prior_share_pct = total_prior > 0 ? pctStr(prior_i, total_prior, 2) : null;
+    var cost_ratio_pct = total_income > 0 ? pctStr(total_cost, total_income, 2) : null;
+    var gain = total_income - total_cost - total_prior;
+    var gain_per_member = members > 0 ? Number(divRound(BigInt(gain), BigInt(members))) : null;
+    var gain_rate_pct = total_prior > 0 ? pctStr(gain, total_prior, 2) : null;
+    var b_ge_100 = total_prior > 0 ? (BigInt(sum_gain) >= BigInt(total_prior)) : null;
+    var cost_over_80 = total_income > 0 ? (BigInt(total_cost) * 5n > BigInt(total_income) * 4n) : null;
+
+    var be_b_pct = prior_i > 0 ? pctStr(fair, prior_i, 4) : null;
+    var be_fair = r;
+    var be_total_cost = prior_i > 0 ? Number(divRound(BigInt(total_income) * BigInt(prior_i) - BigInt(fair) * BigInt(total_prior), BigInt(prior_i))) : null;
+    var be_total_income = prior_i > 0 ? Number(divRound(BigInt(total_cost) * BigInt(prior_i) + BigInt(fair) * BigInt(total_prior), BigInt(prior_i))) : null;
+    var be_cost_margin = be_total_cost !== null ? be_total_cost - total_cost : null;
+    var be_cost_margin_pct = (be_total_cost !== null && total_cost > 0) ? pctStr(be_cost_margin, total_cost, 2) : null;
+
+    var cost_change_pct = total_cost > 0 ? pctStr(new_cost - total_cost, total_cost, 2) : null;
+    var vote_required = total_cost > 0 ? (10n * BigInt(new_cost - total_cost) >= BigInt(total_cost)) : false;
+    var vote_label = cost_change_pct === null ? null : (vote_required ? '대상 — 조합원 3분의 2 이상 찬성 필요' : '해당 없음');
+    var share_change_pct = prev_share_total > 0 ? pctStr(new_share_total - prev_share_total, prev_share_total, 2) : null;
+    var validation_required = prev_share_total > 0 ? (5n * BigInt(new_share_total - prev_share_total) >= BigInt(prev_share_total)) : false;
+    var validation_label = prev_share_total <= 0 ? '확인 필요 — 추산액 미입력' : (validation_required ? '대상 — 공공기관 타당성 검증 요청' : '해당 없음');
+
+    var sens = sensitivityRows(total_income, total_cost, total_prior, prior_i, fair);
+
+    var plans = [];
+    for (var pi = 0; pi < 3; pi++) {
+      var price = pprices[pi];
+      var pc = r !== null ? price - r : null;
+      plans.push({
+        idx: pi + 1, name: pnames[pi], price: price, r: r, c: pc,
+        verdict: pc === null ? null : (pc > 0 ? '납부' : (pc < 0 ? '환급' : '없음')),
+        c_pct_fair: (pc !== null && price > 0) ? pctStr(pc, price, 2) : null
+      });
+    }
+    var bsens = [];
+    var rates = [90, 95, 100, 105, 110, 115, 120];
+    for (var bi = 0; bi < rates.length; bi++) {
+      var rate = rates[bi];
+      var rr = Number(divRound(BigInt(prior_i) * BigInt(rate), 100n));
+      var cc = fair - rr;
+      bsens.push({ rate_pct: rate, r: rr, c: cc, verdict: cc > 0 ? '납부' : (cc < 0 ? '환급' : '없음') });
+    }
+    var reval = revaluation(prior_i, total_prior, total_income, total_cost, fair);
+
+    var acq = acqTax(acq_base, area, project, member, one_house);
+    var area_label = areaLabel(area);
+
+    var loan_limit = migrationLoanLimit(prior_i, fair);
+    var loan_used = Math.min(loan_limit, loan_actual);
+    var loan_over = loan_actual > loan_limit;
+    var interest = (loan_used > 0 && loan_months > 0) ? migrationInterest(loan_used, loan_rate, loan_months) : 0;
+    var pf_cap = Number(divRound(BigInt(total_cost) * 60n, 100n));
+
+    var levy_target = project === '재건축';
+    var normal_gain = normalGain(start_value, normal_rate);
+    var excess = excessProfit(end_value, start_value, normal_gain, dev_cost);
+    var per_frac = (levy_target && members > 0) ? fracStr(excess, members) : null;
+    var per_disp = per_frac !== null ? Number(divRound(BigInt(excess), BigInt(members))) : null;
+    var bracket_no = 0, bracket_label, marginal_pct = 0, lp = 0;
+    if (levy_target) {
+      if (members > 0) {
+        bracket_no = levyBracketNoFrac(BigInt(excess), BigInt(members));
+        bracket_label = levyBracketFrac(BigInt(excess), BigInt(members));
+        marginal_pct = bracketMarginalPct(bracket_no);
+        lp = levyPerMemberFrac(BigInt(excess), BigInt(members));
+      } else {
+        bracket_no = 0;
+        bracket_label = '확인 필요 — 조합원 수 입력';
+        marginal_pct = 0;
+        lp = 0;
+      }
+    } else {
+      bracket_no = 0;
+      bracket_label = '비대상(재개발)';
+      marginal_pct = 0;
+      lp = 0;
+    }
+    var lp_total = lp * members;
+    var relief_pct = (levy_target && levy_one_house) ? holdingRelief(hold_years) : 0;
+    var lp_after = levyAfterRelief(lp, relief_pct);
+    var lp_total_after = lp_after * members;
+    var relief_amount = lp_total - lp_total_after;
+    var defer_label = !levy_target ? '비대상(재개발)'
+      : (paymentDeferralEligible(age, levy_one_house) ? '가능 — 60세 이상 1세대 1주택자(신청·담보 제공)' : '해당 없음');
+    var decide_months = relief_pct > 0 ? LEVY_DECIDE_MONTHS_RELIEF : LEVY_DECIDE_MONTHS;
+
+    var lp_sens = [];
+    var per_levels = [70000000, 80000000, 100000000, 150000000, 200000000, 250000000, 300000000, 500000000];
+    for (var li = 0; li < per_levels.length; li++) {
+      var lv = per_levels[li];
+      var bn = levyBracketNoFrac(BigInt(lv), 1n);
+      var mp = bracketMarginalPct(bn);
+      var amt = levyPerMemberFrac(BigInt(lv), 1n);
+      lp_sens.push({ per: lv, bracket_no: bn, marginal_pct: mp, levy: amt, total: amt * members });
+    }
+
+    var c_eff = c === null ? 0 : c;
+    var contrib_pos = Math.max(c_eff, 0);
+    var repay = Math.max(-c_eff, 0);
+    var add_invest = contrib_pos + acq.total_after + lp_after + interest;
+    var self_fund = Math.max(0, add_invest - loan_used);
+    var net = finish_value - prior_i - c_eff - acq.total_after - lp_after - interest;
+    var base = prior_i + add_invest;
+    var roi_pct = base > 0 ? pctStr(net, base, 2) : null;
+    var roi_prior_pct = prior_i > 0 ? pctStr(net, prior_i, 2) : null;
+    var verdict = net > 0 ? '이득' : (net < 0 ? '손실' : '본전');
+    var be_finish = prior_i + c_eff + acq.total_after + lp_after + interest;
+    var finish_margin = finish_value - be_finish;
+    var finish_margin_pct = be_finish > 0 ? pctStr(finish_margin, be_finish, 2) : null;
+
+    var nc_b_pct = total_prior > 0 ? pctStr(total_income - new_cost, total_prior, 4) : null;
+    var nc_r = total_prior > 0 ? Number(divRound(BigInt(prior_i) * BigInt(total_income - new_cost), BigInt(total_prior))) : null;
+    var nc_c = nc_r !== null ? fair - nc_r : null;
+    var nc_inc = nc_c !== null ? nc_c - c_eff : null;
+    var nc_net = finish_value - prior_i - (nc_c !== null ? nc_c : 0) - acq.total_after - lp_after - interest;
+
+    return {
+      project: project, total_income: total_income, total_cost: total_cost, total_prior: total_prior,
+      members: members, prev_share_total: prev_share_total, new_cost: new_cost, new_share_total: new_share_total,
+      prior_i: prior_i, area: area, member: member, one_house: one_house,
+      p1_name: pnames[0], p1_price: pprices[0], p2_name: pnames[1], p2_price: pprices[1],
+      p3_name: pnames[2], p3_price: pprices[2], sel: sel, sel_name: sel_name, fair: fair,
+      acq_base: acq_base, finish_value: finish_value, loan_rate: loan_rate, loan_months: loan_months,
+      loan_actual: loan_actual, start_value: start_value, end_value: end_value, normal_rate: normal_rate,
+      dev_cost: dev_cost, levy_one_house: levy_one_house, hold_years: hold_years, age: age,
+      b_pct: b_pct, r: r, c: c, sum_gain: sum_gain, prior_share_pct: prior_share_pct,
+      cost_ratio_pct: cost_ratio_pct, gain: gain, gain_per_member: gain_per_member,
+      gain_rate_pct: gain_rate_pct, b_ge_100: b_ge_100, cost_over_80: cost_over_80,
+      be_b_pct: be_b_pct, be_fair: be_fair, be_total_cost: be_total_cost, be_total_income: be_total_income,
+      be_cost_margin: be_cost_margin, be_cost_margin_pct: be_cost_margin_pct,
+      cost_change_pct: cost_change_pct, vote_required: vote_required, vote_label: vote_label,
+      share_change_pct: share_change_pct, validation_required: validation_required, validation_label: validation_label,
+      sens: sens, plans: plans, bsens: bsens, reval: reval,
+      acq: acq, area_label: area_label,
+      loan_limit: loan_limit, loan_used: loan_used, loan_over: loan_over, interest: interest, pf_cap: pf_cap,
+      levy_target: levy_target, normal_gain: normal_gain, excess: excess, per_frac: per_frac, per_disp: per_disp,
+      bracket_no: bracket_no, bracket_label: bracket_label, marginal_pct: marginal_pct,
+      lp: lp, lp_total: lp_total, relief_pct: relief_pct, lp_after: lp_after, lp_total_after: lp_total_after,
+      relief_amount: relief_amount, defer_label: defer_label, decide_months: decide_months, pay_months: LEVY_PAY_MONTHS,
+      lp_sens: lp_sens,
+      c_eff: c_eff, contrib_pos: contrib_pos, repay: repay, add_invest: add_invest, self_fund: self_fund,
+      net: net, base: base, roi_pct: roi_pct, roi_prior_pct: roi_prior_pct, verdict: verdict,
+      be_finish: be_finish, finish_margin: finish_margin, finish_margin_pct: finish_margin_pct,
+      nc_b_pct: nc_b_pct, nc_r: nc_r, nc_c: nc_c, nc_inc: nc_inc, nc_net: nc_net
+    };
+  }
+
+  root.CalcBomRebuildCore = {
+    VERSION: VERSION,
+    ACQ_RATE: ACQ_RATE, EDU_BASE_SUB: EDU_BASE_SUB, EDU_SHARE: EDU_SHARE, EDU_RATE: EDU_RATE,
+    RURAL_RATE: RURAL_RATE, NH_SIZE: NH_SIZE, RELIEF_LE60: RELIEF_LE60, RELIEF_LE85: RELIEF_LE85,
+    RELIEF_60_AREA: RELIEF_60_AREA, FILING_DAYS: FILING_DAYS,
+    LEVY_EXEMPT: LEVY_EXEMPT, LEVY_T1: LEVY_T1, LEVY_T2: LEVY_T2, LEVY_T3: LEVY_T3, LEVY_T4: LEVY_T4,
+    LEVY_R1: LEVY_R1, LEVY_R2: LEVY_R2, LEVY_R3: LEVY_R3, LEVY_R4: LEVY_R4, LEVY_R5: LEVY_R5,
+    LEVY_BASE2: LEVY_BASE2, LEVY_BASE3: LEVY_BASE3, LEVY_BASE4: LEVY_BASE4, LEVY_BASE5: LEVY_BASE5,
+    RELIEF_TABLE: RELIEF_TABLE,
+    VOTE_SUPERMAJORITY_LINE: VOTE_SUPERMAJORITY_LINE, VALIDATION_LINE: VALIDATION_LINE,
+    MIGRATION_LTV: MIGRATION_LTV, COOP_DEDUCTION_RATE: COOP_DEDUCTION_RATE,
+    PUBLIC_DESIGNATION_RATE: PUBLIC_DESIGNATION_RATE, PF_GUARANTEE_CAP: PF_GUARANTEE_CAP,
+    NEWTOWN_2027: NEWTOWN_2027, NEWTOWN_2027_TOTAL: NEWTOWN_2027_TOTAL,
+    NEWTOWN_BASE_PLAN: NEWTOWN_BASE_PLAN, NEWTOWN_2026_APPROX: NEWTOWN_2026_APPROX,
+    LEVY_PLAN_NOTICE_MONTHS: LEVY_PLAN_NOTICE_MONTHS, LEVY_DECIDE_MONTHS: LEVY_DECIDE_MONTHS,
+    LEVY_DECIDE_MONTHS_RELIEF: LEVY_DECIDE_MONTHS_RELIEF, LEVY_PAY_MONTHS: LEVY_PAY_MONTHS,
+    DEFERRAL_AGE: DEFERRAL_AGE, MAX_MONEY: MAX_MONEY, MAX_MEMBERS: MAX_MEMBERS,
+    divRound: divRound, fmtRatio: fmtRatio, pctStr: pctStr, fracStr: fracStr,
+    parseDec: parseDec, normDec: normDec, money: money, intOr: intOr, intRange: intRange,
+    bFrac: bFrac, bipyulyulStr: bipyulyulStr, bipyulyulPctStr: bipyulyulPctStr,
+    entitlementFrac: entitlementFrac, contributionFrac: contributionFrac,
+    beBipyulyulPctStr: beBipyulyulPctStr, beTotalCost: beTotalCost, beTotalIncome: beTotalIncome,
+    costChangePctStr: costChangePctStr, voteRequired: voteRequired, validationRequired: validationRequired,
+    costDeltaIdentityStr: costDeltaIdentityStr, sensitivityRows: sensitivityRows, revaluation: revaluation,
+    reliefRatePct: reliefRatePct, areaLabel: areaLabel, acqTax: acqTax,
+    normalGain: normalGain, excessProfit: excessProfit, perMemberExcessStr: perMemberExcessStr,
+    levyBracketNo: levyBracketNo, levyBracketNoFrac: levyBracketNoFrac, bracketMarginalPct: bracketMarginalPct,
+    levyPerMember: levyPerMember, levyPerMemberFrac: levyPerMemberFrac, levyBracket: levyBracket,
+    levyTotal: levyTotal, holdingRelief: holdingRelief, levyAfterRelief: levyAfterRelief,
+    paymentDeferralEligible: paymentDeferralEligible, migrationLoanLimit: migrationLoanLimit,
+    migrationInterest: migrationInterest, fundingPlan: fundingPlan, newtownTotal: newtownTotal,
+    calc: calc
+  };
+})(typeof globalThis !== 'undefined' ? globalThis : this);
+/* ==CALC-CORE-END== */
+</script>
+<script>
+(function () {
+  'use strict';
+  var Core = window.CalcBomRebuildCore;
+  var $ = function (id) { return document.getElementById(id); };
+
+  function won(n) {
+    if (n === null || n === undefined) return '—';
+    var v = Math.round(Number(n) || 0);
+    if (v < 0) return '−' + Math.abs(v).toLocaleString('ko-KR') + '원';
+    return v.toLocaleString('ko-KR') + '원';
+  }
+  function won0(n) {
+    if (n === null || n === undefined) return '—';
+    var v = Math.round(Number(n) || 0);
+    if (v < 0) return '−' + Math.abs(v).toLocaleString('ko-KR');
+    return v.toLocaleString('ko-KR');
+  }
+  function signedWon(n) {
+    if (n === null || n === undefined) return '—';
+    var v = Math.round(Number(n) || 0);
+    if (v > 0) return '+' + v.toLocaleString('ko-KR') + '원';
+    if (v < 0) return '−' + Math.abs(v).toLocaleString('ko-KR') + '원';
+    return '0원';
+  }
+  function pctText(s) {
+    if (s === null || s === undefined) return '—';
+    var t = String(s);
+    if (t === '-0' || /^-0(\.0+)?$/.test(t)) t = t.slice(1);
+    return t + '%';
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function stat(s, v) { return '<div class="stat"><span class="s">' + s + '</span><b>' + v + '</b></div>'; }
+
+  function svgBars(title, rows) {
+    var W = 360, top = 26, rowH = 42;
+    var H = top + rows.length * rowH + 4;
+    var maxV = 1, i;
+    for (i = 0; i < rows.length; i++) { if (Math.abs(rows[i].value) > maxV) maxV = Math.abs(rows[i].value); }
+    var s = '<svg class="chart" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(title) + '" preserveAspectRatio="xMidYMid meet">';
+    s += '<text x="0" y="14" class="ch-t">' + esc(title) + '</text>';
+    for (i = 0; i < rows.length; i++) {
+      var r = rows[i], y = top + i * rowH;
+      var w = r.value !== 0 ? Math.max(4, Math.round((W - 2) * Math.abs(r.value) / maxV)) : 0;
+      s += '<text x="0" y="' + (y + 11) + '" class="ch-l">' + esc(r.label) + '</text>';
+      s += '<text x="' + W + '" y="' + (y + 11) + '" text-anchor="end" class="ch-v">' + esc(r.valueText) + '</text>';
+      s += '<rect x="0" y="' + (y + 17) + '" width="' + W + '" height="16" rx="4" class="ch-bg"/>';
+      if (w > 0) s += '<rect x="0" y="' + (y + 17) + '" width="' + w + '" height="16" rx="4" fill="' + r.color + '"/>';
+    }
+    s += '</svg>';
+    return s;
+  }
+
+  function readInputs() {
+    return {
+      project: $('project').value,
+      total_income: $('totalIncome').value,
+      total_cost: $('totalCost').value,
+      total_prior: $('totalPrior').value,
+      members: $('members').value,
+      prev_share_total: $('prevShareTotal').value,
+      new_cost: $('newCost').value,
+      new_share_total: $('newShareTotal').value,
+      prior_i: $('priorI').value,
+      area: $('area').value,
+      member: $('member').value,
+      one_house: $('oneHouse').checked,
+      p1_name: $('p1Name').value,
+      p1_price: $('p1Price').value,
+      p2_name: $('p2Name').value,
+      p2_price: $('p2Price').value,
+      p3_name: $('p3Name').value,
+      p3_price: $('p3Price').value,
+      sel: $('sel').value,
+      acq_base: $('acqBase').value,
+      finish_value: $('finishValue').value,
+      loan_rate: $('loanRate').value,
+      loan_months: $('loanMonths').value,
+      loan_actual: $('loanActual').value,
+      start_value: $('startValue').value,
+      end_value: $('endValue').value,
+      normal_rate: $('normalRate').value,
+      dev_cost: $('devCost').value,
+      levy_one_house: $('levyOneHouse').checked,
+      hold_years: $('holdYears').value,
+      age: $('age').value
+    };
+  }
+
+  /* ── 결과 1: 비례율·사업성 ── */
+  function renderResult1(r) {
+    var el = $('result1');
+    var h = '';
+    var big = r.b_pct === null ? '비례율 확인 필요 — 종전자산 총가액을 입력하세요'
+      : ('비례율 ' + r.b_pct + '% — ' + (r.b_ge_100 ? '100% 이상 · 권리가액 ≥ 종전자산' : '100% 미만 · 권리가액 < 종전자산'));
+    h += '<div class="typehead"><span class="badge ' + (r.b_pct === null ? 'block' : (r.b_ge_100 ? 'pref' : 'local')) + '">비례율·사업성</span>'
+      + '<span class="label">' + esc(r.project) + ' · 총수입 − 총사업비 ÷ 종전자산 총가액</span></div>';
+    h += '<div class="typebig">' + esc(big) + '</div>';
+    h += '<div class="kpis">'
+      + '<div class="kpi main"><div class="k">비례율</div><div class="v">' + (r.b_pct === null ? '—' : r.b_pct + '%') + '</div></div>'
+      + '<div class="kpi"><div class="k">총수입 − 총사업비</div><div class="v">' + won(r.sum_gain) + '</div></div>'
+      + '<div class="kpi"><div class="k">사업이득</div><div class="v">' + won(r.gain) + '</div></div>'
+      + '<div class="kpi"><div class="k">1인당 사업이득</div><div class="v">' + (r.gain_per_member === null ? '—' : won(r.gain_per_member)) + '</div></div>'
+      + '</div>';
+    h += stat('총수입 (종후자산 총액)', won(r.total_income))
+      + stat('총사업비', won(r.total_cost))
+      + stat('종전자산 감정평가액 총액', won(r.total_prior))
+      + stat('총수입 − 총사업비', won(r.sum_gain))
+      + stat('비례율', pctText(r.b_pct))
+      + stat('사업성 판정', r.b_ge_100 === null ? '—' : (r.b_ge_100 ? '100% 이상 — 권리가액 ≥ 종전자산' : '100% 미만 — 권리가액 < 종전자산'))
+      + stat('총사업비 ÷ 총수입', pctText(r.cost_ratio_pct))
+      + stat('사업비 비중 판정', r.cost_over_80 === null ? '—' : (r.cost_over_80 ? '80% 초과 — 공사비·사업비 비중 점검' : '80% 이하 — 사업비 비중 양호'))
+      + stat('사업이득 (총수입 − 총사업비 − 종전자산)', won(r.gain))
+      + stat('사업이득 판정', r.gain > 0 ? '양(+) — 배분 여력' : '음(−) — 사업성 악화 구간')
+      + stat('1인당 사업이득', r.gain_per_member === null ? '— (조합원 수 0)' : won(r.gain_per_member))
+      + stat('종전자산 대비 사업이득률', pctText(r.gain_rate_pct))
+      + stat('손익분기 총사업비', r.be_total_cost === null ? '—' : won(r.be_total_cost) + (r.be_total_cost <= 0 ? ' (이미 초과)' : ''))
+      + stat('손익분기 총수입', r.be_total_income === null ? '—' : won(r.be_total_income))
+      + stat('현재 총사업비', won(r.total_cost))
+      + stat('총사업비 여유 (손익분기 − 현재)', signedWon(r.be_cost_margin))
+      + stat('총사업비 여유율', pctText(r.be_cost_margin_pct))
+      + stat('총사업비 증가율 (변경 후 ÷ 현재)', r.cost_change_pct === null ? '—' : pctText(r.cost_change_pct))
+      + stat('3분의 2 의결 대상 (도시정비법 §45④ · 10% 이상)', r.vote_label === null ? '—' : esc(r.vote_label))
+      + stat('분담금 추산액 증가율 (변경 후 ÷ 총회 전)', r.share_change_pct === null ? '— (총회 전 추산액 미입력)' : pctText(r.share_change_pct))
+      + stat('타당성 검증 대상 (도시정비법 §78③2 · 20% 이상)', esc(r.validation_label));
+
+    h += '<div class="subhead">총사업비 ±15% 민감도 — 비례율·권리가액·분담금</div>';
+    h += '<div class="tablewrap"><table class="fit" id="dyn-sens"><thead><tr><th>총사업비 증감률</th><th>총사업비</th><th>총수입 − 총사업비</th><th>비례율</th><th>권리가액</th><th>분담금</th></tr></thead><tbody>';
+    for (var i = 0; i < r.sens.length; i++) {
+      var row = r.sens[i];
+      var pl = row.pct > 0 ? '+' + row.pct + '%' : row.pct + '%';
+      h += '<tr' + (row.pct === 0 ? ' class="me"' : '') + '><td>' + pl + '</td><td>' + won(row.cost) + '</td><td>' + won(row.gain)
+        + '</td><td>' + (row.b_pct === null ? '—' : row.b_pct + '%') + '</td><td>' + won(row.r) + '</td><td>' + won(row.c) + '</td></tr>';
+    }
+    h += '</tbody></table></div>';
+    h += '<p class="scrollhint">← 좌우로 밀어서 전체 열을 볼 수 있습니다.</p>';
+    h += '<div class="subhead">총사업비 증감에 따른 내 분담금</div>';
+    var chartRows = [];
+    for (var j = 0; j < r.sens.length; j++) {
+      var sr = r.sens[j];
+      var lab = sr.pct === 0 ? '총사업비 현재 (0%)' : ('총사업비 ' + (sr.pct > 0 ? '+' : '') + sr.pct + '%');
+      chartRows.push({
+        label: lab, value: sr.c === null ? 0 : sr.c,
+        valueText: sr.c === null ? '—' : won(sr.c),
+        color: sr.pct < 0 ? '#0f8f7f' : (sr.pct === 0 ? '#123a63' : '#c2410c')
+      });
+    }
+    h += svgBars('총사업비 ±15% 민감도 — 내 분담금 (원)', chartRows);
+    h += '<p class="note">※ 비례율 = (총수입 − 총사업비) ÷ 종전자산 총가액(도시정비법 시행규칙 별지 제6호서식). 총사업비가 ΔC 만큼 늘면 내 분담금은 ΔC × (내 종전자산 ÷ 종전자산 총가액)만큼 늘어납니다. 사업비 증가율은 입력한 「변경 후 총사업비」를 현재 총사업비와 비교합니다.</p>';
+    el.innerHTML = h;
+  }
+
+  /* ── 결과 2: 내 권리가액·분담금 ── */
+  function renderResult2(r) {
+    var el = $('result2');
+    var h = '';
+    var cVerdict = r.c === null ? '—' : (r.c > 0 ? '추가 분담금 납부' : (r.c < 0 ? '환급금(청산금) 지급' : '분담금 없음'));
+    var cls = r.c === null ? 'block' : (r.c > 0 ? 'local' : 'pref');
+    h += '<div class="typehead"><span class="badge ' + cls + '">권리가액·분담금</span>'
+      + '<span class="label">선택 평형 ' + esc(r.sel_name) + ' · 권리가액 = 내 종전자산 × 비례율 · 분담금 = 분양가 − 권리가액</span></div>';
+    h += '<div class="typebig">' + (r.r === null ? '권리가액 확인 필요'
+      : ('내 권리가액 ' + won(r.r) + ' · 추정 분담금 ' + won(r.c) + ' (' + cVerdict + ')')) + '</div>';
+    h += '<div class="kpis">'
+      + '<div class="kpi main"><div class="k">내 권리가액</div><div class="v">' + won(r.r) + '</div></div>'
+      + '<div class="kpi"><div class="k">조합원 분양가 (' + esc(r.sel_name) + ')</div><div class="v">' + won(r.fair) + '</div></div>'
+      + '<div class="kpi"><div class="k">분담금(+) / 환급금(−)</div><div class="v">' + won(r.c) + '</div></div>'
+      + '<div class="kpi"><div class="k">손익분기 비례율</div><div class="v">' + pctText(r.be_b_pct) + '</div></div>'
+      + '</div>';
+    h += stat('비례율', pctText(r.b_pct))
+      + stat('내 종전자산 평가액', won(r.prior_i))
+      + stat('내 종전자산 비중', pctText(r.prior_share_pct))
+      + stat('내 권리가액 (내 종전자산 × 비례율)', won(r.r))
+      + stat('조합원 분양가 (선택 평형 ' + esc(r.sel_name) + ')', won(r.fair))
+      + stat('분담금(+) / 환급금(−)', won(r.c) + ' · ' + cVerdict)
+      + stat('손익분기 비례율 (분양가 ÷ 내 종전자산)', pctText(r.be_b_pct))
+      + stat('손익분기 분양가 (= 권리가액)', won(r.be_fair))
+      + stat('분담금 ÷ 내 종전자산', r.c !== null && r.prior_i > 0 ? pctText(Core.pctStr(r.c, r.prior_i, 2)) : '—');
+
+    h += '<div class="subhead">평형별 비교 — 권리가액은 같고 분양가만 달라집니다</div>';
+    h += '<div class="tablewrap"><table class="fit" id="dyn-plans"><thead><tr><th>평형</th><th>분양가</th><th>권리가액</th><th>분담금(+)/환급(−)</th><th>판정</th><th>분담금 ÷ 분양가</th></tr></thead><tbody>';
+    for (var i = 0; i < r.plans.length; i++) {
+      var p = r.plans[i];
+      h += '<tr' + (p.idx === r.sel ? ' class="me"' : '') + '><td>' + esc(p.name) + (p.idx === r.sel ? ' (선택)' : '') + '</td><td>' + won(p.price)
+        + '</td><td>' + won(p.r) + '</td><td>' + won(p.c) + '</td><td>' + (p.verdict === null ? '—' : esc(p.verdict))
+        + '</td><td>' + (p.c_pct_fair === null ? '—' : pctText(p.c_pct_fair)) + '</td></tr>';
+    }
+    h += '</tbody></table></div>';
+    h += '<p class="scrollhint">← 좌우로 밀어서 평형별 전체 열을 볼 수 있습니다.</p>';
+    h += '<div class="subhead">평형별 분담금(+)/환급금(−) 차트</div>';
+    var planRows = [];
+    for (var k = 0; k < r.plans.length; k++) {
+      var pp = r.plans[k];
+      planRows.push({
+        label: pp.name + (pp.idx === r.sel ? ' (선택)' : ''), value: pp.c === null ? 0 : pp.c,
+        valueText: pp.c === null ? '—' : signedWon(pp.c),
+        color: pp.c === null ? '#94a3b8' : (pp.c > 0 ? '#c2410c' : '#0f8f7f')
+      });
+    }
+    h += svgBars('평형별 분담금(+) / 환급금(−) (원)', planRows);
+
+    h += '<div class="subhead">비례율 민감도 (90~120%)</div>';
+    h += '<div class="tablewrap"><table class="fit" id="dyn-bsens"><thead><tr><th>비례율</th><th>권리가액</th><th>분담금</th><th>판정</th></tr></thead><tbody>';
+    for (var m = 0; m < r.bsens.length; m++) {
+      var bs = r.bsens[m];
+      h += '<tr' + (bs.rate_pct === 100 ? ' class="me"' : '') + '><td>' + bs.rate_pct + '%</td><td>' + won(bs.r) + '</td><td>' + won(bs.c)
+        + '</td><td>' + esc(bs.verdict) + '</td></tr>';
+    }
+    h += '</tbody></table></div>';
+
+    h += '<div class="subhead">내 종전자산 +10% 재평가 효과</div>';
+    h += stat('내 종전자산 증가분 (10%)', signedWon(r.reval.inc))
+      + stat('새 종전자산 총액', won(r.reval.new_total))
+      + stat('새 비례율', pctText(r.reval.new_b_pct))
+      + stat('새 권리가액', won(r.reval.new_r))
+      + stat('새 분담금', won(r.reval.new_c))
+      + stat('분담금 증감 (새 − 현재)', signedWon(r.reval.c_change));
+    h += '<p class="note">※ 권리가액은 분양대상자별 종전 토지·건축물 가격 × 비례율, 분담금 추산액은 분양예정 대지·건축물 추산액 − 권리가액입니다. 최종 청산금은 이전고시 후 확정됩니다(도시정비법 §89①). 비례율·권리가액은 시행규칙 별지 제6호서식의 예시·실무 통칭이며 개별 조합 정관으로 달리 정할 수 있습니다.</p>';
+    el.innerHTML = h;
+  }
+
+  /* ── 결과 3: 취득세·이주비 ── */
+  function renderResult3(r) {
+    var el = $('result3');
+    var a = r.acq;
+    var h = '';
+    h += '<div class="typehead"><span class="badge ' + (a.rate_pct > 0 ? 'pref' : 'gen') + '">취득세·이주비</span>'
+      + '<span class="label">원시취득 2.8% + 지방교육세 0.16% + 농특세 0.2%(85㎡ 초과)</span></div>';
+    h += '<div class="typebig">취득세 합계(감면 후) ' + won(a.total_after) + ' · 이주비 한도 ' + won(r.loan_limit) + '</div>';
+    h += '<div class="kpis">'
+      + '<div class="kpi main"><div class="k">취득세 합계(감면 후)</div><div class="v">' + won(a.total_after) + '</div></div>'
+      + '<div class="kpi"><div class="k">감면액</div><div class="v">' + won(a.relief) + '</div></div>'
+      + '<div class="kpi"><div class="k">이주비 한도 (MAX(종전,종후) × 40%)</div><div class="v">' + won(r.loan_limit) + '</div></div>'
+      + '<div class="kpi"><div class="k">이주비 이자 (단리)</div><div class="v">' + won(r.interest) + '</div></div>'
+      + '</div>';
+    h += stat('과세표준 (신축비용 안분액)', won(r.acq_base))
+      + stat('전용면적', esc(r.area) + '㎡ · ' + esc(r.area_label))
+      + stat('원조합원 여부', esc(r.member))
+      + stat('1가구 1주택 여부 (재개발 감면)', r.one_house ? '예' : '아니오')
+      + stat('취득세 (2.8%)', won(a.tax))
+      + stat('지방교육세 (0.16%)', won(a.edu))
+      + stat('농어촌특별세 (0.2% · 85㎡ 초과만)', won(a.rural))
+      + stat('합계 (감면 전)', won(a.total_before))
+      + stat('재개발 원조합원 1가구1주택 감면율', a.rate_pct + '%' + (r.project !== '재개발' ? ' (재건축은 감면 없음)' : ''))
+      + stat('취득세 (감면 후)', won(a.tax_after))
+      + stat('지방교육세 (감면 후)', won(a.edu_after))
+      + stat('농어촌특별세 (감면 후 · 85㎡ 이하 비과세)', won(a.rural_after))
+      + stat('합계 (감면 후)', won(a.total_after))
+      + stat('감면액 (감면 전 − 후)', won(a.relief))
+      + stat('면적 구분', esc(r.area_label))
+      + stat('신고·납부 기한', '취득일(준공인가·임시사용승인일 중 빠른 날)부터 60일 이내');
+    h += '<div class="subhead">이주비 대출·이자</div>';
+    h += stat('내 종전자산 평가액', won(r.prior_i))
+      + stat('선택 평형 분양가 (' + esc(r.sel_name) + ')', won(r.fair))
+      + stat('담보가치 (MAX(종전, 종후) = ' + won(Math.max(r.prior_i, r.fair)) + ')', won(Math.max(r.prior_i, r.fair)))
+      + stat('이주비 한도 (40%)', won(r.loan_limit))
+      + stat('입력한 실제 대출액', won(r.loan_actual))
+      + stat('적용 대출액 (MIN(한도, 입력))', won(r.loan_used))
+      + stat('한도 점검', r.loan_over ? '입력 대출액이 한도 초과 — 한도로 계산' : '한도 이내')
+      + stat('연 금리', esc(r.loan_rate) + '%')
+      + stat('이주기간', r.loan_months + '개월')
+      + stat('이주비 이자 (단리 · 대출액 × 금리 × 개월 ÷ 12)', won(r.interest));
+    h += '<div class="subhead">2026-08-13 「주택 신속공급 방안」 참고 (2027년까지)</div>';
+    h += stat('PF 대출보증 한도 (총사업비 60%)', won(r.pf_cap))
+      + stat('초기사업비 융자 특판 금리 1% · HUG 보증료 0.2~0.4%', '2027년까지')
+      + stat('개발부담금 (2027년 착공분)', '100% 면제 (2028년 50% 감면)')
+      + stat('현금청산자 매입 부동산 취득세', '2027년 취득분까지 면제 (2028년 75% 감면)');
+    h += '<p class="note">※ 과세표준은 분양가·분담금이 아니라 조합이 제공하는 신축비용 안분액입니다(지방세법 §10의4). 원시취득은 다주택자 중과세율(8%·12%)이 적용되지 않습니다. 재개발 원조합원 1가구1주택 감면은 지특법 §74⑤3(2028-12-31까지)이며, 재건축·승계조합원·다주택자는 해당 없습니다. 이주비 한도는 MAX(종전,종후) × 40% 정책 방향이며 실제 한도·금리는 금융회사 심사에 따릅니다.</p>';
+    el.innerHTML = h;
+  }
+
+  /* ── 결과 4: 재건축부담금 ── */
+  function renderResult4(r) {
+    var el = $('result4');
+    var h = '';
+    if (!r.levy_target) {
+      h += '<div class="typehead"><span class="badge block">재건축부담금</span><span class="label">재초환법 대상 여부</span></div>';
+      h += '<div class="typebig">비대상(재개발) — 재건축부담금 0원</div>';
+      h += '<div class="kpis">'
+        + '<div class="kpi main"><div class="k">부담금 대상 여부</div><div class="v" style="font-size:15px">비대상(재개발)</div></div>'
+        + '<div class="kpi"><div class="k">1인당 부담금</div><div class="v">0원</div></div>'
+        + '<div class="kpi"><div class="k">감경 후 1인당</div><div class="v">0원</div></div>'
+        + '<div class="kpi"><div class="k">조합 총 부담금</div><div class="v">0원</div></div>'
+        + '</div>';
+      h += stat('부담금 대상 여부', '비대상(재개발)')
+        + stat('1인당 부담금 (감경 전)', '0원')
+        + stat('1세대 1주택 감경', '— (재개발은 재초환법 대상 아님)')
+        + stat('감경 후 1인당 부담금', '0원')
+        + stat('납부유예 가능 여부', '비대상(재개발)');
+      h += '<div class="warnbox">재개발 정비사업은 재건축초과이익 환수에 관한 법률(재초환법)의 적용 대상이 아닙니다. 재건축을 선택하면 초과이익·1인당 부담금·1세대1주택 장기보유 감경을 계산합니다.</div>';
+      h += '<p class="note">※ 재건축부담금은 재건축·소규모재건축이 대상이며 재개발은 대상이 아닙니다. 2026-12-30 기준 현행법(법률 제21065호, 2025-10-01 시행)이 시행 중입니다.</p>';
+      el.innerHTML = h;
+      return;
+    }
+    var h2 = '';
+    h2 += '<div class="typehead"><span class="badge ' + (r.lp_after > 0 ? 'local' : 'pref') + '">재건축부담금</span>'
+      + '<span class="label">초과이익 → 1인당 평균이익 → 5구간 누진(§12) → 1세대1주택 감경(§14의2)</span></div>';
+    h2 += '<div class="typebig">1인당 부담금(감경 후) ' + won(r.lp_after) + ' · 조합 총 부담금(감경 후) ' + won(r.lp_total_after) + '</div>';
+    h2 += '<div class="kpis">'
+      + '<div class="kpi main"><div class="k">1인당 부담금 (감경 후)</div><div class="v">' + won(r.lp_after) + '</div></div>'
+      + '<div class="kpi"><div class="k">재건축초과이익</div><div class="v">' + won(r.excess) + '</div></div>'
+      + '<div class="kpi"><div class="k">1인당 평균이익</div><div class="v">' + (r.per_disp === null ? '—' : won(r.per_disp)) + '</div></div>'
+      + '<div class="kpi"><div class="k">조합 총 부담금 (감경 후)</div><div class="v">' + won(r.lp_total_after) + '</div></div>'
+      + '</div>';
+    h2 += stat('부담금 대상 여부', '대상')
+      + stat('개시시점 주택가액 (총액)', won(r.start_value))
+      + stat('종료시점 주택가액 (총액)', won(r.end_value))
+      + stat('정상주택가격상승률 (기간 누적 %)', esc(r.normal_rate) + '% (연 % 아님 · 최대 10년 §8)')
+      + stat('정상주택가격상승분 (개시가액 × 누적 상승률)', won(r.normal_gain))
+      + stat('개발비용 (총액)', won(r.dev_cost))
+      + stat('재건축초과이익 (MAX(0, 종료−개시−정상상승분−개발비용))', won(r.excess))
+      + stat('조합원 수', r.members + '명')
+      + stat('1인당 평균이익 (초과이익 ÷ 조합원 수)', r.per_disp === null ? '— (조합원 수 0)' : won(r.per_disp))
+      + stat('구간번호 (1~6)', r.bracket_no === 0 ? '—' : String(r.bracket_no))
+      + stat('부과율 구간', esc(r.bracket_label))
+      + stat('한계부과율', r.marginal_pct + '%')
+      + stat('1인당 부담금 (감경 전)', won(r.lp))
+      + stat('조합 총 부담금 (감경 전)', won(r.lp_total));
+    h2 += '<div class="subhead">1세대 1주택 감경 · 납부유예</div>';
+    h2 += stat('1세대 1주택 여부 (부담금 감경)', r.levy_one_house ? '예' : '아니오')
+      + stat('보유기간', esc(r.hold_years) + '년')
+      + stat('감경률 (6~20년 10~70%)', r.relief_pct + '%')
+      + stat('감경 후 1인당 부담금', won(r.lp_after))
+      + stat('감경 후 조합 총 부담금 (전 조합원 동일 감경 가정)', won(r.lp_total_after))
+      + stat('감경액 (감경 전 − 후)', won(r.relief_amount))
+      + stat('준공인가일 기준 연령', r.age + '세')
+      + stat('납부유예 가능 여부', esc(r.defer_label))
+      + stat('부과 결정 기한 (감경 시 8개월 · 그 외 5개월)', r.decide_months + '개월')
+      + stat('납부 기한', r.pay_months + '개월');
+
+    h2 += '<div class="subhead">1인당 평균이익 민감도 — 7,000만원 ~ 5억원</div>';
+    h2 += '<div class="tablewrap"><table class="fit" id="dyn-levysens"><thead><tr><th>1인당 평균이익</th><th>구간번호</th><th>한계부과율</th><th>1인당 부담금</th><th>조합 총 부담금</th></tr></thead><tbody>';
+    for (var i = 0; i < r.lp_sens.length; i++) {
+      var s = r.lp_sens[i];
+      h2 += '<tr><td>' + won(s.per) + '</td><td>' + s.bracket_no + '</td><td>' + s.marginal_pct + '%</td><td>' + won(s.levy) + '</td><td>' + won(s.total) + '</td></tr>';
+    }
+    h2 += '</tbody></table></div>';
+    h2 += '<p class="scrollhint">← 좌우로 밀어서 전체 열을 볼 수 있습니다.</p>';
+    h2 += '<div class="warnbox">감경률과 감경 후 조합 총 부담금은 전 조합원이 1세대 1주택·동일 보유기간이라고 가정한 1인당 평균 기준 값입니다. 실제 개인별 부담금은 재초환법 §6③의 분담기준·비율에 따라 달라질 수 있습니다.</div>';
+    h2 += '<p class="note">※ 정상주택가격상승률은 부과개시시점~종료시점(10년 초과 시 준공인가일부터 역산 10년, §8)의 기간 누적 상승률(%)이며 단리로 곱합니다(연 % 입력 아님). 1세대1주택 감경은 부과종료시점(준공인가일)에 1세대 1주택자이고 대상주택을 6년 이상 보유한 경우에 적용됩니다. 예정액 통지 3개월(§14)·부과 결정 5개월(감경 시 8개월, §15)·납부 6개월(§17).</p>';
+    el.innerHTML = h2;
+  }
+
+  /* ── 결과 5: 자금계획·손익 ── */
+  function renderResult5(r) {
+    var el = $('result5');
+    var h = '';
+    h += '<div class="typehead"><span class="badge ' + (r.net >= 0 ? 'pref' : 'block') + '">자금계획·손익</span>'
+      + '<span class="label">총 추가투입 = 분담금(+) + 취득세 + 재건축부담금 + 이주비 이자</span></div>';
+    h += '<div class="typebig">총 추가 투입 ' + won(r.add_invest) + ' · 순이익 ' + won(r.net) + ' · 수익률 ' + pctText(r.roi_pct) + '</div>';
+    h += '<div class="kpis">'
+      + '<div class="kpi main"><div class="k">총 추가 투입</div><div class="v">' + won(r.add_invest) + '</div></div>'
+      + '<div class="kpi"><div class="k">순이익 (완공 시세 기준)</div><div class="v">' + won(r.net) + '</div></div>'
+      + '<div class="kpi"><div class="k">수익률 (순이익 ÷ 총 투자원가)</div><div class="v">' + pctText(r.roi_pct) + '</div></div>'
+      + '<div class="kpi"><div class="k">본전 완공 시세</div><div class="v">' + won(r.be_finish) + '</div></div>'
+      + '</div>';
+    h += '<div class="subhead">추가 투입 자금</div>';
+    h += stat('분담금 (양수)', won(r.contrib_pos))
+      + stat('환급금 (음수 절대값)', won(r.repay))
+      + stat('취득세 합계 (감면 후)', won(r.acq.total_after))
+      + stat('재건축부담금 (감경 후 · 내 몫)', won(r.lp_after))
+      + stat('이주비 이자', won(r.interest))
+      + stat('총 추가 투입', won(r.add_invest))
+      + stat('이주비 대출 (적용 대출액)', won(r.loan_used))
+      + stat('자기자금 필요액 (총 추가투입 − 이주비 대출, 0 이상)', won(r.self_fund));
+    h += '<div class="subhead">손익·수익률</div>';
+    h += stat('내 종전자산 평가액', won(r.prior_i))
+      + stat('완공 후 예상 시세', won(r.finish_value))
+      + stat('분담금 순액 (+납부 / −환급)', won(r.c))
+      + stat('취득세', won(r.acq.total_after))
+      + stat('재건축부담금', won(r.lp_after))
+      + stat('이주비 이자', won(r.interest))
+      + stat('순이익 (완공 시세 − 종전자산 − 분담금 − 취득세 − 부담금 − 이자)', won(r.net))
+      + stat('총 투자원가 (종전자산 + 총 추가투입)', won(r.base))
+      + stat('수익률 (순이익 ÷ 총 투자원가)', pctText(r.roi_pct))
+      + stat('종전자산 대비 수익률', pctText(r.roi_prior_pct))
+      + stat('판정', esc(r.verdict));
+    h += '<div class="subhead">본전 완공 시세</div>';
+    h += stat('본전 완공 시세 (종전자산 + 분담금 + 취득세 + 부담금 + 이자)', won(r.be_finish))
+      + stat('완공 시세 − 본전 시세', signedWon(r.finish_margin))
+      + stat('본전 대비 여유율', pctText(r.finish_margin_pct))
+      + stat('내 권리가액', won(r.r));
+    h += '<div class="subhead">총사업비 증액 시나리오 (변경 후 총사업비 기준)</div>';
+    h += stat('변경 후 총사업비 (입력)', won(r.new_cost))
+      + stat('변경 후 비례율', pctText(r.nc_b_pct))
+      + stat('변경 후 권리가액', won(r.nc_r))
+      + stat('변경 후 분담금', won(r.nc_c))
+      + stat('분담금 증액 (변경 후 − 현재)', signedWon(r.nc_inc))
+      + stat('변경 후 순이익', won(r.nc_net));
+    h += '<p class="note">※ 양도소득세·중개보수·감정평가비 등은 반영하지 않은 참고값입니다. 재건축부담금은 조합원 1인당 평균이익 기준의 감경 후 금액이며, 실제 부과액은 조합원별 분담기준·감경 요건에 따라 달라집니다.</p>';
+    el.innerHTML = h;
+  }
+
+  function buildSummary(r) {
+    var L = [];
+    L.push('[2027 재건축·재개발 분담금·초과이익환수 계산 결과 — 계산해봄]');
+    L.push('· 사업유형: ' + r.project + ' · 총수입 ' + won(r.total_income) + ' · 총사업비 ' + won(r.total_cost) + ' · 종전자산 ' + won(r.total_prior) + ' · 조합원 ' + r.members + '명');
+    L.push('· 비례율: ' + (r.b_pct === null ? '—' : r.b_pct + '%') + ' (총수입−총사업비 ' + won(r.sum_gain) + ' ÷ 종전자산) · 사업이득 ' + won(r.gain));
+    L.push('· 내 권리가액: ' + won(r.r) + ' (내 종전자산 ' + won(r.prior_i) + ' × 비례율)');
+    L.push('· 선택 평형: ' + r.sel_name + ' · 조합원 분양가 ' + won(r.fair) + ' · 추정 분담금 ' + won(r.c) + ' (' + (r.c === null ? '—' : (r.c > 0 ? '추가 납부' : (r.c < 0 ? '환급' : '없음'))) + ')');
+    L.push('· 손익분기 비례율: ' + (r.be_b_pct === null ? '—' : r.be_b_pct + '%') + ' · 손익분기 총사업비 ' + won(r.be_total_cost));
+    L.push('· 취득세(감면 후): ' + won(r.acq.total_after) + ' (' + r.area + '㎡ · 감면율 ' + r.acq.rate_pct + '%)');
+    if (r.levy_target) {
+      L.push('· 재건축부담금: 초과이익 ' + won(r.excess) + ' → 1인당 평균이익 ' + (r.per_disp === null ? '—' : won(r.per_disp)) + ' (' + r.bracket_label + ') → 1인당 ' + won(r.lp) + ' → 감경 ' + r.relief_pct + '% 후 ' + won(r.lp_after) + ' (조합 총 ' + won(r.lp_total_after) + ')');
+      L.push('· 납부유예: ' + r.defer_label);
+    } else {
+      L.push('· 재건축부담금: 비대상(재개발) — 0원');
+    }
+    L.push('· 이주비: 한도 ' + won(r.loan_limit) + ' · 적용 대출 ' + won(r.loan_used) + ' · 이자 ' + won(r.interest) + ' (' + r.loan_rate + '% · ' + r.loan_months + '개월)');
+    L.push('· 총 추가 투입: ' + won(r.add_invest) + ' · 순이익: ' + won(r.net) + ' · 수익률: ' + (r.roi_pct === null ? '—' : r.roi_pct + '%') + ' · 본전 완공 시세: ' + won(r.be_finish));
+    L.push('· 제도 기준: 총사업비 증가율 ' + (r.cost_change_pct === null ? '—' : r.cost_change_pct + '%') + ' → ' + (r.vote_label === null ? '—' : r.vote_label));
+    L.push('· 제도 기준: 분담금 추산액 ' + (r.share_change_pct === null ? '미입력' : '증가율 ' + r.share_change_pct + '%') + ' → ' + r.validation_label);
+    L.push('※ 참고용 모의계산 · 2026-12-31 기준 · https://cranbeldor.github.io/rebuild-contribution-2027/');
+    return L.join('\n');
+  }
+
+  var last = null;
+  function calc() {
+    var r = Core.calc(readInputs());
+    last = r;
+    renderResult1(r);
+    renderResult2(r);
+    renderResult3(r);
+    renderResult4(r);
+    renderResult5(r);
+    $('summaryBox').textContent = buildSummary(r);
+  }
+
+  function copySummary() {
+    var txt = $('summaryBox').textContent;
+    var st = $('copyStatus');
+    var ok = false;
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = txt;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, txt.length);
+      ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (e) { ok = false; }
+    if (ok) { st.textContent = '복사됨 ✓'; return; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () {
+        st.textContent = '복사됨 ✓';
+      }, function () {
+        st.textContent = '복사하지 못했습니다. 결과 요약을 직접 선택해 복사해 주세요.';
+      });
+      return;
+    }
+    st.textContent = '복사하지 못했습니다. 결과 요약을 직접 선택해 복사해 주세요.';
+  }
+
+  function setV(id, v) { $(id).value = v; }
+  function setC(id, b) { $(id).checked = !!b; }
+
+  function setCommon() {
+    setV('project', '재건축');
+    setV('totalIncome', '1200000000000'); setV('totalCost', '450000000000'); setV('totalPrior', '700000000000');
+    setV('members', '2000'); setV('prevShareTotal', '0'); setV('newCost', '495000000000'); setV('newShareTotal', '0');
+    setV('priorI', '600000000'); setV('area', '84'); setV('member', '원조합원'); setC('oneHouse', true);
+    setV('p1Name', '59㎡'); setV('p1Price', '620000000');
+    setV('p2Name', '84㎡'); setV('p2Price', '900000000');
+    setV('p3Name', '114㎡'); setV('p3Price', '1250000000');
+    setV('sel', '2'); setV('acqBase', '320000000'); setV('finishValue', '1200000000');
+    setV('loanRate', '4.5'); setV('loanMonths', '24'); setV('loanActual', '360000000');
+    setV('startValue', '500000000000'); setV('endValue', '950000000000'); setV('normalRate', '3');
+    setV('devCost', '150000000000'); setC('levyOneHouse', true); setV('holdYears', '10'); setV('age', '65');
+  }
+  function demoA() { setCommon(); calc(); }
+  function demoB() {
+    setCommon();
+    setV('project', '재개발');
+    setV('totalIncome', '800000000000'); setV('totalCost', '320000000000'); setV('totalPrior', '400000000000');
+    setV('members', '1000');
+    setV('priorI', '200000000'); setV('area', '59');
+    setV('p1Name', '59㎡'); setV('p1Price', '450000000'); setV('sel', '1');
+    setV('acqBase', '200000000'); setV('finishValue', '650000000');
+    setV('loanRate', '4.0'); setV('loanMonths', '18'); setV('loanActual', '180000000');
+    setV('newCost', '352000000000');
+    calc();
+  }
+  function demoC() {
+    setCommon();
+    setV('members', '1000');
+    setV('endValue', '865000000000');
+    setV('holdYears', '10');
+    calc();
+  }
+
+  $('btnCalc').addEventListener('click', calc);
+  $('btnDemoA').addEventListener('click', demoA);
+  $('btnDemoB').addEventListener('click', demoB);
+  $('btnDemoC').addEventListener('click', demoC);
+  $('btnReset').addEventListener('click', demoA);
+  $('btnCopy').addEventListener('click', copySummary);
+  var inputs = document.querySelectorAll('input, select');
+  for (var k = 0; k < inputs.length; k++) {
+    inputs[k].addEventListener('change', calc);
+  }
+
+  demoA();
+})();
+</script>
+</body>
+</html>
